@@ -1,46 +1,74 @@
 # Updating
 
-New versions are listed on the [Releases page](https://github.com/Twelve47Studios/brushfall_release/releases) with what's new. Brushfall is in early access, so read the release notes before updating (see [PREVIEW.md](https://github.com/Twelve47Studios/brushfall_release/blob/main/PREVIEW.md)).
+Keeping Brushfall up to date is one button, and you don't have to remember to check.
 
-## How you'll know
+## You'll see it in Studio Desk
 
-The Studio Desk tells you when an update is ready, and so does `brushfall status`. Your server checks about every 6 hours by asking the public Brushfall image on GitHub's container registry "what's the newest version?". That check sends nothing about your server. **What's new in Brushfall** on the Overview tab shows the release notes.
+When a new version is ready, a green strip shows up at the top of every Studio Desk page:
+
+> **Brushfall 0.2.0 is ready** · What's new · **[Update now]** **[Update tonight at 4:00 AM]**
+
+- **What's new** opens the release notes: new quests, fixes and so on.
+- **Update now** gives anyone playing a 5-minute heads-up in the game, then updates and restarts. Players reconnect on their own.
+- **Update tonight** does the same at night (4:00 AM unless you pick another time), while everyone's asleep.
+- Changed your mind? While the countdown runs, click **Cancel**.
+
+That's all. You don't need a terminal, and you don't download anything yourself.
+
+## What Brushfall does for you
+
+1. **Downloads** the new version and checks its fingerprint, so a broken or tampered download is refused.
+2. **Backs up your world** first (you'll find the copy under **Backups**).
+3. **Installs** the new version next to the old one and restarts.
+4. **Checks the new version works.** If it doesn't start properly within a minute, Brushfall **goes back to the version you had, by itself**, and Studio Desk tells you what happened. Your world keeps running.
+
+## Update automatically
+
+Open **Studio Desk → Settings → Updates**, tick **Install updates automatically**, and pick a time. From then on, new versions install themselves at that time, with the same heads-up, backup and safety check. It's off until you turn it on.
+
+## Go back to the previous version
+
+The same **Updates** card shows how the last update went. After an update it offers **Go back to Brushfall 0.1.0** (or whichever version you had before). Click it and the world restarts on the old version a moment later.
 
 ## Docker
 
-In your `brushfall` folder:
+Nothing extra to set up: updates install into your data volume and survive restarts. The usual command still works if you prefer it:
 
 ```sh
-docker compose pull
-docker compose up -d
+docker compose pull && docker compose up -d
 ```
 
-That's it. Players are reconnected automatically, and the game reloads itself at a safe moment. Your world (the `brushfall-data` volume) is kept.
+Whichever is newer wins: if the image you pull is newer than the version Studio Desk installed, the image's version runs.
 
-**Stay on a specific version:** set `BRUSHFALL_TAG=0.2.0` in `.env` and run the two commands above. Set it back to `latest` to follow new releases again.
+Want to stay on one exact version? Set `BRUSHFALL_TAG=0.2.0` in `.env` and leave automatic updates off.
 
-*Previews:* a version with a dash in it (like `0.3.0-beta.1`) is only used if you set `BRUSHFALL_TAG` to it. `latest` always means the newest regular release.
+## Downloads (no Docker)
 
-## Download
+Start Brushfall the usual way: double-click `start.cmd` (Windows) or run `./start.sh` (Mac and Linux). Those let Brushfall update itself. If you start the server file directly (`node brushfall-server.mjs`), Studio Desk can't update by itself and tells you so.
 
-1. Back up first: `node brushfall.mjs backup`, and copy the backup somewhere safe.
-2. Stop the server (close the `start.cmd` window, or Ctrl+C in Terminal).
-3. Download the new `brushfall-server-<version>.zip` (or `.tar.gz`) from the [Releases page](https://github.com/Twelve47Studios/brushfall_release/releases).
-4. Unpack it **over** your Brushfall folder, replacing the old files. **Keep your `data` folder**: it's your world, and the download doesn't contain one, so it's never overwritten.
-5. Start the server again.
+Prefer a terminal? This does the same as **Update now**, without the countdown:
 
-You can check a download against the release's `SHA256SUMS.txt`:
+```sh
+node brushfall.mjs update
+```
 
-- **Windows (PowerShell):** `Get-FileHash brushfall-server-0.2.0.zip` and compare the long number with the one in `SHA256SUMS.txt`.
-- **macOS:** `shasum -a 256 brushfall-server-0.2.0.zip`
-- **Linux:** `sha256sum --check --ignore-missing SHA256SUMS.txt`
+## Coming from version 0.1.0?
 
-**About `brushfall update`:** on a download install, `node brushfall.mjs update` can do all of this for you (download, fingerprint check, backup, keeping the old version in `.previous/`) when your server has an update feed set in `UPDATE_FEED_URL`. Without a feed it tells you a new version exists and points you to the Releases page, so update by hand as above. `node brushfall.mjs update --check` just looks.
+Version 0.1.0 came before one-button updates, so update by hand **once**:
 
-## If something goes wrong
+- **Docker:** in the folder with your `docker-compose.yml`, run `docker compose pull && docker compose up -d`.
+- **Download:** stop the server, download the newest version from the [Releases page](https://github.com/Twelve47Studios/brushfall_release/releases), and unpack it over your Brushfall folder. Your `data` folder isn't in the download, so it's never overwritten. Then start Brushfall again.
 
-Restore last night's backup (see [Backups](Backups)) and go back to the previous version: with Docker, set `BRUSHFALL_TAG` to the old version number. Then please [tell us what happened](https://github.com/Twelve47Studios/brushfall_release/issues/new/choose).
+After that, updates are one button.
 
-## Linked servers
+## Two linked servers?
 
-Update the server that's **standing by** first, then the one running the realm. See [Realm Link](Realm-Link#updating-linked-servers).
+Update the server that's **standing by** first, then the one running the realm. While the versions differ, the link pauses with a note on the Link tab and picks up again by itself once both match.
+
+## Something went wrong?
+
+- **"Brushfall went back to 0.1.0 because …"**: the new version didn't start properly, so your world stayed on the old one. Nothing is lost. Try again later, or [open an issue](https://github.com/Twelve47Studios/brushfall_release/issues/new/choose) and paste the reason.
+- **"Couldn't check for updates right now"**: your server couldn't reach the internet, or GitHub was busy. Your world runs fine offline, and Brushfall checks again later.
+- **The world looks wrong after an update**: click **Go back** in **Settings → Updates**. If you need to, restore the backup made just before the update (see [Backups](Backups)).
+
+**Privacy:** the update check only asks "what's the newest version?" (it reads a small public file about every 6 hours). It sends nothing about your server or your family.
