@@ -62,7 +62,7 @@ Leave the Terminal window open while people play. Press Ctrl+C to stop the serve
 
 Open **http://localhost:8080**. Your world is saved in the `data` folder inside `~/brushfall`. **Never delete `data`.**
 
-On this wiki, `brushfall <command>` means `node brushfall.mjs <command>`, run in that folder.
+On this wiki, `brushfall <command>` means `node brushfall.mjs <command>`, run in that folder. See [Command Line Tool](Command-Line-Tool) for every command.
 
 ## Checking your setup
 

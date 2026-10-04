@@ -68,7 +68,7 @@ The first time, Windows asks whether Node.js can use the network. Click **Allow*
 
 Open **http://localhost:8080**. Your world is saved in the `data` folder inside `C:\Brushfall`. **Never delete `data`.** It's your family's whole world.
 
-On this wiki, `brushfall <command>` means `node brushfall.mjs <command>`, run in that folder.
+On this wiki, `brushfall <command>` means `node brushfall.mjs <command>`, run in that folder. See [Command Line Tool](Command-Line-Tool) for every command.
 
 **Start Brushfall when Windows starts (optional):** press Windows+R, type `shell:startup` and press Enter, then right-click inside that folder → **New → Shortcut** and choose `C:\Brushfall\start.cmd`.
 

@@ -99,6 +99,6 @@ Run these in your `brushfall` folder.
 | Update to the newest version | `docker compose pull` then `docker compose up -d` |
 | Check everything is OK | `docker compose exec brushfall brushfall doctor` |
 
-Every `brushfall <command>` on this wiki works with Docker as `docker compose exec brushfall brushfall <command>`.
+Every `brushfall <command>` on this wiki works with Docker as `docker compose exec brushfall brushfall <command>`. See [Command Line Tool](Command-Line-Tool) for every command.
 
 Something not working? See [Troubleshooting](Troubleshooting).

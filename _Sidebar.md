@@ -17,6 +17,7 @@
 **Going further**
 - [Playing From Outside Home](Playing-From-Outside-Home)
 - [Realm Link](Realm-Link)
+- [Command Line Tool](Command-Line-Tool)
 - [Backups](Backups)
 - [Updating](Updating)
 - [All Settings](All-Settings)

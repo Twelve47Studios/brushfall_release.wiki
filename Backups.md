@@ -1,5 +1,7 @@
 # Backups
 
+> **Where do I type these commands?** It depends on your setup (Docker, a download, or a Linux service). See [Command Line Tool](Command-Line-Tool).
+
 Your whole world (accounts, heroes, paintings, reports) lives in one data folder, and Brushfall **backs it up automatically** once a day, keeping the last 7. Backups go into `backups/` inside the data folder.
 
 You can change that with `BACKUP_INTERVAL_HOURS` (`0` turns automatic backups off) and `BACKUP_KEEP`. See [All Settings](All-Settings).

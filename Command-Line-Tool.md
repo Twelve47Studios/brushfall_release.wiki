@@ -1,0 +1,131 @@
+# The command-line tool
+
+Most things you'll ever need are in the **Studio Desk** (`http://your-server:8080/admin`). For the rest (making the first admin, backups from a script, checking a sick server), Brushfall comes with a small command-line tool called **`brushfall`**. Every install has it; how you *reach* it depends on how you set Brushfall up.
+
+**Find your setup below, then use the commands at the bottom of this page.**
+
+| Your setup | How you run a command |
+|---|---|
+| [Docker (Quick Start)](#docker-quick-start) | `docker compose exec brushfall brushfall <command>` |
+| [Windows download](#windows-download) | `node brushfall.mjs <command>` in the Brushfall folder |
+| [macOS or Linux download](#macos-or-linux-download) | `node brushfall.mjs <command>` in the Brushfall folder |
+| [Raspberry Pi](#raspberry-pi) | same as Linux |
+| [Linux service (systemd)](#linux-service-systemd) | `sudo -u brushfall DATA_DIR=/var/lib/brushfall node /opt/brushfall/brushfall.mjs <command>` |
+
+Not sure which one you have? If you started Brushfall with `docker compose up`, it's Docker. If you double-clicked `start.cmd` or ran `./start.sh`, it's a download.
+
+---
+
+## Docker (Quick Start)
+
+1. Open a terminal **in the folder that has your `docker-compose.yml`** (the one you ran `docker compose up -d` in).
+2. Put `docker compose exec brushfall` in front of the command:
+
+```sh
+docker compose exec brushfall brushfall status
+docker compose exec brushfall brushfall admin create YourName
+docker compose exec brushfall brushfall backup
+```
+
+The first `brushfall` is the name of the container, the second is the tool. Brushfall must be running (`docker compose up -d`) for `exec` to work.
+
+**Restoring a backup** is the one exception, because the server has to be stopped first:
+
+```sh
+docker compose stop brushfall
+docker compose run --rm brushfall brushfall restore <backup-file>
+docker compose up -d
+```
+
+<details>
+<summary>Started with plain <code>docker run</code> instead of Compose?</summary>
+
+Use the container's name (`brushfall` if you followed the guide):
+
+```sh
+docker exec -it brushfall brushfall status
+```
+</details>
+
+## Windows (download)
+
+1. Open the folder where you unzipped Brushfall (the one with `start.cmd` and `brushfall.mjs`).
+2. Click the folder's address bar, type `powershell`, and press **Enter**. A blue window opens, already in the right folder.
+3. Type commands with `node brushfall.mjs` in front:
+
+```powershell
+node brushfall.mjs status
+node brushfall.mjs admin create YourName
+node brushfall.mjs backup
+```
+
+Your world lives in the `data` folder next to `brushfall.mjs`. If you put it somewhere else, add `--data-dir "D:\Brushfall\data"` to each command.
+
+## macOS or Linux (download)
+
+1. Open **Terminal** and go to the Brushfall folder, for example:
+
+```sh
+cd ~/brushfall
+```
+
+2. Type commands with `node brushfall.mjs` in front:
+
+```sh
+node brushfall.mjs status
+node brushfall.mjs admin create YourName
+node brushfall.mjs backup
+```
+
+<details>
+<summary>Tip: make <code>brushfall</code> work from anywhere</summary>
+
+Add this line to `~/.zshrc` (macOS) or `~/.bashrc` (Linux), then open a new terminal:
+
+```sh
+alias brushfall='node ~/brushfall/brushfall.mjs --data-dir ~/brushfall/data'
+```
+
+Now `brushfall status` works in any folder.
+</details>
+
+## Raspberry Pi
+
+Same as [Linux](#macos-or-linux-download). If you manage the Pi from another computer, connect first with `ssh pi@raspberrypi.local` (or your Pi's name), then `cd` to the Brushfall folder.
+
+## Linux service (systemd)
+
+If you set Brushfall up as a service ([Linux guide](Linux)), run commands as the service's user, with its data folder, so files keep the right owner:
+
+```sh
+sudo -u brushfall DATA_DIR=/var/lib/brushfall node /opt/brushfall/brushfall.mjs status
+sudo -u brushfall DATA_DIR=/var/lib/brushfall node /opt/brushfall/brushfall.mjs backup
+```
+
+(Change `/opt/brushfall` and `/var/lib/brushfall` if you used other folders.) To restore a backup, stop the service first: `sudo systemctl stop brushfall`, run `restore`, then `sudo systemctl start brushfall`.
+
+---
+
+## Commands
+
+Write these after the prefix for your setup (for example `docker compose exec brushfall brushfall status`, or `node brushfall.mjs status`).
+
+| Command | What it does |
+|---|---|
+| `status` | Is it running? Players online, backups, version, update available |
+| `doctor` | Checks this computer is ready to host and tells you what to fix |
+| `admin create <name>` | Make an admin account (asks for a password) |
+| `admin promote <name> <role>` | Change a role: `player`, `framer`, `moderator` or `admin` |
+| `invite create` | Make an invite link and QR code (`--uses 5`, `--days 7`, `--note "Cousins"`) |
+| `backup` | Back up now (safe while the server runs) |
+| `backups` | List backups |
+| `restore <file>` | Restore a backup (stop the server first; your current world is backed up first) |
+| `update` | Install the latest version now (`--check` to only look) |
+| `reports` | Player reports, newest first |
+| `unstuck <hero>` | Send a stuck hero back to the nearest Easel |
+| `event start <kind>` | Start an event: `double_xp`, `bonus_loot` or `cozy_weekend` (`--hours 48`) |
+| `link status` | Realm Link: linked servers and sync ([Realm Link](Realm-Link)) |
+| `init` | First-time setup: create the data folder and settings |
+| `--help` | List every command and option |
+
+**Something not working?** `doctor` is the best first step. Then see [Troubleshooting](Troubleshooting), or [ask for help](https://github.com/Twelve47Studios/brushfall_release/issues/new/choose) and paste what `status` says (it never includes passwords).

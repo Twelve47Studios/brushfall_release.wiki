@@ -1,5 +1,7 @@
 # Hosting on a Raspberry Pi
 
+> **Where do I type these commands?** It depends on your setup (Docker, a download, or a Linux service). See [Command Line Tool](Command-Line-Tool).
+
 A **Raspberry Pi 4 or 5 with 2 GB or more** runs a family server comfortably, quietly, and for very little electricity.
 
 ## What you need

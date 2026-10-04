@@ -1,5 +1,7 @@
 # Troubleshooting
 
+> **Where do I type these commands?** It depends on your setup (Docker, a download, or a Linux service). See [Command Line Tool](Command-Line-Tool).
+
 ## Start with the doctor
 
 `brushfall doctor` checks your Node version, the port, data folder permissions and disk space, and tells you what to fix.

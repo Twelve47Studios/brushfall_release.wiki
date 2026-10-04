@@ -1,5 +1,7 @@
 # Becoming the Admin
 
+> **Where do I type these commands?** It depends on your setup (Docker, a download, or a Linux service). See [Command Line Tool](Command-Line-Tool).
+
 The admin is the grown-up in charge of the world: approving sign-ups, hanging paintings, handling reports, and keeping backups. You'll do all of that in the **Studio Desk** at `/admin` (see [Studio Desk](Studio-Desk)).
 
 ## Make your admin account

@@ -59,7 +59,7 @@ node brushfall.mjs admin create YourName
 
 `sha256sum` should print `OK`. Your world is saved in `~/brushfall/data`. **Never delete `data`.**
 
-On this wiki, `brushfall <command>` means `node brushfall.mjs <command>`, run in that folder.
+On this wiki, `brushfall <command>` means `node brushfall.mjs <command>`, run in that folder. See [Command Line Tool](Command-Line-Tool) for every command.
 
 ### Run it as a service (download)
 
