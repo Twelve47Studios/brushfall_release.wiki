@@ -2,7 +2,7 @@
 
 **Brushfall** is a cozy, comedic, family-friendly painted MMO that you host yourself, for your family and friends. It's a personal project by Nicholas Schiavi, free with no ads, and nothing is for sale in the game.
 
-> **Early access preview.** Things may change between versions, and the license is still a draft. See [PREVIEW](https://github.com/Twelve47Studios/brushfall_release/blob/main/PREVIEW.md).
+> **Early access preview.** Things may change between versions. See [PREVIEW](https://github.com/Twelve47Studios/brushfall_release/blob/main/PREVIEW.md).
 
 ## Start here
 1. **[Quick Start](Quick-Start)**: the fastest way, with Docker.
