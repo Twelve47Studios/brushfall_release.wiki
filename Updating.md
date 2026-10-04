@@ -26,6 +26,19 @@ That's all. You don't need a terminal, and you don't download anything yourself.
 
 Open **Studio Desk → Settings → Updates**, tick **Install updates automatically**, and pick a time. From then on, new versions install themselves at that time, with the same heads-up, backup and safety check. It's off until you turn it on.
 
+## Channels: stable or early builds
+
+In **Studio Desk → Settings → Updates**, **Get updates from** lets you choose:
+
+- **Stable** (the default): tested releases. Best for most families.
+- **Early builds (every change, may be rough)**: every change to Brushfall as soon as it's made. Their names look like `0.1.1-early.57`, and the banner says *"A new early build (abc1234) is ready"*. You get new things first, and now and then a rough edge. If an early build doesn't start properly, Brushfall goes back to the version you had, just like with stable updates.
+
+The card also shows which version and build you're running, e.g. *"You're on Brushfall 0.1.1-early.57 (build abc1234)"*. When you switch channels, Brushfall checks the new channel right away.
+
+Switching back to Stable doesn't downgrade you: you stay on your early build until a stable release newer than it comes out.
+
+Prefer a setting file? `UPDATE_CHANNEL=early` in `.env` (Docker) or `"updateChannel": "early"` in `data/brushfall.config.json` sets the starting channel. A choice made in Studio Desk wins over it.
+
 ## Go back to the previous version
 
 The same **Updates** card shows how the last update went. After an update it offers **Go back to Brushfall 0.1.0** (or whichever version you had before). Click it and the world restarts on the old version a moment later.
@@ -60,6 +73,16 @@ Version 0.1.0 came before one-button updates, so update by hand **once**:
 - **Download:** stop the server, download the newest version from the [Releases page](https://github.com/Twelve47Studios/brushfall_release/releases), and unpack it over your Brushfall folder. Your `data` folder isn't in the download, so it's never overwritten. Then start Brushfall again.
 
 After that, updates are one button.
+
+### Bootstrapping a server from before the launcher
+
+The same goes for any server started the old way: with `node brushfall-server.mjs`, from an older Docker image, or deployed by hand. Do **one last manual deploy** of the newest version (Docker: `docker compose pull && docker compose up -d`; download: unpack it over your folder and start it with `start.cmd`, `./start.sh` or `brushfall start`). Then check it's running the new version:
+
+```sh
+curl http://localhost:8080/api/health
+```
+
+You should see `"ok":true` and the new `"version"`. Studio Desk → Settings → Updates now shows the **Update** buttons. From here on, it's one button (or automatic).
 
 ## Two linked servers?
 
