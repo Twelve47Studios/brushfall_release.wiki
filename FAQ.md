@@ -1,0 +1,69 @@
+# FAQ
+
+### What is Brushfall?
+
+A cozy, comedic fantasy adventure you play in a web browser, with your family and friends, on a server you run at home. The world starts out unfinished, and the people who play in it paint it in. It's a personal project made by **Nicholas Schiavi**.
+
+![The world of Brushfall](https://raw.githubusercontent.com/Twelve47Studios/brushfall_release/main/assets/screenshots/world.png)
+
+### Does it cost anything?
+
+No. Brushfall is free for personal, family and non-commercial hosting. There are no ads and nothing for sale in the game. Donations are welcome but never unlock anything. See [Supporting Brushfall](Supporting-Brushfall).
+
+### Why do I have to host it myself?
+
+So your family's world stays yours. There's no central Brushfall server: your accounts, chats and paintings live on your own computer, and nobody else can see them. It also means Brushfall keeps working as long as your computer does.
+
+### Do I need to be technical?
+
+No. If you can copy and paste a command, you can host it. Start with the [Quick Start](Quick-Start), or the page for your computer: [Windows](Windows), [macOS](macOS), [Linux](Linux), [Raspberry Pi](Raspberry-Pi).
+
+### What devices can play?
+
+Anything with a modern web browser: computers, tablets and phones, with mouse and keyboard, touch, or a game controller. Nothing to install, though phones and tablets can add it to their home screen like an app (needs [HTTPS](Choosing-a-Setup#https-at-home)).
+
+### How many people can play?
+
+A Raspberry Pi handles a family (up to about 20 online), and a small cloud server a few hundred. See [How big a computer do I need?](Choosing-a-Setup#how-big-a-computer-do-i-need)
+
+### Is it safe for my kids?
+
+It's made for them. Only people you approve can join, chat is filtered by default (or limited to friendly phrases, or off), and parents set play time, quiet hours and Safe Paths for each child. Reports about other players stay on your server. See [Family and Kid Safety](Family-and-Kid-Safety).
+
+### Does my server send anything to you?
+
+No. The only thing it does on its own is ask "what's the newest version?" about every 6 hours. Reports reach the Brushfall project only if an admin chooses to forward one, after reviewing exactly what's included, through their own email or browser.
+
+### Can grandparents in another house play?
+
+Yes. See [Playing From Outside Home](Playing-From-Outside-Home). Cloudflare Tunnel and Tailscale both work without touching your router.
+
+### Can two families share one world?
+
+Yes, with [Realm Link](Realm-Link): both households run a copy, and if one computer is switched off, the other takes over.
+
+### What's the "hardcore" realm?
+
+Brushfall has two realms. **Cozy Canvas** is the classic adventure: fall over, get back up, try again. **Wet Paint** gives every hero one life; if they fall, they're framed forever in the Hall of Masterpieces. You can turn either off with `ENABLED_REALMS`.
+
+### What's a Sprout hero?
+
+A kid-friendly hero with a helpful autopilot, so even little ones can join in. Sprouts play in the Cozy Canvas realm.
+
+### Can we change the art?
+
+Yes, that's the whole idea! Anyone can paint in the in-game **Atelier**, and a grown-up hangs the paintings they like from the [Studio Desk](Studio-Desk). Your art is yours.
+
+![The Atelier](https://raw.githubusercontent.com/Twelve47Studios/brushfall_release/main/assets/screenshots/atelier.png)
+
+### Is the source code available?
+
+No. Brushfall is closed-source: you get a ready-to-run server, not the source code. See [License in Plain Words](License-in-Plain-Words).
+
+### It says "preview". Is it finished?
+
+Not yet. Brushfall is in early access, so things will change and you may find bugs. Your world should carry over between versions; keep backups anyway. See [PREVIEW.md](https://github.com/Twelve47Studios/brushfall_release/blob/main/PREVIEW.md).
+
+### How do I report a bug or suggest an idea?
+
+[Open an issue](https://github.com/Twelve47Studios/brushfall_release/issues/new/choose), use **Report a Problem** in the game and forward it from your Studio Desk, or email **brushfallgame@gmail.com**. Security problems: please report privately, see [SECURITY.md](https://github.com/Twelve47Studios/brushfall_release/blob/main/SECURITY.md).

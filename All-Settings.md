@@ -1,0 +1,108 @@
+# All Settings
+
+Most families only ever change `SERVER_NAME` and maybe `REGISTRATION`. Everything else has a sensible default.
+
+## Where settings go
+
+- **Docker:** in the `.env` file next to `docker-compose.yml`. After a change, run `docker compose up -d`.
+- **Download:** in `data/brushfall.config.json` (made by `node brushfall.mjs init`), using the **Config key** column. Restart the server after a change.
+- **Studio Desk → Settings** changes the common ones without editing files, and lists the rest.
+
+Environment variables win over the config file, and an empty value means "not set".
+
+The full, commented `.env` example is here: [.env.example](https://github.com/Twelve47Studios/brushfall_release/blob/main/.env.example).
+
+## Your world
+
+| Env var | Config key | Default | What it does |
+|---|---|---|---|
+| `SERVER_NAME` | `serverName` | | Shown on the sign-in screen |
+| `MOTD` | `motd` | a friendly welcome | Message of the day |
+| `REGISTRATION` | `registration` | `approval` | Who can sign up: `approval`, `invite`, `open` or `closed`. See [Inviting Your Family](Inviting-Your-Family) |
+| `INVITE_CODES` | `inviteCodes` | one generated code | Older fixed invite codes. Comma list (env) or array (file). Prefer invite links |
+| `ENABLED_REALMS` | `enabledRealms` | `pve,hardcore` | `pve` = Cozy Canvas (friendly), `hardcore` = Wet Paint (one life) |
+| `ADMIN_USERNAME` / `ADMIN_PASSWORD` | `admin` | | Creates this admin on start if the name is free |
+| `MAX_PLAYERS` | `maxPlayers` | `0` (unlimited; the example `.env` uses `20`) | Players per realm, e.g. `20` or `pve:60,hardcore:30`. Extra players wait in a queue |
+
+## Safety
+
+| Env var | Config key | Default | What it does |
+|---|---|---|---|
+| `DEFAULT_CHAT_MODE` | `defaultChatMode` | `filtered` | Chat for accounts without their own setting: `full`, `filtered`, `presets`, `off` |
+| `REGISTRATION_CAPTCHA` | `registrationCaptcha` | `auto` | Sign-up puzzle against bots: `auto` (on for internet servers with open or approval sign-ups), `on`, `off` |
+| `MAX_CONN_PER_IP` | | `20` | Connections allowed from one address |
+| `BRUSHFALL_ADMIN_TOKEN` | | | Your own local admin key (16+ characters) instead of the generated `.admin-token` |
+
+## Network and HTTPS
+
+| Env var | Config key | Default | What it does |
+|---|---|---|---|
+| `PORT` | `port` | `8080` | Port the server listens on. With Docker, change `BRUSHFALL_PORT` instead |
+| `BRUSHFALL_PORT` | | `8080` | Docker only: the port on your computer |
+| `PUBLIC_URL` | `publicUrl` | | The address players use, e.g. `https://brushfall.yourfamily.com` |
+| `TRUST_PROXY` | `trustProxy` | off | Set to `1` behind Caddy, nginx, Cloudflare Tunnel or Tailscale |
+| `TLS` | `tls` | | Built-in HTTPS: `self-signed` (see [HTTPS at home](Choosing-a-Setup#https-at-home)) |
+| `TLS_CERT` / `TLS_KEY` | `tlsCert` / `tlsKey` | | Your own certificate files instead (with Docker, paths inside the container, e.g. under `/data/tls`) |
+| `HTTP_PORT` | `httpPort` | | Optional extra port that redirects plain HTTP to HTTPS |
+| `ALLOWED_ORIGINS` | | | Extra web addresses allowed to connect (comma-separated) |
+| `DATA_DIR` | | `./data` (`/data` in Docker) | Where your world lives (download: also `--data-dir`) |
+
+**Docker add-ons** (see [Playing From Outside Home](Playing-From-Outside-Home)):
+
+| Env var | What it does |
+|---|---|
+| `TUNNEL_TOKEN` | Cloudflare Tunnel token (`--profile tunnel`) |
+| `TS_AUTHKEY`, `TS_HOSTNAME` | Tailscale auth key and machine name (`--profile tailscale`) |
+| `TS_SERVE_FILE` | `tailscale-serve.json` (private) or `tailscale-funnel.json` (public) |
+| `BRUSHFALL_DOMAIN` | Your domain for Caddy (`--profile https`) |
+| `BRUSHFALL_TAG` | Image version: `latest`, or pin one like `0.2.0` |
+
+## Backups
+
+| Env var | Config key | Default | What it does |
+|---|---|---|---|
+| `BACKUP_INTERVAL_HOURS` | `backupIntervalHours` | `24` | `0` turns automatic backups off |
+| `BACKUP_KEEP` | `backupKeep` | `7` | How many automatic backups to keep |
+
+## Report notifications
+
+Reports always land in the Studio Desk's **Reports** tab. Optionally, get a ping too. Pick one, restart, then press **Send Test Ping** on the Reports tab.
+
+| Env var | Config key | Default | What it does |
+|---|---|---|---|
+| `REPORT_WEBHOOK_URL` | `reportWebhookUrl` | | ntfy, Discord, Slack or JSON webhook for new reports |
+| `REPORT_WEBHOOK_KIND` | `reportWebhookKind` | `auto` | `auto`, `discord`, `slack`, `ntfy` or `json` |
+| `SMTP_URL` | `smtpUrl` | | `smtp(s)://user:password@host:port` for report emails |
+| `REPORT_EMAIL_TO` / `REPORT_EMAIL_FROM` | `reportEmailTo` / `reportEmailFrom` | | Who report emails go to and come from |
+| `PUBLIC_ISSUES_URL` | `publicIssuesUrl` | | Adds an "Open a public issue instead" button when forwarding a report. Use `https://github.com/Twelve47Studios/brushfall_release/issues/new` |
+
+**Phone notifications with ntfy (easiest, free, no account):**
+
+1. Install the **ntfy** app ([Android](https://play.google.com/store/apps/details?id=io.heckel.ntfy) / [iPhone](https://apps.apple.com/app/ntfy/id1625396347)).
+2. Tap **+** and subscribe to a topic. Pick something hard to guess, because anyone who knows the topic name can read it, e.g. `brushfall-rivera-7k3q`.
+3. Set `REPORT_WEBHOOK_URL=https://ntfy.sh/brushfall-rivera-7k3q`.
+
+**Discord or Slack:** create an incoming webhook for a channel (Discord: *Channel settings → Integrations → Webhooks*; Slack: the *Incoming Webhooks* app) and paste its URL into `REPORT_WEBHOOK_URL`.
+
+**Email (Gmail example):**
+
+```sh
+SMTP_URL=smtps://you%40gmail.com:abcdabcdabcdabcd@smtp.gmail.com:465
+REPORT_EMAIL_TO=you@gmail.com
+REPORT_EMAIL_FROM=you@gmail.com
+```
+
+Turn on 2-Step Verification in your Google account, create an **App password** at <https://myaccount.google.com/apppasswords>, and use those 16 letters as the password. Never use your normal Gmail password. Write the `@` in your address as `%40` inside `SMTP_URL`. Other providers work the same way with their SMTP host and port.
+
+Notifications include the report's title and kind, and a link to it in the Studio Desk (set `PUBLIC_URL` so the link works from your phone). They never include screenshots.
+
+## Updates and support links
+
+| Env var | Config key | Default | What it does |
+|---|---|---|---|
+| `UPDATE_FEED_URL` | `updateFeedUrl` | | An update feed (JSON) to check instead of the container registry |
+| `DONATE_URL_PROJECT` | `donateUrlProject` | Brushfall's support page | The "Support Brushfall" link |
+| `DONATE_URL_HOST` | `donateUrlHost` | | Your own optional "help keep this server running" link |
+| `MEASURE_BANDWIDTH` | `measureBandwidth` | off | Count bytes sent per realm for the Overview card (needs a restart) |
+
+Realm Link settings are on the [Realm Link](Realm-Link#link-settings) page.

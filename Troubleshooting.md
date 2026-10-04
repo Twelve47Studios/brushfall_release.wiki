@@ -1,0 +1,44 @@
+# Troubleshooting
+
+## Start with the doctor
+
+`brushfall doctor` checks your Node version, the port, data folder permissions and disk space, and tells you what to fix.
+
+- **Docker:** `docker compose exec brushfall brushfall doctor`
+- **Download:** `node brushfall.mjs doctor`
+
+`brushfall status` shows whether the server is running, who's online, the latest backup and the version.
+
+## Common problems
+
+| Problem | Try this |
+|---|---|
+| "Port 8080 is already in use" | Something else is using it. Set `BRUSHFALL_PORT=8090` (Docker) or `PORT=8090` (download), restart, then use that port in the address |
+| `docker: command not found` or "Cannot connect to the Docker daemon" | Docker isn't installed or isn't running. Start Docker Desktop (Windows, macOS) and wait for the whale icon to settle. On Linux: `sudo systemctl start docker` |
+| "permission denied" when running `docker` on Linux | Run `sudo usermod -aG docker $USER`, then log out and back in |
+| `node` isn't recognised / "Brushfall needs Node.js 24" | Install Node.js 24 from <https://nodejs.org>, then open a **new** terminal |
+| `./start.sh: Permission denied` | Run `sh start.sh` instead (or `chmod +x start.sh` once) |
+| Phone says "Your connection is not private" | Expected with `TLS=self-signed`: tap **Advanced → Proceed** once per device |
+| Other devices can't connect | Use the computer's address rather than `localhost` (the Studio Desk's **Hosting** tab shows it), allow Node/Docker through the firewall, and make sure both devices are on the same Wi-Fi (not a guest network) |
+| A relative can't sign up | Check **Approvals** in the Studio Desk, or send them an invite link (**Invites**) |
+| Forgot the admin password | Make a new admin with `brushfall admin create NewName`, sign in, then manage the old account in **Players** |
+| Locked out by 2-step sign-in | Another admin can turn it off (Players → your name → **Turn Off 2-Step Sign-In**), or make a new admin with `brushfall admin create` |
+| A kid's hero is stuck somewhere | `brushfall unstuck HeroName` sends them back to the nearest Easel |
+| "Data folder is not writable" | Download: run as the user that owns the folder. Docker: the volume must be writable by user id 1000 |
+| The Studio Desk says "no public releases yet" | Harmless: the update check couldn't find a release to compare with yet |
+| Something broke after an update | Restore last night's backup (see [Backups](Backups)) and pin the previous version with `BRUSHFALL_TAG` (Docker). Then [tell us](https://github.com/Twelve47Studios/brushfall_release/issues/new/choose) |
+| Tunnel or Tailscale address doesn't work | Check `TUNNEL_TOKEN` / `TS_AUTHKEY` in `.env`, that you started with the right `--profile`, and look at `docker compose logs cloudflared` or `docker compose logs tailscale` |
+| Caddy can't get a certificate | Your domain must point at this machine, and ports 80 and 443 must be open to the internet. See `docker compose logs caddy` |
+
+## See what the server is saying
+
+- **Docker:** `docker compose logs -f brushfall` (Ctrl+C to stop watching)
+- **Download:** the messages are in the `start.cmd` / Terminal window
+- **systemd:** `journalctl -u brushfall -f`
+
+## Still stuck?
+
+- Ask in the issue tracker with the **Help with hosting** form: <https://github.com/Twelve47Studios/brushfall_release/issues/new/choose>
+- Or email **brushfallgame@gmail.com** with the output of `brushfall doctor` and `brushfall status`.
+
+Please leave out passwords, invite links, tokens and keys.

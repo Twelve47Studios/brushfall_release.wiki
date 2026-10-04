@@ -1,0 +1,69 @@
+# Choosing a Setup
+
+Answer one question: **who's playing, and where are they?**
+
+```
+Everyone plays in our house, on our Wi-Fi?
+ └─ yes → "Just our house"              (nothing to set up beyond the Quick Start)
+ └─ no  → Family and friends elsewhere, but a handful of people, and this computer is often on?
+           └─ yes → "Family and friends from home"   (Cloudflare Tunnel or Tailscale, no router changes)
+           └─ no  → Lots of people, or it must always be on?
+                     └─ "Bigger community / always-on"  (a small cloud server + your own domain + Caddy)
+```
+
+## Docker or a download?
+
+| | Docker (recommended) | Download |
+|---|---|---|
+| You install | Docker Desktop (Windows, macOS) or Docker (Linux, Pi) | Node.js 24 |
+| Start it | `docker compose up -d` | double-click `start.cmd` (Windows) or run `./start.sh` |
+| Starts with the computer | Yes, by itself | You set that up (a [systemd service](Linux#run-it-as-a-service-download) on Linux) |
+| Update | `docker compose pull` then `docker compose up -d` | Download the new version and unpack it over the old one (see [Updating](Updating)) |
+| HTTPS, tunnels, Tailscale | Built-in add-ons | Built-in self-signed HTTPS; tunnels you run yourself |
+
+Both run exactly the same Brushfall. Pick Docker unless you can't install it. Downloads are on the [Releases page](https://github.com/Twelve47Studios/brushfall_release/releases).
+
+## Just our house
+
+1. Do the [Quick Start](Quick-Start), or the download steps on the [Windows](Windows), [macOS](macOS) or [Linux](Linux) page.
+2. Open the Studio Desk, then the **Hosting** tab. Each device scans the QR code to join. (`brushfall start` shows the same code in the terminal.)
+3. **Turn on HTTPS, even at home.** See [HTTPS at home](#https-at-home) below.
+4. The family defaults are right for home: sign-ups need your approval, chat is filtered, room for 20 players.
+
+### HTTPS at home
+
+Browsers only allow some features on secure (`https://`) pages: installing Brushfall as an app on a phone or tablet, game controllers on some devices, and full screen on others.
+
+1. **Docker:** open `.env` and set:
+   ```sh
+   TLS=self-signed
+   ```
+   **Download:** open `data/brushfall.config.json` (made by `node brushfall.mjs init`, see your computer's page) and add this line just after the first `{`:
+   ```json
+   "tls": "self-signed",
+   ```
+2. Restart: `docker compose up -d` (Docker), or close and start `start.cmd` / `start.sh` again (download).
+3. Open `https://<this computer's address>:8080` on each device. It shows a scary-looking "not private" warning **once**. Tap **Advanced → Continue / Proceed**, and you're done.
+
+That warning is safe to accept here: the certificate came from your own computer.
+
+## Family and friends from home
+
+Your computer stays at home, but grandparents and cousins play from their houses. You don't need to touch your router. You have two good choices, **Cloudflare Tunnel** (a normal web address, needs a domain) or **Tailscale** (no domain, private by default). Both are explained step by step on [Playing From Outside Home](Playing-From-Outside-Home).
+
+## Bigger community / always-on
+
+For a larger group, or if your home computer sleeps, rent a small cloud server (any provider's ~$5/month Linux server), point a domain at it and let Caddy handle HTTPS. See [Playing From Outside Home → Always-on with Caddy](Playing-From-Outside-Home#always-on-with-caddy-https).
+
+## How big a computer do I need?
+
+The game server is light. In load tests one realm with **200 players** used about 6 ms of each 50 ms game tick, and **500 players** about 19 ms, well within budget on a single modern CPU core. Each connected player uses roughly **8 KB/s** (about 60 kbit/s) of upload bandwidth.
+
+| Players online | Computer | Memory | Home upload speed |
+|---|---|---|---|
+| up to 20 (a family) | Raspberry Pi 4/5, an old laptop, a NAS | 1 GB free | 2 Mbit/s |
+| up to 50 | any recent PC or a $5 VPS (1 vCPU) | 1–2 GB | 5 Mbit/s |
+| up to 150 | 2 vCPU VPS or a desktop | 2 GB | 15 Mbit/s |
+| 300–500 | 2–4 vCPU dedicated cores | 4 GB | 40+ Mbit/s (use a VPS) |
+
+`MAX_PLAYERS` caps each realm; extra players wait in a short queue. The Studio Desk's **Overview → How hard is the server working?** card shows live memory, tick times and connections.

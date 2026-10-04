@@ -1,0 +1,85 @@
+# Family and Kid Safety
+
+Brushfall is made for families. Your server is your own little world: nobody gets in unless you let them, and the grown-ups decide how each child plays.
+
+There are two places to set things up:
+
+- **In the game, Settings → Family** (for every parent): your kids' chat, play time, Safe Paths, party invites and painting.
+- **The Studio Desk** (for the host): who can join, the server's default chat, reports and moderation. See [Studio Desk](Studio-Desk).
+
+![The Family panel](https://raw.githubusercontent.com/Twelve47Studios/brushfall_release/main/assets/screenshots/family-panel.png)
+
+## Parent controls in the Family panel
+
+Sign in with your grown-up account and open **Settings → Family**. Make or link your kids' accounts there (see [Inviting Your Family](Inviting-Your-Family#accounts-for-kids)), then choose for each child:
+
+### Chat
+
+| Choice | What it means |
+|---|---|
+| **Open** | Normal chat, with the always-on filter |
+| **Family filter** | A stricter filter (recommended) |
+| **Quick phrases** | They can only send friendly ready-made phrases. Great for little ones |
+| **Off** | No player chat at all |
+
+If you don't choose, the child uses the server's default (`DEFAULT_CHAT_MODE`, normally Family filter). A World Helper or admin can set a stricter limit on any account; parents can make it stricter still, but never looser.
+
+### Play time
+
+- **Daily play time:** Off, 30, 60, 90 or 120 minutes, or **Custom** (in 15-minute steps).
+- **Quiet hours:** a time window when they can't play, for example 20:00 until 07:00 (adjust in 30-minute steps). It follows your local time.
+- **+15 Minutes Today:** a one-tap bonus for special days.
+
+Kids get friendly heads-ups at 10, 5 and 1 minutes left ("Five more minutes! Find a safe spot to stop."). When time's up, the game says goodbye gently and saves everything. If they're in the middle of a fight, it waits a little for the fight to finish first.
+
+### Safe Paths
+
+**Safe Paths** keeps a child out of areas that are much too hard for their hero, unless you're with them.
+
+- A soft "wet paint" edge stops them from wandering into a zone well above their level. If a family grown-up is nearby in their party, they can go together.
+- If they defeat the same creature over and over (not for a quest), that kind of creature gets sleepy for them for a few minutes, nudging them back toward their quests.
+
+### Party invites
+
+- **Family only** (default): only family, and people already in their party, can invite them.
+- **Anyone on this server:** any hero can send an invite. They can always say no.
+
+### Ask a grown-up before painting
+
+When on, a child playing a **Sprout** hero (the kid-friendly autopilot heroes) needs a grown-up to open the paint tools. The grown-up answers a quick multiplication question to unlock them. The same check guards **Report a Problem** for Sprout heroes.
+
+### Always follow me
+
+When on, your child starts following you right away when you tap **Follow me!** in a party. Moving on their own stops it.
+
+## The host's safety settings
+
+| Setting | What to choose |
+|---|---|
+| `REGISTRATION` | `approval` or `invite` (see [Inviting Your Family](Inviting-Your-Family)). Never `open` on the internet |
+| `DEFAULT_CHAT_MODE` | `filtered` (default), or `presets` for a world of younger kids, or `off` |
+| `MAX_PLAYERS` | A sensible cap so the world never gets crowded |
+| `REGISTRATION_CAPTCHA` | Leave on `auto` so bots can't sign up |
+
+More in [All Settings](All-Settings).
+
+## Reports and moderation
+
+Kids can tap **Report a Problem** in the game: something broke, art looks wrong, an idea, or **someone was unkind**.
+
+- **Every report stays on your server.** You'll find them in the Studio Desk under **Reports**.
+- "Someone was unkind" reports are visible to admins and World Helpers only (never Framers), and they can **never** be forwarded to the Brushfall project.
+- Act calmly: mute or give a time out first, then talk to the families involved. Everything moderators do is recorded in the **Log**.
+
+## Good habits for hosts
+
+- **Know who's in.** Approve only people you know.
+- **No personal details in names.** Encourage fun hero names instead of real names, schools or towns.
+- **Keep the admin account grown-up only,** with 2-step sign-in on.
+- **Give a trusted grown-up the World Helper role** so you're not the only one who can help.
+- **Talk about it.** Tell your kids what to do if someone is unkind: tap **Report a Problem** and tell a grown-up. They're never in trouble for reporting.
+- **Dinner time?** Use the Studio Desk's **Message** tab ("Dinner in 10 minutes!") to tell everyone at once.
+
+## Privacy
+
+Your world lives in one folder on your own computer. Your server never sends accounts, chats, paintings, reports or statistics to the Brushfall project. The only thing it asks the internet on its own is "what's the newest version?" (see [Updating](Updating)).
