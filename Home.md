@@ -1,19 +1,38 @@
-# Welcome to the Brushfall wiki
+# Welcome to Brushfall 🎨
 
-**Brushfall** is a cozy, comedic, family-friendly painted MMO that you host yourself, for your family and friends. It's a personal project by Nicholas Schiavi, free with no ads, and nothing is for sale in the game.
+![A meadow full of Brushfall heroes and critters at the edge of the unpainted world](https://raw.githubusercontent.com/Twelve47Studios/brushfall_release/main/assets/screenshots/hero.png)
 
-> **Early access preview.** Things may change between versions. See [PREVIEW](https://github.com/Twelve47Studios/brushfall_release/blob/main/PREVIEW.md).
+**Brushfall: The Unfinished World** is a cozy, comedic online adventure for the whole family, and you host it yourself, at home. The world is a painting the Maker never finished. You and your family explore it as teapots, axolotls, crows, snails, moths, mushrooms and doodles, and every step paints it back in. Team up against bosses with very strong opinions, repaint the world's art together in the Atelier, and let the littlest ones tag along as Sprouts.
+
+It runs in any web browser (computers, tablets, phones), it's free for families, and there are no ads and nothing for sale. Your world lives on your own computer, and only the people you invite can join.
+
+These guides are written for grown-ups who have never run a server before. If you can copy and paste, you've got this.
+
+> 🌱 **Early access:** every release is a preview of the game, so features will change as the world gets painted in. See [PREVIEW.md](https://github.com/Twelve47Studios/brushfall_release/blob/main/PREVIEW.md). Brushfall is free for personal, family and non-commercial hosting: see [License in Plain Words](License-in-Plain-Words).
 
 ## Start here
-1. **[Quick Start](Quick-Start)**: the fastest way, with Docker.
-2. Not sure which setup? **[Choosing a Setup](Choosing-a-Setup)**, or go straight to **[Windows](Windows)**, **[macOS](macOS)**, **[Linux](Linux)** or **[Raspberry Pi](Raspberry-Pi)**.
-3. **[Becoming the Admin](Becoming-the-Admin)**, then **[Inviting Your Family](Inviting-Your-Family)**.
-4. Set up **[Family and Kid Safety](Family-and-Kid-Safety)** (Safe Paths, chat, play time).
 
-## Running your server
-[Studio Desk](Studio-Desk) · [Playing From Outside Home](Playing-From-Outside-Home) · [Realm Link](Realm-Link) · [Backups](Backups) · [Updating](Updating) · [All Settings](All-Settings)
+1. **[Quick Start](Quick-Start)**: get a world running with Docker in about 10 minutes.
+   Not sure Docker suits you? Read **[Choosing a Setup](Choosing-a-Setup)** first, or pick your computer: [Windows](Windows) · [macOS](macOS) · [Linux](Linux) · [Raspberry Pi](Raspberry-Pi)
+2. **[Becoming the Admin](Becoming-the-Admin)**: make your grown-up account and open the [Studio Desk](Studio-Desk).
+3. **[Inviting Your Family](Inviting-Your-Family)**: invite links, QR codes, and making accounts for the kids.
+4. **[Family and Kid Safety](Family-and-Kid-Safety)**: chat settings, Safe Paths, play time and quiet hours, per child.
+5. **Play!** Brew a cup of tea (or a teapot) and finish the painting together.
 
-## Help
-[Troubleshooting](Troubleshooting) · [FAQ](FAQ) · [License in Plain Words](License-in-Plain-Words) · [Supporting Brushfall](Supporting-Brushfall)
+## When you're ready for more
 
-Downloads: **[Releases](https://github.com/Twelve47Studios/brushfall_release/releases)** · Problems or ideas: **[Issues](https://github.com/Twelve47Studios/brushfall_release/issues)**
+- **[Playing From Outside Home](Playing-From-Outside-Home)**: so Grandma can join from her house
+- **[Realm Link](Realm-Link)**: two households sharing one world
+- **[Backups](Backups)** and **[Updating](Updating)**: keep your world safe and fresh
+- **[All Settings](All-Settings)**: every knob, explained
+
+## Need a hand?
+
+- **[Troubleshooting](Troubleshooting)** and the **[FAQ](FAQ)**
+- [Ask for help or report a bug](https://github.com/Twelve47Studios/brushfall_release/issues/new/choose)
+- [Downloads and release notes](https://github.com/Twelve47Studios/brushfall_release/releases)
+- Email: **brushfallgame@gmail.com**
+
+---
+
+Brushfall is a personal passion project made by **Nicholas Schiavi**. It's free, ad-free, and donations never unlock anything. If your family enjoys it, you can **[support it on GitHub Sponsors](https://github.com/sponsors/Twelve47Studios)** or read about other ways to help in **[Supporting Brushfall](Supporting-Brushfall)**. Thank you for playing.
