@@ -1,5 +1,9 @@
 ### [Brushfall](Home)
 
+**Playing**
+- [How to Play](How-to-Play)
+- [Stats](Stats)
+
 **Get started**
 - [Quick Start (Docker)](Quick-Start)
 - [Choosing a Setup](Choosing-a-Setup)
