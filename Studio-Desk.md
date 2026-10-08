@@ -51,6 +51,8 @@ Search and filter everyone. Tap a name to see their heroes, chat and account, an
 - mute, give a time out, kick or ban (with a reason that goes in the Log),
 - set a chat limit, rename, **Reset Password** or **Turn Off 2-Step Sign-In**.
 
+Each hero has its own buttons too: **Get Unstuck**, **Rename**, **Move to Account…**, **Gift…**, and **Make a Sprout** / **Make a Regular Hero** to switch Sprout mode on or off. A hero who is playing right now switches straight away: their big Sprout buttons appear (or go), they get a note in chat, and nobody is logged out. Sprout mode isn't available in Hardcore.
+
 **Deleted heroes** can be found at the bottom.
 
 ## Invites

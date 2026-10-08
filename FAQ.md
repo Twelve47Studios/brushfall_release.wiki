@@ -48,7 +48,7 @@ Brushfall has two realms. **Cozy Canvas** is the classic adventure: fall over, g
 
 ### What's a Sprout hero?
 
-A kid-friendly hero with a helpful autopilot, so even little ones can join in. Sprouts play in the Cozy Canvas realm.
+A kid-friendly hero with a helpful autopilot, so even little ones can join in. Sprouts play in the Cozy Canvas realm. An admin can switch any Cozy Canvas hero to or from a Sprout on the Studio Desk (**Players**, then the hero's **Make a Sprout** / **Make a Regular Hero** button), even while they're playing.
 
 ### Can we change the art?
 
