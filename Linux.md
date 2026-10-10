@@ -46,18 +46,19 @@ You need **Node.js 24**. Use your distribution's packages if they offer version 
 
 ```sh
 mkdir -p ~/brushfall && cd ~/brushfall
-# Pick the newest version from https://github.com/Twelve47Studios/brushfall_release/releases
-VERSION=0.2.0
+# Put the newest version number from https://github.com/Twelve47Studios/brushfall_release/releases here,
+# without the "v" (for example 0.1.1-early.122)
+VERSION=
 curl -fsSLO https://github.com/Twelve47Studios/brushfall_release/releases/download/v$VERSION/brushfall-server-$VERSION.tar.gz
 curl -fsSLO https://github.com/Twelve47Studios/brushfall_release/releases/download/v$VERSION/SHA256SUMS.txt
 sha256sum --check --ignore-missing SHA256SUMS.txt
 tar -xzf brushfall-server-$VERSION.tar.gz
 node brushfall.mjs init --server-name "The Rivera Family Studio"
 node brushfall.mjs admin create YourName
-./start.sh
+sh start.sh
 ```
 
-`sha256sum` should print `OK`. Your world is saved in `~/brushfall/data`. **Never delete `data`.**
+`sha256sum` should print `OK`. Leave the terminal open while people play, and press Ctrl+C to stop the server. Your world is saved in `~/brushfall/data`. **Never delete `data`.**
 
 On this wiki, `brushfall <command>` means `node brushfall.mjs <command>`, run in that folder. See [Command Line Tool](Command-Line-Tool) for every command.
 
@@ -84,9 +85,9 @@ After=network.target
 User=brushfall
 WorkingDirectory=/opt/brushfall
 Environment=DATA_DIR=/var/lib/brushfall
-ExecStart=/usr/bin/node brushfall-server.mjs
-# The Studio Desk "Restart" button exits with code 75; systemd brings it straight back.
-Restart=always
+# The launcher restarts Brushfall when asked (Studio Desk "Restart", updates) and installs updates.
+ExecStart=/usr/bin/node brushfall-launcher.mjs
+Restart=on-failure
 
 [Install]
 WantedBy=multi-user.target

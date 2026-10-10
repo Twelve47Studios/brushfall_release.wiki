@@ -16,12 +16,12 @@ Everyone plays in our house, on our Wi-Fi?
 | | Docker (recommended) | Download |
 |---|---|---|
 | You install | Docker Desktop (Windows, macOS) or Docker (Linux, Pi) | Node.js 24 |
-| Start it | `docker compose up -d` | double-click `start.cmd` (Windows) or run `./start.sh` |
+| Start it | `docker compose up -d` | double-click `start.cmd` (Windows) or run `sh start.sh` |
 | Starts with the computer | Yes, by itself | You set that up (a [systemd service](Linux#run-it-as-a-service-download) on Linux) |
-| Update | `docker compose pull` then `docker compose up -d` | Download the new version and unpack it over the old one (see [Updating](Updating)) |
+| Update | **Update now** in the Studio Desk, or `docker compose pull` then `docker compose up -d` | **Update now** in the Studio Desk, or `node brushfall.mjs update` (see [Updating](Updating)) |
 | HTTPS, tunnels, Tailscale | Built-in add-ons | Built-in self-signed HTTPS; tunnels you run yourself |
 
-Both run exactly the same Brushfall. Pick Docker unless you can't install it. Downloads are on the [Releases page](https://github.com/Twelve47Studios/brushfall_release/releases).
+Both run exactly the same Brushfall. Pick Docker unless you can't install it. Downloads are on the [Releases page](https://github.com/Twelve47Studios/brushfall_release/releases). Brushfall is in early access, so every release there is a preview.
 
 ## Just our house
 
@@ -42,7 +42,7 @@ Browsers only allow some features on secure (`https://`) pages: installing Brush
    ```json
    "tls": "self-signed",
    ```
-2. Restart: `docker compose up -d` (Docker), or close and start `start.cmd` / `start.sh` again (download).
+2. Restart: `docker compose up -d` (Docker), or close and start `start.cmd` / `sh start.sh` again (download).
 3. Open `https://<this computer's address>:8080` on each device. It shows a scary-looking "not private" warning **once**. Tap **Advanced → Continue / Proceed**, and you're done.
 
 That warning is safe to accept here: the certificate came from your own computer.
@@ -57,13 +57,13 @@ For a larger group, or if your home computer sleeps, rent a small cloud server (
 
 ## How big a computer do I need?
 
-The game server is light. In load tests one realm with **200 players** used about 6 ms of each 50 ms game tick, and **500 players** about 19 ms, well within budget on a single modern CPU core. Each connected player uses roughly **8 KB/s** (about 60 kbit/s) of upload bandwidth.
+The game server is light. In load tests one realm with **200 players** used about 6 ms of each 50 ms game tick, and **500 players** about 19 ms, well within budget on a single modern CPU core. Each connected player uses up to about **15 KB/s** (about 120 kbit/s) of upload bandwidth during a fight, less when things are calm.
 
 | Players online | Computer | Memory | Home upload speed |
 |---|---|---|---|
-| up to 20 (a family) | Raspberry Pi 4/5, an old laptop, a NAS | 1 GB free | 2 Mbit/s |
-| up to 50 | any recent PC or a $5 VPS (1 vCPU) | 1–2 GB | 5 Mbit/s |
-| up to 150 | 2 vCPU VPS or a desktop | 2 GB | 15 Mbit/s |
-| 300–500 | 2–4 vCPU dedicated cores | 4 GB | 40+ Mbit/s (use a VPS) |
+| up to 20 (a family) | Raspberry Pi 4/5, an old laptop, a NAS | 1 GB free | 3 Mbit/s |
+| up to 50 | any recent PC or a $5 VPS (1 vCPU) | 1–2 GB | 8 Mbit/s |
+| up to 150 | 2 vCPU VPS or a desktop | 2 GB | 20 Mbit/s |
+| 300–500 | 2–4 vCPU dedicated cores | 4 GB | 60+ Mbit/s (use a VPS) |
 
 `MAX_PLAYERS` caps each realm; extra players wait in a short queue. The Studio Desk's **Overview → How hard is the server working?** card shows live memory, tick times and connections.

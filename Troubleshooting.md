@@ -4,18 +4,18 @@
 
 ## Start with the doctor
 
-`brushfall doctor` checks your Node version, the port, data folder permissions and disk space, and tells you what to fix.
+`brushfall doctor` checks your Node version, your settings file, data folder permissions, disk space and the port. If your world is open to the internet, it also checks HTTPS and sign-ups. It tells you what to fix.
 
 - **Docker:** `docker compose exec brushfall brushfall doctor`
 - **Download:** `node brushfall.mjs doctor`
 
-`brushfall status` shows whether the server is running, who's online, the latest backup and the version.
+`brushfall status` shows whether the server is running, the version, how many accounts and heroes you have, your admins, the latest backup and whether an update is ready.
 
 ## Common problems
 
 | Problem | Try this |
 |---|---|
-| "Port 8080 is already in use" | Something else is using it. Set `BRUSHFALL_PORT=8090` (Docker) or `PORT=8090` (download), restart, then use that port in the address |
+| "port is already allocated", "address already in use", or the doctor says "port 8080 is used by another program" | Something else is using it. Set `BRUSHFALL_PORT=8090` (Docker) or `PORT=8090` (download), restart, then use that port in the address |
 | `docker: command not found` or "Cannot connect to the Docker daemon" | Docker isn't installed or isn't running. Start Docker Desktop (Windows, macOS) and wait for the whale icon to settle. On Linux: `sudo systemctl start docker` |
 | "permission denied" when running `docker` on Linux | Run `sudo usermod -aG docker $USER`, then log out and back in |
 | `node` isn't recognised / "Brushfall needs Node.js 24" | Install Node.js 24 from <https://nodejs.org>, then open a **new** terminal |
@@ -27,8 +27,8 @@
 | Locked out by 2-step sign-in | Another admin can turn it off (Players → your name → **Turn Off 2-Step Sign-In**), or make a new admin with `brushfall admin create` |
 | A kid's hero is stuck somewhere | `brushfall unstuck HeroName` sends them back to the nearest Easel |
 | "Data folder is not writable" | Download: run as the user that owns the folder. Docker: the volume must be writable by user id 1000 |
-| The Studio Desk says "no public releases yet" | Harmless: the update check couldn't find a release to compare with yet |
-| Something broke after an update | Restore last night's backup (see [Backups](Backups)) and pin the previous version with `BRUSHFALL_TAG` (Docker). Then [tell us](https://github.com/Twelve47Studios/brushfall_release/issues/new/choose) |
+| "Couldn't check for updates" | Harmless: your world runs fine offline. It usually means the computer can't reach the internet, or (with "no release has been published to the update feed yet") there's nothing to compare with yet |
+| Something broke after an update | **Studio Desk › Settings › Updates › Go back** to the version you had before. If the world itself looks wrong, restore the backup made just before the update (see [Backups](Backups)). Then [tell us](https://github.com/Twelve47Studios/brushfall_release/issues/new/choose) |
 | Tunnel or Tailscale address doesn't work | Check `TUNNEL_TOKEN` / `TS_AUTHKEY` in `.env`, that you started with the right `--profile`, and look at `docker compose logs cloudflared` or `docker compose logs tailscale` |
 | Caddy can't get a certificate | Your domain must point at this machine, and ports 80 and 443 must be open to the internet. See `docker compose logs caddy` |
 

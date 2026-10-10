@@ -53,7 +53,7 @@ Heart is care for others.
 | Stat | What it does |
 |---|---|
 | **Armor** | Takes a bite out of hits you take. Full effect on weapon hits, about a third of the effect on paint (spells). |
-| **Crit %** | Adds straight to your critical hit chance. A critical hit does **1.6 times** the damage or healing. |
+| **Crit %** | Adds straight to your critical hit chance. A critical hit does **1.75 times** the damage, and a critical heal heals **1.6 times** as much. |
 | **Haste %** | Makes your weapon swing faster, your casts shorter and the short wait between abilities shorter. It does not shorten long cooldowns. |
 
 ## The numbers on your Character window
@@ -82,6 +82,11 @@ Armor cuts a share of the damage from each hit:
 > share blocked = armor ÷ (armor + 60 + 18 × the attacker's level)
 
 So armor counts for less against higher-level foes, and it never blocks more than **75%** of a hit. Weapon hits feel the full share. Paint (spell) hits feel about a third of it.
+
+### Creatures above and below your level
+The level gap matters too.
+- Against a creature **higher** than you, each level of difference takes **9%** off your damage (but you always do at least 35%), and you miss more often: **3%**, plus **5%** for each level it's above you (up to 60%).
+- Against a creature **lower** than you, you miss just **3%** of the time, and you do **3%** more damage per level of difference (up to 15%).
 
 ## Attack power and spell power
 

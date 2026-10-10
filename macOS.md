@@ -53,10 +53,10 @@ In Terminal:
 cd ~/brushfall
 node brushfall.mjs init --server-name "The Rivera Family Studio"
 node brushfall.mjs admin create YourName
-./start.sh
+sh start.sh
 ```
 
-If you see "permission denied", run `sh start.sh` instead. If macOS asks whether "node" may accept incoming connections, click **Allow**.
+If macOS asks whether "node" may accept incoming connections, click **Allow**.
 
 Leave the Terminal window open while people play. Press Ctrl+C to stop the server.
 

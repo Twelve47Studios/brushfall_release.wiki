@@ -5,9 +5,9 @@
 1. Open the Studio Desk (`/admin`) and go to **Invites**.
 2. Choose how many people can use it (1, 5, 20 or unlimited) and when it expires (1 day, 1 week, 30 days or never). Add a note if you like ("Cousins").
 3. Press **Make Invite**.
-4. Send the link by message or email, or let people scan the QR code with their phone camera.
+4. Press **Copy Link** and send it by message or email, or let people scan the QR code with their phone camera.
 
-People who sign up with an invite link get straight in, without waiting for approval. You can cancel an invite any time, and anyone who already joined keeps their account.
+People who sign up with an invite link get straight in, without waiting for approval. You can **Cancel Invite** any time, and anyone who already joined keeps their account.
 
 From a terminal:
 
@@ -19,7 +19,7 @@ brushfall invite create --uses 5 --days 7 --note "Cousins"
 
 ## Who can sign up: `REGISTRATION`
 
-Set `REGISTRATION` in `.env` (Docker) or `"registration"` in `brushfall.config.json` (download), then restart.
+The easiest way is the Studio Desk: **Settings → Who can join**, then **Save Changes**. It takes effect right away. You can also set `REGISTRATION` in `.env` (Docker) or `"registration"` in `brushfall.config.json` (download), then restart. A value set in `.env` wins, and the Studio Desk shows it with a lock.
 
 | Mode | What happens | Good for |
 |---|---|---|
@@ -28,7 +28,7 @@ Set `REGISTRATION` in `.env` (Docker) or `"registration"` in `brushfall.config.j
 | `open` | Anyone can sign up straight away | A private home network only |
 | `closed` | Nobody new | When everyone's already in |
 
-**Approvals:** when someone asks to join, the Studio Desk's **Approvals** tab ("Who's knocking?") shows a badge. Only approve people you know. If you don't recognise a sign-up, press **Turn Away**.
+**Approvals:** when someone asks to join, the Studio Desk's **Approvals** tab ("Who's knocking?") shows a badge, and so does the **Studio** button in the game for World Helpers and admins (its **New Players** tab). Only approve people you know. If you don't recognise a sign-up, press **Turn Away**.
 
 *(Older setups: fixed codes in `INVITE_CODES` still work, but they never expire, so prefer invite links.)*
 
@@ -37,14 +37,16 @@ Set `REGISTRATION` in `.env` (Docker) or `"registration"` in `brushfall.config.j
 Grown-ups can make accounts for their kids, or link accounts the kids already have, right in the game:
 
 1. Sign in to the game with **your** (grown-up) account.
-2. Open **Settings → Family**.
-3. Press **Make a Child Account** (choose a painter name, password and chat) or **Link Existing Account** (you'll need that account's password, so nobody can link an account that isn't theirs).
+2. Open **Settings → More → Family**.
+3. Press **Make a Child Account** (choose a painter name, password and chat, then **Make Account**) or **Link Existing Account** (you'll need that account's password, so nobody can link an account that isn't theirs, then **Link Account**).
+
+On an `approval` server, a new child account waits for a World Helper or admin to approve it, like any sign-up (it shows "Waiting for approval" in your Family panel, and "Family account made by" your name in Approvals). Accounts made by a World Helper or admin are ready straight away. When sign-ups are `closed`, nobody can make new child accounts.
 
 Then set chat, play time, Safe Paths and more for each child. See [Family and Kid Safety](Family-and-Kid-Safety).
 
 ![The Family panel](https://raw.githubusercontent.com/Twelve47Studios/brushfall_release/main/assets/screenshots/family-panel.png)
 
-Admins can also link a grown-up and a kid from the Studio Desk's **Families** tab.
+Admins can also link a grown-up and a kid from the Studio Desk's **Families** tab: type both account names and press **Link**.
 
 ## Joining from tablets and phones
 

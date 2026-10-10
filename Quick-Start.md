@@ -96,7 +96,7 @@ Run these in your `brushfall` folder.
 | See what it's doing | `docker compose logs -f brushfall` (Ctrl+C to stop watching) |
 | Stop it | `docker compose down` |
 | Start it again | `docker compose up -d` |
-| Update to the newest version | `docker compose pull` then `docker compose up -d` |
+| Update to the newest version | **Update now** in the Studio Desk, or `docker compose pull` then `docker compose up -d` |
 | Check everything is OK | `docker compose exec brushfall brushfall doctor` |
 
 Every `brushfall <command>` on this wiki works with Docker as `docker compose exec brushfall brushfall <command>`. See [Command Line Tool](Command-Line-Tool) for every command.

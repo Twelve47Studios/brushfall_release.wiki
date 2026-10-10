@@ -95,7 +95,7 @@ REGISTRATION_CAPTCHA=on
 MAX_PLAYERS=150
 ```
 
-(With a download, `node brushfall.mjs init --profile community --force` writes the same community settings.) Add **World Helpers**, and go through the checklist below.
+(With a download, `node brushfall.mjs init --profile community --server-name "Your Server Name" --force` writes the same community settings. `--force` replaces your whole `brushfall.config.json`, so redo any other changes you made there.) Add **World Helpers**, and go through the checklist below.
 
 ## Keeping an internet server safe
 

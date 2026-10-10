@@ -10,7 +10,7 @@ Most things you'll ever need are in the **Studio Desk** (`http://your-server:808
 | [Windows download](#windows-download) | `node brushfall.mjs <command>` in the Brushfall folder |
 | [macOS or Linux download](#macos-or-linux-download) | `node brushfall.mjs <command>` in the Brushfall folder |
 | [Raspberry Pi](#raspberry-pi) | same as Linux |
-| [Linux service (systemd)](#linux-service-systemd) | `sudo -u brushfall DATA_DIR=/var/lib/brushfall node /opt/brushfall/brushfall.mjs <command>` |
+| [Linux service (systemd)](#linux-service-systemd) | `sudo -u brushfall env DATA_DIR=/var/lib/brushfall node /opt/brushfall/brushfall.mjs <command>` |
 
 Not sure which one you have? If you started Brushfall with `docker compose up`, it's Docker. If you double-clicked `start.cmd` or ran `./start.sh`, it's a download.
 
@@ -27,7 +27,7 @@ docker compose exec brushfall brushfall admin create YourName
 docker compose exec brushfall brushfall backup
 ```
 
-The first `brushfall` is the name of the container, the second is the tool. Brushfall must be running (`docker compose up -d`) for `exec` to work.
+The first `brushfall` is the service name from `docker-compose.yml`, the second is the tool. Brushfall must be running (`docker compose up -d`) for `exec` to work.
 
 **Restoring a backup** is the one exception, because the server has to be stopped first:
 
@@ -98,8 +98,8 @@ Same as [Linux](#macos-or-linux-download). If you manage the Pi from another com
 If you set Brushfall up as a service ([Linux guide](Linux)), run commands as the service's user, with its data folder, so files keep the right owner:
 
 ```sh
-sudo -u brushfall DATA_DIR=/var/lib/brushfall node /opt/brushfall/brushfall.mjs status
-sudo -u brushfall DATA_DIR=/var/lib/brushfall node /opt/brushfall/brushfall.mjs backup
+sudo -u brushfall env DATA_DIR=/var/lib/brushfall node /opt/brushfall/brushfall.mjs status
+sudo -u brushfall env DATA_DIR=/var/lib/brushfall node /opt/brushfall/brushfall.mjs backup
 ```
 
 (Change `/opt/brushfall` and `/var/lib/brushfall` if you used other folders.) To restore a backup, stop the service first: `sudo systemctl stop brushfall`, run `restore`, then `sudo systemctl start brushfall`.
@@ -112,20 +112,24 @@ Write these after the prefix for your setup (for example `docker compose exec br
 
 | Command | What it does |
 |---|---|
-| `status` | Is it running? Players online, backups, version, update available |
+| `status` | Is it running? Version, accounts, admins, last backup, and whether an update is available |
 | `doctor` | Checks this computer is ready to host and tells you what to fix |
-| `admin create <name>` | Make an admin account (asks for a password) |
+| `init` | First-time setup: create the data folder and `brushfall.config.json` (`--server-name "Our Studio"`, `--profile family` or `community`, `--registration`, `--port`, `--public-url`, `--donate-url-host`; `--force` rewrites the settings file, never the world) |
+| `start` | Start the server (the download's `start.cmd` and `./start.sh` do the same job) |
+| `admin create <name>` | Make an admin account. Asks for a password, or use `--password`. `--role framer` makes a Framer instead |
 | `admin promote <name> <role>` | Change a role: `player`, `framer`, `moderator` or `admin` |
-| `invite create` | Make an invite link and QR code (`--uses 5`, `--days 7`, `--note "Cousins"`) |
-| `backup` | Back up now (safe while the server runs) |
+| `invite create` | Make an invite link and QR code. One use and 7 days unless you say otherwise: `--uses 5`, `--days 30`, `--note "Cousins"` (`0` = unlimited) |
+| `backup` | Back up now (safe while the server runs). `--keep 10` keeps more |
 | `backups` | List backups |
 | `restore <file>` | Restore a backup (stop the server first; your current world is backed up first) |
-| `update` | Install the latest version now (`--check` to only look) |
-| `reports` | Player reports, newest first |
-| `unstuck <hero>` | Send a stuck hero back to the nearest Easel |
-| `event start <kind>` | Start an event: `double_xp`, `bonus_loot` or `cozy_weekend` (`--hours 48`) |
-| `link status` | Realm Link: linked servers and sync ([Realm Link](Realm-Link)) |
-| `init` | First-time setup: create the data folder and settings |
+| `update` | Install the newest version now and restart (`--check` to only look) |
+| `reports` | Player reports, newest first (`--status new`, `--category bug`, `--limit 20`) |
+| `unstuck <hero>` | Send a stuck hero back to the nearest Easel (`--realm pve` or `hardcore` if two heroes share the name) |
+| `event start <kind>` | Start an event: `double_xp`, `bonus_loot` or `cozy_weekend` for 24 hours (`--hours 48`, up to a week). `event status` shows it, `event end` stops it |
+| `link status` | Realm Link: linked servers and sync. Also `link pair`, `link handoff`, `link takeover` and `link leave` ([Realm Link](Realm-Link)) |
 | `--help` | List every command and option |
+| `--version` | Show the version |
+
+`unstuck`, `event` and `link` talk to the running server, so Brushfall must be on (when it's off, `link status` shows what it last knew). `status`, `doctor`, `reports` and `link status` also take `--json` for scripts.
 
 **Something not working?** `doctor` is the best first step. Then see [Troubleshooting](Troubleshooting), or [ask for help](https://github.com/Twelve47Studios/brushfall_release/issues/new/choose) and paste what `status` says (it never includes passwords).

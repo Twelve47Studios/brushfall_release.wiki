@@ -1,9 +1,18 @@
 # How to Play
 
-Welcome to Brushfall! This page gets you playing. For every key and button, open **Settings (F10) → Controls** in the game. For a guided look at your screen, **Settings → Show Me Around Again** has Dab point out every bar and button.
+Welcome to Brushfall! This page gets you playing. For every key and button, open **Settings (F10) → Controls** in the game.
 
 Guides:
 - **[Stats](Stats)**: what Might, Finesse, Wit, Grit and Heart do, with the real numbers.
+
+## Your first minutes
+
+- **Making a hero:** pick a side, a folk, a calling and a name. Can't choose? **Surprise me** on the first step picks all of it (and a silly name) and takes you to the name to check.
+- **A short story** plays when you arrive (about half a minute). Tap anywhere to turn the page. Tap **Skip**, or hold Esc or A, to skip it. Two more short pages of the story come later: when your first big boss cools down, and the first time you reach Glazebrook Ford. **Settings → More → Replay intro** plays the ones you've seen again.
+- **Want someone to show you around?** Once per account, a card asks. **Show me around** brings Dab, a friendly dab of paint who pops up with a tip now and then (about eight in all, never two close together, never in a fight). **I'll find my own way** means no helper at all: the world shows you instead. Ability buttons glow when a creature is in reach, the bag and quest buttons bounce the first time you need them, and a bar on your screen shimmers once the first time it matters. Change your mind any time in **Settings → Play → Show me around**. Dab's own **That's enough, thanks** button sends him off too.
+- Sprout heroes never see the card: their grown-up decides, in **Grown-up Settings** or the **Family** panel.
+- **Practice yard:** just outside your starting town is a little fenced yard with three **Giggle Dummies**. Try your moves on them: they giggle, never hit back and never fall over.
+- **How's it going?** Now and then, at a break (back in town after a quest, after a level-up, or when play time is nearly up), three little painted faces ask. A tap answers; it goes away by itself if you'd rather not. It asks at most once a play session. **Settings → Play → Ask how it is going** turns it off, and a host can turn it off for the whole server.
 
 ## Getting around
 
@@ -11,44 +20,81 @@ Guides:
 |---|---|---|---|
 | Walk | W A S D or the arrows | Thumb pad (bottom left), or tap the ground | Left stick |
 | Turn the camera | Right-drag, or Q / E | One-finger drag | Right stick |
-| Zoom | Mouse wheel | Pinch | |
+| Zoom | Mouse wheel | Pinch | Hold LT and RT, then D-pad up or down |
 | Walk somewhere | Left-click the ground | Tap the ground | |
-| Jump | Space | The jump button | |
-| Auto-run | T | | |
-| Camera behind you | V | | |
+| Jump | Space | The jump button | A, out of a fight (Sprouts: D-pad up) |
+| Auto-run | T | | Press the left stick |
+| Camera behind you | V | | Press the right stick |
 
 ## Quests
 
 - People with a **!** over their head have a quest for you. Walk up and press **F** (or tap the big round button) to talk.
-- Your quests show on the right of the screen. **Quests (L)** opens the full log.
-- **Show the way** paints a trail on the ground to your next step, and you walk it yourself.
+- Your quests show on the right of the screen. **Quests (L)** opens the full log. The quest you're tracking shows a picture of what to find, with a stamp for each one; tap the picture to hear what to do. **Settings → Play → Quest pictures** switches back to plain words.
+- Tap or click someone, a plant, treasure or a door to walk over and use it (on a touch screen, tapping a creature walks you into reach). Settings › Controls › "Click to go and use" turns this off.
+- **Show the way** (Shift+G) paints a trail on the ground to your next step, and you walk it yourself.
 - **Take me there** (G) walks you along the trail. Move yourself and you take over; the trail stays.
-- Some steps aren't a place, like learning a talent, wearing new gear or crafting. For those, Take me there has Dab point at the button you need, with a button that opens it.
+- Some steps aren't a place, like learning a talent, wearing new gear or crafting. For those, Take me there opens the menu you need (with Dab on, he points at its button first). A painting step opens the Atelier on the very picture the quest asks for.
 - When a quest is done, a **?** shows over the person to bring it back to.
+- **Follow the road.** The first time you walk into one of the road's places, its name shows for a moment, and the map draws the road (painted where you've been, pencil where you haven't). Your first hour is one painted road out of town: four little places, each with someone who lives there and a few quests (the Crayon Field, Teacup Terrace, Gobbler Meadow and the Kiln Yard for the Vivid Accord; Puddle Shallows, the Bookworm Stacks, Toad Bog and the Lily Pad Court for the Gentle Smudge). Finish a place's quests and the next stretch of road paints itself in. You go home to town twice, for a painting and a cheer. Doing just the road's quests gets you about one level per place.
+- **Glazebrook Ford** (levels 5 to 7) is where both sides' roads meet: a stilt bridge, a tea tent on each bank, and a big crowned puddle you'll want friends for. From there the road goes on to the Smeared Middle and its Midway Mixing Post (levels 7 to 10).
+- Some everyday quests (gathering, shopping, waving, teaming up, trading) only appear when they make sense, like when you're standing by a sparkly plant or another hero is close. They give a small present instead of experience.
 
 ## Fighting
 
 - **Tab** picks the next creature in front of you, or click (tap) it.
-- Your abilities are on the action bar: **1 to 0**, then **-** and **=** (on a touch screen, the round buttons at the bottom right).
+- Your abilities are on the action bar: **1 to 0**. On a touch screen they're the big round buttons at the bottom right: the first six in an arc, the rest behind the **more** button (three dots).
+- Press an attack with nothing picked and it picks a creature in reach for you.
+- In town your ability buttons step aside while you shop and chat. They come back the moment you need them. **Settings → Controls → Always show my abilities** keeps them on screen.
 - **R** turns your weapon's auto-attack on and off. Right-clicking a creature attacks it.
 - **Z** drinks from your Health quick slot, and **`** uses your Ink quick slot.
 - Abilities use **Ink** (the blue bar). It refills by itself, faster when you're not fighting.
 - Out of a fight, your health and Ink come back quickly.
+- **Big boss moves wind up first.** A ring rolls out on the ground for a big splash, or a wedge for a big swing. Step out of it!
+- **With a controller:** **RB** and **LB** pick the next or last creature, **A B X Y** are actions 1 to 4, and holding **LT** or **RT** swaps them to actions 5 to 8 or 9 and 10. **D-pad up** talks and uses, **D-pad left** and **right** drink from your quick slots, **Start** opens the menu and **Select** opens the map and party. Change any button in **Settings → Controls**.
 
 ## Friends and parties
 
 - **Party (O)** invites friends. Right-click (or long-press) another hero to invite them, trade, follow them and more.
+- **F1 to F5** target you and your party members. **J** looks at (inspects) the hero you have targeted.
 - **H** follows the party member you have targeted. **Shift+H** asks everyone to follow you.
 - **X** puts a "meet here" flag where your mouse is, for the whole party.
 - **Enter** opens chat.
-- **Sprouts** (young kids playing with a grown-up) can press **Y**, or the Sprout button, to follow their grown-up automatically.
+- Grown-ups can press **Y** (or the Sprout button) to let their own hero walk with the party leader and help by itself.
+
+## Sprouts (young painters)
+
+A Sprout hero is for a young child. Its helper is always on: it follows the grown-up leading the party, fights, heals, and hands quests in. Nothing is ever lost: a knocked-out Sprout gets a little dizzy and pops back up.
+- **Tap (or click) anything** to go and do it: talk, pick up, or attack.
+- **Paint** opens the Atelier straight from the Sprout bar (not during a fight). When a quest asks for a painting, it opens on that very picture (so does tapping the quest's picture card), and the Little Atelier shows that picture first.
+- At a shop a Sprout gets two big buttons: **Sell my extras** (things it doesn't need: junk, gear it can't wear or that isn't better) and **Buy a snack**.
+- A Sprout playing on its own is only offered quests it can finish by itself. With a controller: **D-pad up** jumps and **RB** is Take me there. A Sprout who reads a little gets Take me there on its bar while a step means walking somewhere to look or gather.
+- **Hit it!** does your hero's best move. On a keyboard any spare letter or number is Hit it!; on a controller it's **A** (**B** Cheer, **X** Heal, **Y** Use).
+- **Use** shows a picture and a word for what it will do right now (Talk, Take, Pick, Open). Every hero's use button does this too.
+- Chat starts folded for Sprouts and shows only messages from people, with friendly phrases one tap away. Children's accounts find game messages in their own **Game** tab.
+- Your quest is a **picture card**: what to find, and stamps that fill with paint. Tap it to hear it.
+- Bosses sometimes take a breather and glow. That's the moment: **Hit it!** and they wobble.
+- On the child's own screen, **Settings › More › Grown-up Settings** (after a grown-up question) changes How much help, Voices, Kid-readable text, interface size and calm motion without logging out. Chat, play time, Safe Paths, party invites and painting settings for a linked child change only in the grown-up's own Family panel.
+- Grown-ups can also pick **How much help** for each child in **Settings, More, Family**: **Can't read yet** (the game plays for them; they press Hit it!) or **Reads a little** (three moves of their own on **1 2 3**, controller **A B X**, and they tap quests themselves).
+- Invite a Sprout and they join your party straight away: there's nothing for them to accept. (Children's accounts still only take invites from family.) Switched to another of your heroes? Just invite your Sprout again: they come over from your old party.
+- In a party, grown-ups can press **Say It** in the Party panel to have a Sprout's screen read its quest out loud, and **Drop** to take a quest off the Sprout's list (one it can't do yet; it can pick it up again later).
+
+## Little houses
+
+The little houses in the towns, the teapot cottages, Mrs Pourwell's cottage and the toadstool cottage have doors you can open.
+- **Go in:** walk up to a house and its door glows and wiggles. Walk into it yourself, or press **F** / **A** / tap **Open**. Your party comes too. Leave by the same door.
+- **Play:** everything inside does something. Each home has six toys, and the cupboard is always one of them. Walk up to a toy and press Use (or tap it): bounce on the bed, sit in the chair, whistle the kettle, wake the clock's silly bird, play the xylophone (stand on the keys for different notes), pop the toy box, open the cupboard for a snack (one a day in each home), make faces in the mirror, and switch the lights off to see the stars.
+- **Nothing fights indoors.** The ability buttons go away; Hit it! and your moves just make a puff of confetti.
+- **Find the mouse:** every home hides a little doodle mouse. Tap it to get that home's sticker. Open the **Sticker Book** (the book button in the menu) to see the stickers you've found and the outlines of the ones still to find.
+- **Your art on the wall:** each home has a picture frame. Use it to paint a picture for that home (the same Atelier as always).
 
 ## Painting
 
 Brushfall is a painted world, and you can paint it.
-- **Atelier** (the brush button) is where you paint. Your paintings go to a grown-up for approval, then show up in everyone's world.
+- **Atelier** (the brush button) is where you paint. Your paintings go to your server's grown-ups (the Framers) for approval, then show up in everyone's world. While a painting waits, you already see it in your own world.
 - **Right-click** (or long-press) almost anything and pick **Paint this**, or press **U** to paint what you have targeted.
 - Approved paintings also give your party small helpful buffs when you stand near them.
+- **Little painters** (Sprouts who can't read yet) get the Little Atelier: tap a picture, pick a pot, paint and stamp, then tap the big check. Paint stays inside the picture, and a trail leads you to it in the world.
+- Parents can hang or send back their own child's paintings in **Settings, More, Family**. If a painting comes back, you'll see why and can paint it again.
 
 ## Getting stronger
 
@@ -56,8 +102,10 @@ Brushfall is a painted world, and you can paint it.
 - **Sketchbook (N)** is where you spend talent points.
 - **Spellbook (P)** lists your abilities. Drag them onto your action bar.
 - **Character (C)** shows your gear and stats. **Bags (B)** holds everything you carry; tap gear to wear it.
+- **Map (M)** shows the world and your road. Blank paper is the part you haven't explored yet.
+- Heroes can grow up to **level 20**.
 - **Crafting (K)** makes things from what you gather, once you've learned a profession from a trainer.
 
 ## Something wrong?
 
-Press **F8** (or the **!** button in the menu) to report a problem. It sends a picture of your screen to your server's grown-ups.
+Press **F8** (or **Report a Problem** in the menu) to report a problem. It sends a picture of your screen to your server's grown-ups.

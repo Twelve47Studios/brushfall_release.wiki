@@ -1,14 +1,14 @@
-# Welcome to Brushfall 🎨
+# Welcome to Brushfall
 
 ![A meadow full of Brushfall heroes and critters at the edge of the unpainted world](https://raw.githubusercontent.com/Twelve47Studios/brushfall_release/main/assets/screenshots/hero.png)
 
-**Brushfall: The Unfinished World** is a cozy, comedic online adventure for the whole family, and you host it yourself, at home. The world is a painting the Maker never finished. You and your family explore it as teapots, axolotls, crows, snails, moths, mushrooms and doodles, and every step paints it back in. Team up against bosses with very strong opinions, repaint the world's art together in the Atelier, and let the littlest ones tag along as Sprouts.
+**Brushfall: The Unfinished World** is a cozy, comedic online adventure for the whole family, and you host it yourself, at home. The world is a painting the Maker never finished. You and your family explore it as teapots, axolotls, crows, snails, moths, mushrooms and doodles, and every step paints it back in. Walk a road of quests from your starting town to Glazebrook Ford, team up against bosses with very strong opinions, step inside the little houses to play with silly toys and hunt for stickers, and repaint the world's art together in the Atelier. Dab, a friendly guide, shows new players around if they'd like, and the littlest ones can join as Sprouts, even before they can read.
 
 It runs in any web browser (computers, tablets, phones), it's free for families, and there are no ads and nothing for sale. Your world lives on your own computer, and only the people you invite can join.
 
 These guides are written for grown-ups who have never run a server before. If you can copy and paste, you've got this.
 
-> 🌱 **Early access:** every release is a preview of the game, so features will change as the world gets painted in. See [PREVIEW.md](https://github.com/Twelve47Studios/brushfall_release/blob/main/PREVIEW.md). Brushfall is free for personal, family and non-commercial hosting: see [License in Plain Words](License-in-Plain-Words).
+> **Early access:** every release is a preview of the game, so features will change as the world gets painted in. See [PREVIEW.md](https://github.com/Twelve47Studios/brushfall_release/blob/main/PREVIEW.md). Brushfall is free for personal, family and non-commercial hosting: see [License in Plain Words](License-in-Plain-Words).
 
 ## Start here
 
@@ -17,12 +17,13 @@ These guides are written for grown-ups who have never run a server before. If yo
 2. **[Becoming the Admin](Becoming-the-Admin)**: make your grown-up account and open the [Studio Desk](Studio-Desk).
 3. **[Inviting Your Family](Inviting-Your-Family)**: invite links, QR codes, and making accounts for the kids.
 4. **[Family and Kid Safety](Family-and-Kid-Safety)**: chat settings, Safe Paths, play time and quiet hours, per child.
-5. **Play!** Brew a cup of tea (or a teapot) and finish the painting together.
+5. **Play!** Brew a cup of tea (or a teapot) and finish the painting together. New players: [How to Play](How-to-Play) and [Stats](Stats).
 
 ## When you're ready for more
 
 - **[Playing From Outside Home](Playing-From-Outside-Home)**: so Grandma can join from her house
 - **[Realm Link](Realm-Link)**: two households sharing one world
+- **[Command Line Tool](Command-Line-Tool)**: the `brushfall` commands, and where to type them
 - **[Backups](Backups)** and **[Updating](Updating)**: keep your world safe and fresh
 - **[All Settings](All-Settings)**: every knob, explained
 

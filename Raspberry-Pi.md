@@ -54,5 +54,5 @@ The image works on the Pi as-is. Open **http://brushfall.local:8080** from any d
 
 - **Give the Pi a fixed address** in your router's settings ("DHCP reservation"), so the address doesn't change.
 - **Tailscale works great on a Pi** for playing from outside home. See [Playing From Outside Home](Playing-From-Outside-Home).
-- Updating is the same as everywhere: `docker compose pull && docker compose up -d`. See [Updating](Updating).
+- Updating is the same as everywhere: one button in the Studio Desk, or `docker compose pull && docker compose up -d`. See [Updating](Updating).
 - Without Docker, the [Linux download steps](Linux#option-b-download-no-docker) also work on a 64-bit Pi.

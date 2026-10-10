@@ -4,14 +4,14 @@ Brushfall is made for families. Your server is your own little world: nobody get
 
 There are two places to set things up:
 
-- **In the game, Settings → Family** (for every parent): your kids' chat, play time, Safe Paths, party invites and painting.
-- **The Studio Desk** (for the host): who can join, the server's default chat, reports and moderation. See [Studio Desk](Studio-Desk).
+- **In the game, Settings → More → Family** (for every parent): your kids' chat, play time, Safe Paths, party invites, painting and how much help their Sprout heroes get.
+- **The Studio Desk** (for the host): who can join, the server's default chat, reports and moderation, and every family's settings on the **Families** tab. See [Studio Desk](Studio-Desk).
 
 ![The Family panel](https://raw.githubusercontent.com/Twelve47Studios/brushfall_release/main/assets/screenshots/family-panel.png)
 
 ## Parent controls in the Family panel
 
-Sign in with your grown-up account and open **Settings → Family**. Make or link your kids' accounts there (see [Inviting Your Family](Inviting-Your-Family#accounts-for-kids)), then choose for each child:
+Sign in with your grown-up account and open **Settings → More → Family**. Make or link your kids' accounts there (see [Inviting Your Family](Inviting-Your-Family#accounts-for-kids)), then choose for each child:
 
 ### Chat
 
@@ -32,6 +32,15 @@ If you don't choose, the child uses the server's default (`DEFAULT_CHAT_MODE`, n
 
 Kids get friendly heads-ups at 10, 5 and 1 minutes left ("Five more minutes! Find a safe spot to stop."). When time's up, the game says goodbye gently and saves everything. If they're in the middle of a fight, it waits a little for the fight to finish first.
 
+### How much help for Sprout heroes
+
+A **Sprout** is a hero for a young child: it follows its grown-up, never has to start over, and gets big, simple buttons. Pick one of two picture cards for each child:
+
+- **Can't read yet:** the game plays for them, and they press a big **Hit it!** button.
+- **Reads a little:** they get three moves of their own and tap quests themselves.
+
+It changes at once, even mid-game. The host can turn any hero into a Sprout (or back) from the Studio Desk: see [Studio Desk](Studio-Desk#making-a-hero-a-sprout).
+
 ### Safe Paths
 
 **Safe Paths** keeps a child out of areas that are much too hard for their hero, unless you're with them.
@@ -46,11 +55,25 @@ Kids get friendly heads-ups at 10, 5 and 1 minutes left ("Five more minutes! Fin
 
 ### Ask a grown-up before painting
 
-When on, a child playing a **Sprout** hero (the kid-friendly autopilot heroes) needs a grown-up to open the paint tools. The grown-up answers a quick multiplication question to unlock them. The same check guards **Report a Problem** for Sprout heroes.
+When on, a child playing a **Sprout** hero needs a grown-up to open the paint tools. The grown-up answers a quick multiplication question (or types a word shown in capitals) to unlock them. Sprout heroes always need the same check for **Report a Problem**, **Grown-up Settings** and the Family panel.
 
-### Always follow me
+### Paintings waiting
+
+When your child sends a painting from the Atelier, it shows up here. Press **Hang It** to put it in the world, or **Send Back** and pick a kind reason your child will hear. A Framer can still review it in the Studio Desk too. Hosts can turn this off with `PARENTS_HANG_CHILD_ART=false`.
+
+### More choices
+
+- **Show me around:** whether Dab, the friendly helper, pops up with tips.
+- **Sign my paintings:** when on, your child's hero name (never the account name) shows on their hung paintings. When off, it says "a mystery apprentice".
+- **Other heroes can inspect their gear:** turn it off to keep their gear private. A child can turn it off, but only a grown-up can turn it back on.
+
+### Always follow me when we're in a party
 
 When on, your child starts following you right away when you tap **Follow me!** in a party. Moving on their own stops it.
+
+## Grown-up Settings on your child's screen
+
+Sitting next to your child? On a Sprout hero or a child's account, open **Settings → More → Grown-up Settings** (after the grown-up check). You can change **How much help**, Dab the helper, Voices, Kid-readable text, interface size and calm motion without logging out. On a child's account it also lists the safety settings you chose (chat, play time, Safe Paths, party invites, painting) so they can see them; you change those in your own Family panel.
 
 ## The host's safety settings
 
@@ -60,6 +83,8 @@ When on, your child starts following you right away when you tap **Follow me!** 
 | `DEFAULT_CHAT_MODE` | `filtered` (default), or `presets` for a world of younger kids, or `off` |
 | `MAX_PLAYERS` | A sensible cap so the world never gets crowded |
 | `REGISTRATION_CAPTCHA` | Leave on `auto` so bots can't sign up |
+| `JOIN_NOTICES` | Who hears "Mia picked up a brush!" when a hero arrives: `all` (default), `family` or `off` |
+| `PARENTS_HANG_CHILD_ART` | `true` (default) lets parents hang their own child's paintings; `false` leaves it to Framers |
 
 More in [All Settings](All-Settings).
 
@@ -69,7 +94,7 @@ Kids can tap **Report a Problem** in the game: something broke, art looks wrong,
 
 - **Every report stays on your server.** You'll find them in the Studio Desk under **Reports**.
 - "Someone was unkind" reports are visible to admins and World Helpers only (never Framers), and they can **never** be forwarded to the Brushfall project.
-- Act calmly: mute or give a time out first, then talk to the families involved. Everything moderators do is recorded in the **Log**.
+- Act calmly: mute or give a time out first, then talk to the families involved. A World Helper or admin can also set a stricter chat limit for an account (Studio Desk → **Players**). Everything moderators do is recorded in the **Log**.
 
 ## Good habits for hosts
 

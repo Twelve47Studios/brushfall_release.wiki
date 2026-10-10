@@ -10,10 +10,17 @@ When a new version is ready, a green strip shows up at the top of every Studio D
 
 - **What's new** opens the release notes: new quests, fixes and so on.
 - **Update now** gives anyone playing a 5-minute heads-up in the game, then updates and restarts. Players reconnect on their own.
+- **Update right away** (the smaller button) skips the heads-up: players see one quick line ("The painters are giving the world a quick fresh coat. Back in a moment!") and are disconnected for a moment. Handy when nobody's playing. While a countdown runs, **Skip the wait** does the same.
 - **Update tonight** does the same at night (4:00 AM unless you pick another time), while everyone's asleep.
 - Changed your mind? While the countdown runs, click **Cancel**.
 
 That's all. You don't need a terminal, and you don't download anything yourself.
+
+## You'll hear about it in the game too
+
+If you're an admin and you're playing when a new version turns up, Dab brings you a little card: **Update now**, **Update right away**, **What's new** or **Later**. Each admin sees it once per version. While an update is planned, a small chip by the menu says when, with a **Cancel** button.
+
+If you set up report notifications (ntfy, Discord, Slack or email, see [All Settings](All-Settings#report-notifications)), you also get one ping for each new version.
 
 ## What Brushfall does for you
 
@@ -32,6 +39,10 @@ In **Studio Desk → Settings → Updates**, **Get updates from** lets you choos
 
 - **Stable** (the default): tested releases. Best for most families.
 - **Early builds (every change, may be rough)**: every change to Brushfall as soon as it's made. Their names look like `0.1.1-early.57`, and the banner says *"A new early build (abc1234) is ready"*. You get new things first, and now and then a rough edge. If an early build doesn't start properly, Brushfall goes back to the version you had, just like with stable updates.
+
+Early builds come with their own **What's new**: the changes since the previous early build, in plain words.
+
+Brushfall looks for new builds every 10 minutes on Early builds and every hour on Stable. GitHub keeps the list cached for up to 5 minutes, so a brand-new build can take a few minutes to appear. Click **Check now** in the Updates card to look right away.
 
 The card also shows which version and build you're running, e.g. *"You're on Brushfall 0.1.1-early.57 (build abc1234)"*. When you switch channels, Brushfall checks the new channel right away.
 
@@ -90,8 +101,8 @@ Update the server that's **standing by** first, then the one running the realm. 
 
 ## Something went wrong?
 
-- **"Brushfall went back to 0.1.0 because …"**: the new version didn't start properly, so your world stayed on the old one. Nothing is lost. Try again later, or [open an issue](https://github.com/Twelve47Studios/brushfall_release/issues/new/choose) and paste the reason.
+- **"Brushfall 0.2.0 didn't start properly, so Brushfall went back to 0.1.0 by itself"**: the new version didn't answer within a minute, so your world stayed on the old one. The message ends with **Why:** and the reason. Nothing is lost. Try again later, or [open an issue](https://github.com/Twelve47Studios/brushfall_release/issues/new/choose) and paste the reason.
 - **"Couldn't check for updates right now"**: your server couldn't reach the internet, or GitHub was busy. Your world runs fine offline, and Brushfall checks again later.
 - **The world looks wrong after an update**: click **Go back** in **Settings → Updates**. If you need to, restore the backup made just before the update (see [Backups](Backups)).
 
-**Privacy:** the update check only asks "what's the newest version?" (it reads a small public file about every 6 hours). It sends nothing about your server or your family.
+**Privacy:** the update check only asks "what's the newest version?" (it reads a small public file every hour on Stable, every 10 minutes on Early builds). It sends nothing about your server or your family.

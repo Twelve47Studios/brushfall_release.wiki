@@ -24,7 +24,7 @@ Anything with a modern web browser: computers, tablets and phones, with mouse an
 
 ### How many people can play?
 
-A Raspberry Pi handles a family (up to about 20 online), and a small cloud server a few hundred. See [How big a computer do I need?](Choosing-a-Setup#how-big-a-computer-do-i-need)
+A Raspberry Pi handles a family (up to about 20 online). A small cloud server handles about 50, and a bigger one with a few cores a few hundred. See [How big a computer do I need?](Choosing-a-Setup#how-big-a-computer-do-i-need)
 
 ### Is it safe for my kids?
 
@@ -32,7 +32,7 @@ It's made for them. Only people you approve can join, chat is filtered by defaul
 
 ### Does my server send anything to you?
 
-No. The only thing it does on its own is ask "what's the newest version?" about every 6 hours. Reports reach the Brushfall project only if an admin chooses to forward one, after reviewing exactly what's included, through their own email or browser.
+No. The only thing it does on its own is ask "what's the newest version?": once an hour, or every 10 minutes if you follow early builds. That question sends nothing about your server. Reports reach the Brushfall project only if an admin chooses to forward one, after reviewing exactly what's included, through their own email or browser.
 
 ### Can grandparents in another house play?
 
@@ -48,11 +48,15 @@ Brushfall has two realms. **Cozy Canvas** is the classic adventure: fall over, g
 
 ### What's a Sprout hero?
 
-A kid-friendly hero with a helpful autopilot, so even little ones can join in. Sprouts play in the Cozy Canvas realm. An admin can switch any Cozy Canvas hero to or from a Sprout on the Studio Desk (**Players**, then the hero's **Make a Sprout** / **Make a Regular Hero** button), even while they're playing.
+A kid-friendly hero with a helpful autopilot, so even little ones can join in. In the Family panel a grown-up picks **How much help** for each child: **Can't read yet** (the game plays for them and they press one big **Hit it!** button) or **Reads a little** (three moves of their own). Sprouts play in the Cozy Canvas realm. An admin can switch any Cozy Canvas hero to or from a Sprout on the Studio Desk (**Players**, then the hero's **Make a Sprout** / **Make a Regular Hero** button), even while they're playing.
+
+### Who is Dab? Can we turn him off?
+
+Dab is a friendly flying helper who shows new players around with a few tips. Every new account is asked once whether they'd like him. Change it any time in **Settings › Play › Show me around**. Grown-ups can set it for a child in the Family panel.
 
 ### Can we change the art?
 
-Yes, that's the whole idea! Anyone can paint in the in-game **Atelier**, and a grown-up hangs the paintings they like from the [Studio Desk](Studio-Desk). Your art is yours.
+Yes, that's the whole idea! Anyone can paint in the in-game **Atelier** (little ones get a simpler **Little Atelier**). A grown-up with the admin or Framer role hangs the paintings they like from the [Studio Desk](Studio-Desk), and parents can hang their own child's paintings from the Family panel. Stand near a hung painting by you or someone in your party and the whole party gets a small boost. Your art is yours.
 
 ![The Atelier](https://raw.githubusercontent.com/Twelve47Studios/brushfall_release/main/assets/screenshots/atelier.png)
 
@@ -62,7 +66,7 @@ No. Brushfall is closed-source: you get a ready-to-run server, not the source co
 
 ### It says "preview". Is it finished?
 
-Not yet. Brushfall is in early access, so things will change and you may find bugs. Your world should carry over between versions; keep backups anyway. See [PREVIEW.md](https://github.com/Twelve47Studios/brushfall_release/blob/main/PREVIEW.md).
+Not yet. Brushfall is in early access, so things will change and you may find bugs. Your world should carry over between versions; keep backups anyway. Want every change as soon as it's made? Pick **Early builds** in **Studio Desk › Settings › Updates** (newest first, sometimes a little rough). See [Updating](Updating). See [PREVIEW.md](https://github.com/Twelve47Studios/brushfall_release/blob/main/PREVIEW.md).
 
 ### How do I report a bug or suggest an idea?
 
