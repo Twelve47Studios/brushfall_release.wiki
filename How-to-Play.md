@@ -29,6 +29,7 @@ Guides:
 ## Quests
 
 - People with a **!** over their head have a quest for you. Walk up and press **F** (or tap the big round button) to talk.
+- **Just arrived?** You start out facing the first person with a job for you, the Mayor (or Elder Whorl) calls out where to go, and a painted trail leads the way. Nothing in your quest log? The quest tracker says who has a job for you next and where; tap Show the way or Take me there.
 - Your quests show on the right of the screen. **Quests (L)** opens the full log. The quest you're tracking shows a picture of what to find, with a stamp for each one; tap the picture to hear what to do. **Settings → Play → Quest pictures** switches back to plain words.
 - Tap or click someone, a plant, treasure or a door to walk over and use it (on a touch screen, tapping a creature walks you into reach). Settings › Controls › "Click to go and use" turns this off.
 - **Show the way** (Shift+G) paints a trail on the ground to your next step, and you walk it yourself.
