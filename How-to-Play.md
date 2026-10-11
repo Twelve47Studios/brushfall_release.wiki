@@ -54,7 +54,9 @@ Guides:
 
 ## Friends and parties
 
-- **Party (O)** invites friends. Right-click (or long-press) another hero to invite them, trade, follow them and more.
+- **Party (O)** opens **Play Together**: everyone playing right now, your family first. Press **Invite** on someone who isn't in a party, or **Join** on someone who is: their leader gets a card asking to let you in. You can also right-click (or long-press) a hero, or tap a name in chat, to invite them, ask to join, trade, follow them and more.
+- **Where is everyone?** Your party frames and the Party panel say where each person is ("in Gessoshire", "in Pip's house"). Someone inside a house or a Gallery shows on your map at its door, and **Walk to** takes you there.
+- **Hop to** (party frame menu, Party panel or Play Together) jumps you straight to a party member's side, even into their house or Gallery when you could follow them in. You can't hop in the middle of a fight, and it takes a minute to recharge. Just joined a party far away? You're offered a hop to the leader.
 - **F1 to F5** target you and your party members. **J** looks at (inspects) the hero you have targeted.
 - **H** follows the party member you have targeted. **Shift+H** asks everyone to follow you.
 - **X** puts a "meet here" flag where your mouse is, for the whole party.

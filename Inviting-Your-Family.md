@@ -48,6 +48,10 @@ Then set chat, play time, Safe Paths and more for each child. See [Family and Ki
 
 Admins can also link a grown-up and a kid from the Studio Desk's **Families** tab: type both account names and press **Link**.
 
+## Two households, one adventure
+
+Is your brother's family playing on the same server? Link your families (**Settings → More → Family → Linked families**, see [Family and Kid Safety](Family-and-Kid-Safety#linked-families)), so their kids' "family only" invites let you in too. Then open **Party (O)**, press **Join** next to them, and **Hop to** them once you're in.
+
 ## Joining from tablets and phones
 
 At home, open the Studio Desk's **Hosting** tab and scan its QR code with the device's camera. For relatives in other houses, see [Playing From Outside Home](Playing-From-Outside-Home).

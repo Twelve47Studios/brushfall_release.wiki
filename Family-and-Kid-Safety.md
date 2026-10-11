@@ -50,8 +50,14 @@ It changes at once, even mid-game. The host can turn any hero into a Sprout (or 
 
 ### Party invites
 
-- **Family only** (default): only family, and people already in their party, can invite them.
+- **Family only** (default): only family (including [linked families](#linked-families)), and people already in their party, can invite them. Nobody else can ask to join a party they're in either.
 - **Anyone on this server:** any hero can send an invite. They can always say no.
+
+### Linked families
+
+Grandparents, aunts and uncles, cousins: link your family with another grown-up's in **Settings → More → Family → Linked families**. Type their account name and press **Link Families**; they say yes in their own Family panel. Then both households count as family for "family only" invites, you hear when each other arrives, and you're at the top of each other's Play Together list.
+
+Linking doesn't share your controls: only you change your own kids' settings, and only you can lift their Safe Paths. Either grown-up can press **Unlink** at any time.
 
 ### Ask a grown-up before painting
 
