@@ -66,7 +66,7 @@ Guides:
 
 ## Sprouts (young painters)
 
-A Sprout hero is for a young child. Its helper is always on: it follows the grown-up leading the party, fights, heals, and hands quests in. Nothing is ever lost: a knocked-out Sprout gets a little dizzy and pops back up.
+A Sprout hero is for a young child. When you make one, a last step asks who it's for: how well they read and how much help they want (both can change later). Its helper is always on: it follows the grown-up leading the party, fights, heals, and hands quests in. Nothing is ever lost: a knocked-out Sprout gets a little dizzy and pops back up.
 - **Tap (or click) anything** to go and do it: talk, pick up, or attack.
 - **Paint** opens the Atelier straight from the Sprout bar (not during a fight). When a quest asks for a painting, it opens on that very picture (so does tapping the quest's picture card), and the Little Atelier shows that picture first.
 - At a shop a Sprout gets two big buttons: **Sell my extras** (things it doesn't need: junk, gear it can't wear or that isn't better) and **Buy a snack**.
@@ -74,10 +74,10 @@ A Sprout hero is for a young child. Its helper is always on: it follows the grow
 - **Hit it!** does your hero's best move. On a keyboard any spare letter or number is Hit it!; on a controller it's **A** (**B** Cheer, **X** Heal, **Y** Use).
 - **Use** shows a picture and a word for what it will do right now (Talk, Take, Pick, Open). Every hero's use button does this too.
 - Chat starts folded for Sprouts and shows only messages from people, with friendly phrases one tap away. Children's accounts find game messages in their own **Game** tab.
-- Your quest is a **picture card**: what to find, and stamps that fill with paint. Tap it to hear it.
+- Your quest is a **picture card**: what to find, and stamps that fill with paint (with one short line for a Sprout who reads a little). Tap it to hear it. A Sprout who reads on their own gets the usual quest list.
 - Bosses sometimes take a breather and glow. That's the moment: **Hit it!** and they wobble.
-- On the child's own screen, **Settings › More › Grown-up Settings** (after a grown-up question) changes How much help, Voices, Kid-readable text, interface size and calm motion without logging out. Chat, play time, Safe Paths, party invites and painting settings for a linked child change only in the grown-up's own Family panel.
-- Grown-ups can also pick **How much help** for each child in **Settings, More, Family**: **Can't read yet** (the game plays for them; they press Hit it!) or **Reads a little** (three moves of their own on **1 2 3**, controller **A B X**, and they tap quests themselves).
+- On the child's own screen, **Settings › More › Grown-up Settings** (after a grown-up question) changes the hero's reading level and How much help, Voices, Kid-readable text, interface size and calm motion without logging out. Chat, play time, Safe Paths, party invites and painting settings for a linked child change only in the grown-up's own Family panel.
+- Grown-ups can also change each child's Sprout heroes in **Settings, More, Family**: the reading level (**Not reading yet**, **Reading a little**, **Reads on their own**) and **How much help**: **Play for me** (the game plays for them; they press Hit it!) or **Play with me** (three moves of their own on **1 2 3**, controller **A B X**, and they tap quests themselves).
 - Invite a Sprout and they join your party straight away: there's nothing for them to accept. (Children's accounts still only take invites from family.) Switched to another of your heroes? Just invite your Sprout again: they come over from your old party.
 - In a party, grown-ups can press **Say It** in the Party panel to have a Sprout's screen read its quest out loud, and **Drop** to take a quest off the Sprout's list (one it can't do yet; it can pick it up again later).
 
@@ -96,7 +96,7 @@ Brushfall is a painted world, and you can paint it.
 - **Atelier** (the brush button) is where you paint. Your paintings go to your server's grown-ups (the Framers) for approval, then show up in everyone's world. While a painting waits, you already see it in your own world.
 - **Right-click** (or long-press) almost anything and pick **Paint this**, or press **U** to paint what you have targeted.
 - Approved paintings also give your party small helpful buffs when you stand near them.
-- **Little painters** (Sprouts who can't read yet) get the Little Atelier: tap a picture, pick a pot, paint and stamp, then tap the big check. Paint stays inside the picture, and a trail leads you to it in the world.
+- **Little painters** (Sprouts on Play for me) get the Little Atelier, and a Sprout who isn't reading yet always gets the guide with no words: tap a picture, pick a pot, paint and stamp, then tap the big check. Paint stays inside the picture, and a trail leads you to it in the world.
 - Parents can hang or send back their own child's paintings in **Settings, More, Family**. If a painting comes back, you'll see why and can paint it again.
 
 ## Getting stronger

@@ -4,14 +4,24 @@ Brushfall is made for families. Your server is your own little world: nobody get
 
 There are two places to set things up:
 
-- **In the game, Settings → More → Family** (for every parent): your kids' chat, play time, Safe Paths, party invites, painting and how much help their Sprout heroes get.
+- **In the game, Settings → More → Family** (for every grown-up who looks after a child): your kids' chat, play time, Safe Paths, party invites, painting, and each Sprout hero's reading level and how much help it gets.
 - **The Studio Desk** (for the host): who can join, the server's default chat, reports and moderation, and every family's settings on the **Families** tab. See [Studio Desk](Studio-Desk).
 
 ![The Family panel](https://raw.githubusercontent.com/Twelve47Studios/brushfall_release/main/assets/screenshots/family-panel.png)
 
-## Parent controls in the Family panel
+## Grown-up controls in the Family panel
 
 Sign in with your grown-up account and open **Settings → More → Family**. Make or link your kids' accounts there (see [Inviting Your Family](Inviting-Your-Family#accounts-for-kids)), then choose for each child:
+
+### Grown-ups (more than one per child)
+
+A child can have several grown-ups: mum, dad, a grandparent, a step-parent (up to 6). Each child's card lists all of them. Every grown-up has the same say: any of them can change any setting below, and the others see the change the next time they open the panel (a child who is playing gets it straight away).
+
+- **Add a grown-up:** type their account name under **Grown-ups** and press **Ask**. They see "… asked you to help look after …" at the top of their own Family panel and press **Say Yes** (or **No Thanks**). It has to be a grown-up's account, not a child's.
+- **Remove:** any of the child's grown-ups can take another one off, or **Cancel** an ask that's still waiting.
+- **Unlink** on a child's card means *you* stop looking after them; their other grown-ups still do.
+- **A child always keeps at least one grown-up.** The last one can't step away or be removed. To let a child's account go entirely (say, they're old enough for their own), the host makes it a grown-up account in the Studio Desk's **Families** tab.
+- One grown-up can look after many children (up to 8), and each child can have different grown-ups, so step-families and grandparents who help with several grandchildren all fit.
 
 ### Chat
 
@@ -22,7 +32,7 @@ Sign in with your grown-up account and open **Settings → More → Family**. Ma
 | **Quick phrases** | They can only send friendly ready-made phrases. Great for little ones |
 | **Off** | No player chat at all |
 
-If you don't choose, the child uses the server's default (`DEFAULT_CHAT_MODE`, normally Family filter). A World Helper or admin can set a stricter limit on any account; parents can make it stricter still, but never looser.
+If you don't choose, the child uses the server's default (`DEFAULT_CHAT_MODE`, normally Family filter). A World Helper or admin can set a stricter limit on any account; a child's grown-ups can make it stricter still, but never looser.
 
 ### Play time
 
@@ -32,14 +42,22 @@ If you don't choose, the child uses the server's default (`DEFAULT_CHAT_MODE`, n
 
 Kids get friendly heads-ups at 10, 5 and 1 minutes left ("Five more minutes! Find a safe spot to stop."). When time's up, the game says goodbye gently and saves everything. If they're in the middle of a fight, it waits a little for the fight to finish first.
 
-### How much help for Sprout heroes
+### Sprout heroes: reading and how much help
 
-A **Sprout** is a hero for a young child: it follows its grown-up, never has to start over, and gets big, simple buttons. Pick one of two picture cards for each child:
+A **Sprout** is a hero for a young child: it follows its grown-up, never has to start over, and gets big, simple buttons. When you make one, a last step asks who it's for. Each Sprout hero keeps its own two choices, and you can change them any time in the Family panel (under each child's Sprout heroes) or in Grown-up Settings on the hero itself.
 
-- **Can't read yet:** the game plays for them, and they press a big **Hit it!** button.
-- **Reads a little:** they get three moves of their own and tap quests themselves.
+**Reading:**
 
-It changes at once, even mid-game. The host can turn any hero into a Sprout (or back) from the Studio Desk: see [Studio Desk](Studio-Desk#making-a-hero-a-sprout).
+- **Not reading yet:** pictures and voices. The quest is a picture card with no words, there are no text pop-ups, people talk out loud, and the voices stay on even if the device's Voices switch is off.
+- **Reading a little:** short words beside the pictures (one line on the quest card, what people say in the chat), and a tap on the words reads them out.
+- **Reads on their own:** the usual quest list and messages, with all the Sprout help still on.
+
+**How much help:**
+
+- **Play for me:** the game plays for them, and they press a big **Hit it!** button.
+- **Play with me:** they get three moves of their own and tap quests themselves.
+
+A new Sprout starts on whatever you pick; Sprout heroes made before this update keep the help they had, and their reading level matches it (Play for me: Not reading yet; Play with me: Reading a little). It changes at once, even mid-game. The host can turn any hero into a Sprout (or back) from the Studio Desk: see [Studio Desk](Studio-Desk#making-a-hero-a-sprout).
 
 ### Safe Paths
 
@@ -50,14 +68,16 @@ It changes at once, even mid-game. The host can turn any hero into a Sprout (or 
 
 ### Party invites
 
-- **Family only** (default): only family (including [linked families](#linked-families)), and people already in their party, can invite them. Nobody else can ask to join a party they're in either.
+- **Family only** (default): only family (every one of their grown-ups, brothers and sisters, and [linked families](#linked-families)), and people already in their party, can invite them. Nobody else can ask to join a party they're in either.
+
+**Follow me!** With "Always follow me" on, a child follows straight away when one of their grown-ups taps Follow me! in a party. If two of their grown-ups are in the party, they follow the party leader (when the leader is one of their grown-ups), otherwise the grown-up who joined the party first; a Follow me! from the other one asks the child first.
 - **Anyone on this server:** any hero can send an invite. They can always say no.
 
 ### Linked families
 
 Grandparents, aunts and uncles, cousins: link your family with another grown-up's in **Settings → More → Family → Linked families**. Type their account name and press **Link Families**; they say yes in their own Family panel. Then both households count as family for "family only" invites, you hear when each other arrives, and you're at the top of each other's Play Together list.
 
-Linking doesn't share your controls: only you change your own kids' settings, and only you can lift their Safe Paths. Either grown-up can press **Unlink** at any time.
+Linking doesn't share your controls: only your kids' own grown-ups change their settings or lift their Safe Paths (to share those, add the other grown-up to the child instead, above). Either grown-up can press **Unlink** at any time.
 
 ### Ask a grown-up before painting
 
@@ -65,7 +85,7 @@ When on, a child playing a **Sprout** hero needs a grown-up to open the paint to
 
 ### Paintings waiting
 
-When your child sends a painting from the Atelier, it shows up here. Press **Hang It** to put it in the world, or **Send Back** and pick a kind reason your child will hear. A Framer can still review it in the Studio Desk too. Hosts can turn this off with `PARENTS_HANG_CHILD_ART=false`.
+When your child sends a painting from the Atelier, it shows up here, for every one of their grown-ups. Press **Hang It** to put it in the world, or **Send Back** and pick a kind reason your child will hear. The first answer counts: if another grown-up (or a Framer) already answered, you're told so. A Framer can still review it in the Studio Desk too. Hosts can turn this off with `PARENTS_HANG_CHILD_ART=false`.
 
 ### More choices
 
@@ -79,7 +99,7 @@ When on, your child starts following you right away when you tap **Follow me!** 
 
 ## Grown-up Settings on your child's screen
 
-Sitting next to your child? On a Sprout hero or a child's account, open **Settings → More → Grown-up Settings** (after the grown-up check). You can change **How much help**, Dab the helper, Voices, Kid-readable text, interface size and calm motion without logging out. On a child's account it also lists the safety settings you chose (chat, play time, Safe Paths, party invites, painting) so they can see them; you change those in your own Family panel.
+Sitting next to your child? On a Sprout hero or a child's account, open **Settings → More → Grown-up Settings** (after the grown-up check). You can change the hero's reading level and **How much help**, Dab the helper, Voices, Kid-readable text, interface size and calm motion without logging out. On a child's account it also lists the safety settings you chose (chat, play time, Safe Paths, party invites, painting) so they can see them; you change those in your own Family panel.
 
 ## The host's safety settings
 
@@ -90,7 +110,7 @@ Sitting next to your child? On a Sprout hero or a child's account, open **Settin
 | `MAX_PLAYERS` | A sensible cap so the world never gets crowded |
 | `REGISTRATION_CAPTCHA` | Leave on `auto` so bots can't sign up |
 | `JOIN_NOTICES` | Who hears "Mia picked up a brush!" when a hero arrives: `all` (default), `family` or `off` |
-| `PARENTS_HANG_CHILD_ART` | `true` (default) lets parents hang their own child's paintings; `false` leaves it to Framers |
+| `PARENTS_HANG_CHILD_ART` | `true` (default) lets a child's grown-ups hang their paintings; `false` leaves it to Framers |
 
 More in [All Settings](All-Settings).
 

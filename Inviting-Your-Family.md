@@ -44,9 +44,11 @@ On an `approval` server, a new child account waits for a World Helper or admin t
 
 Then set chat, play time, Safe Paths and more for each child. See [Family and Kid Safety](Family-and-Kid-Safety).
 
+**More than one grown-up?** Mum, dad and grandparents can all look after the same child. Once the child's account is made, open their card in the Family panel, type the other grown-up's account name under **Grown-ups** and press **Ask**; they press **Say Yes** in their own Family panel. (A child who already has a grown-up can't be linked again with their password: ask their grown-up to add you.) See [Family and Kid Safety](Family-and-Kid-Safety#grown-ups-more-than-one-per-child).
+
 ![The Family panel](https://raw.githubusercontent.com/Twelve47Studios/brushfall_release/main/assets/screenshots/family-panel.png)
 
-Admins can also link a grown-up and a kid from the Studio Desk's **Families** tab: type both account names and press **Link**.
+Admins can also link a grown-up and a kid from the Studio Desk's **Families** tab: type both account names and press **Link** (no ask needed; do it again with another grown-up to give a child several).
 
 ## Two households, one adventure
 

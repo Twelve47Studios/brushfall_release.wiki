@@ -68,7 +68,7 @@ Search and filter everyone (by role, status, or who's online now). Tap a name to
 
 - change their role in one tap (**Make Framer**, **Make World Helper**, **Make Admin**, **Back to Player**; admins),
 - **Mute**, **Time Out** or **Kick** (World Helpers and admins), or **Ban** (admins), with a reason that goes in the Log,
-- set a chat limit (a parent can make chat stricter than yours, never looser),
+- set a chat limit (a child's grown-ups can make chat stricter than yours, never looser),
 - choose **Show me around** (whether Dab, the friendly helper, pops up with tips; admins),
 - **Rename Account**, **Reset Password** (they get a temporary password to change at their next sign-in), **Turn Off 2-Step Sign-In** or **Delete Account** (a backup is made first; admins).
 
@@ -86,7 +86,7 @@ Make invite links with a QR code: how many people, when it expires, and an optio
 
 ## Families
 
-Every family, with each kid's settings: chat, play time (and **+15 min today**), quiet hours, **Sprout help**, **Show me around**, following a grown-up and asking a grown-up before painting. To link a grown-up and a kid, type both account names and press **Link**. **Unlink** undoes it. See [Family and Kid Safety](Family-and-Kid-Safety).
+Every family, with each kid's settings: chat, play time (and **+15 min today**), quiet hours, each Sprout hero's **reading** and **help**, **Show me around**, following a grown-up and asking a grown-up before painting. A kid with several grown-ups shows under each of them, with all their grown-ups named. To link a grown-up and a kid, type both account names and press **Link** (a kid can have up to 6 grown-ups). **Unlink** takes that grown-up off the kid; on a kid's last grown-up it offers **Make Grown-Up Account** instead, so the kid's account stands on its own (a child is never left without a grown-up otherwise). Closing an account that is some child's only grown-up is refused until you do one of those. See [Family and Kid Safety](Family-and-Kid-Safety).
 
 ## First Hour
 

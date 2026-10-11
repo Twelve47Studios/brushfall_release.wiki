@@ -28,7 +28,7 @@ A Raspberry Pi handles a family (up to about 20 online). A small cloud server ha
 
 ### Is it safe for my kids?
 
-It's made for them. Only people you approve can join, chat is filtered by default (or limited to friendly phrases, or off), and parents set play time, quiet hours and Safe Paths for each child. Reports about other players stay on your server. See [Family and Kid Safety](Family-and-Kid-Safety).
+It's made for them. Only people you approve can join, chat is filtered by default (or limited to friendly phrases, or off), and each child's grown-ups (as many as you like: mum, dad, grandparents) set play time, quiet hours and Safe Paths. Reports about other players stay on your server. See [Family and Kid Safety](Family-and-Kid-Safety).
 
 ### Does my server send anything to you?
 
@@ -48,7 +48,7 @@ Brushfall has two realms. **Cozy Canvas** is the classic adventure: fall over, g
 
 ### What's a Sprout hero?
 
-A kid-friendly hero with a helpful autopilot, so even little ones can join in. In the Family panel a grown-up picks **How much help** for each child: **Can't read yet** (the game plays for them and they press one big **Hit it!** button) or **Reads a little** (three moves of their own). Sprouts play in the Cozy Canvas realm. An admin can switch any Cozy Canvas hero to or from a Sprout on the Studio Desk (**Players**, then the hero's **Make a Sprout** / **Make a Regular Hero** button), even while they're playing.
+A kid-friendly hero with a helpful autopilot, so even little ones can join in. When you make a Sprout, one more step asks who it's for: how well they read (**Not reading yet**, **Reading a little** or **Reads on their own**) and **How much help** (**Play for me**: the game plays and they press one big **Hit it!** button; **Play with me**: three moves of their own). A grown-up can change both later in Grown-up Settings or the Family panel. Sprouts play in the Cozy Canvas realm. An admin can switch any Cozy Canvas hero to or from a Sprout on the Studio Desk (**Players**, then the hero's **Make a Sprout** / **Make a Regular Hero** button), even while they're playing.
 
 ### Who is Dab? Can we turn him off?
 
