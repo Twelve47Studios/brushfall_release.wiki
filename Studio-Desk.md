@@ -124,7 +124,7 @@ Change common settings without editing files, then press **Save Changes**: world
 
 ## My Account
 
-**2-step sign-in** (strongly recommended for every admin and World Helper): **Set Up 2-Step Sign-In**, then scan the code with an authenticator app.
+**2-step sign-in** (required for every admin and World Helper on a world the internet can reach, recommended everywhere else): **Set Up 2-Step Sign-In**, then scan the code with an authenticator app.
 
 ## Support
 

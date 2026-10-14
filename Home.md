@@ -12,7 +12,7 @@ These guides are written for grown-ups who have never run a server before. If yo
 
 ## Start here
 
-1. **[Quick Start](Quick-Start)**: get a world running with Docker in about 10 minutes.
+1. **[Quick Start](Quick-Start)**: get a world running with Docker in about 10 minutes: paste one line and the setup script does the rest.
    Not sure Docker suits you? Read **[Choosing a Setup](Choosing-a-Setup)** first, or pick your computer: [Windows](Windows) · [macOS](macOS) · [Linux](Linux) · [Raspberry Pi](Raspberry-Pi)
 2. **[Becoming the Admin](Becoming-the-Admin)**: make your grown-up account and open the [Studio Desk](Studio-Desk).
 3. **[Inviting Your Family](Inviting-Your-Family)**: invite links, QR codes, and making accounts for the kids.

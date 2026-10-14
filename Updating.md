@@ -42,7 +42,7 @@ In **Studio Desk → Settings → Updates**, **Get updates from** lets you choos
 
 Early builds come with their own **What's new**: the changes since the previous early build, in plain words.
 
-Brushfall looks for new builds every 10 minutes on Early builds and every hour on Stable. GitHub keeps the list cached for up to 5 minutes, so a brand-new build can take a few minutes to appear. Click **Check now** in the Updates card to look right away.
+Brushfall looks for new builds every 10 minutes on Early builds and every hour on Stable. Click **Check now** in the Updates card to look right away: it sees a new build within a minute of it being published.
 
 The card also shows which version and build you're running, e.g. *"You're on Brushfall 0.1.1-early.57 (build abc1234)"*. When you switch channels, Brushfall checks the new channel right away.
 
@@ -64,16 +64,18 @@ docker compose pull && docker compose up -d
 
 Whichever is newer wins: if the image you pull is newer than the version Studio Desk installed, the image's version runs.
 
-Want to stay on one exact version? Set `BRUSHFALL_TAG=0.2.0` in `.env` and leave automatic updates off.
+Want every early build in the image too? Set `BRUSHFALL_TAG=early`. Want to stay on one exact version? Set `BRUSHFALL_TAG=0.2.0` in `.env` and leave automatic updates off.
 
 ## Downloads (no Docker)
 
-Start Brushfall the usual way: double-click `start.cmd` (Windows) or run `./start.sh` (Mac and Linux). Those let Brushfall update itself. If you start the server file directly (`node brushfall-server.mjs`), Studio Desk can't update by itself and tells you so.
+Start Brushfall the usual way: double-click `start.cmd` (Windows) or `start.command` (Mac), or run `./start.sh` (Mac and Linux). Those let Brushfall update itself. If you start the server file directly (`node brushfall-server.mjs`), Studio Desk can't update by itself and tells you so.
 
-Prefer a terminal? This does the same as **Update now**, without the countdown:
+Updates replace Brushfall, not the Node.js that came in your download's `runtime` folder: every version keeps running on that same Node.js. To get a newer Node.js too, download the file for your computer again and unpack it over your folder (keep `data`).
+
+Prefer a terminal? This does the same as **Update now**, without the countdown (Windows: `brushfall update`; the `brushfall-server` download: `node brushfall.mjs update`):
 
 ```sh
-node brushfall.mjs update
+./brushfall update
 ```
 
 ## Coming from version 0.1.0?

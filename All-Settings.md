@@ -5,7 +5,7 @@ Most families only ever change `SERVER_NAME` and maybe `REGISTRATION`. Everythin
 ## Where settings go
 
 - **Docker:** only the settings listed under `environment:` in `docker-compose.yml` reach the server. `DAY_CYCLE_MINUTES`, `JOIN_NOTICES`, `CHECKINS`, `PARENTS_HANG_CHILD_ART` and `HTTP_PORT` joined that list in October 2026: if setting one of them in `.env` does nothing, download the newest [`docker-compose.yml`](https://raw.githubusercontent.com/Twelve47Studios/brushfall_release/main/docker-compose.yml) over yours (your `.env` stays as it is).
-- **Download:** in `data/brushfall.config.json` (made by `node brushfall.mjs init`), using the **Config key** column. Restart the server after a change.
+- **Download:** in `data/brushfall.config.json` (made by `brushfall init`, see [Command Line Tool](Command-Line-Tool)), using the **Config key** column. Restart the server after a change.
 - **Studio Desk → Settings** changes the common ones without editing files (server name, welcome message, who can join, chat, players per realm, day length, hello notices and the check-in), and lists the rest. It saves them to `brushfall.config.json`.
 
 Environment variables win over the config file, and an empty value means "not set". A setting set in `.env` shows a painted lock in Studio Desk and can't be changed there. To change it in Studio Desk instead, empty or delete its line in `.env` and run `docker compose up -d`.
@@ -22,10 +22,10 @@ The full, commented `.env` example is here: [.env.example](https://github.com/Tw
 |---|---|---|---|
 | `SERVER_NAME` | `serverName` | `Brushfall` | Shown on the sign-in screen |
 | `MOTD` | `motd` | a friendly welcome | Message of the day |
-| `REGISTRATION` | `registration` | `approval` (from `init` and the example `.env`; `open` if nothing sets it) | Who can sign up: `approval`, `invite`, `open` or `closed`. See [Inviting Your Family](Inviting-Your-Family) |
+| `REGISTRATION` | `registration` | `approval` | Who can sign up: `approval`, `invite`, `open` or `closed`. See [Inviting Your Family](Inviting-Your-Family) |
 | `INVITE_CODES` | `inviteCodes` | none | Older fixed invite codes that never run out. Comma list (env) or array (file). Prefer invite links |
 | `ENABLED_REALMS` | `enabledRealms` | `pve,hardcore` | `pve` = Cozy Canvas (friendly), `hardcore` = Wet Paint (one life) |
-| `ADMIN_USERNAME` / `ADMIN_PASSWORD` | `admin` | | Creates this admin on start if the name is free |
+| `ADMIN_USERNAME` / `ADMIN_PASSWORD` | `admin` | | Creates this admin on start if the name is free, instead of the setup page at `/admin`. The example passwords from our guides and the most common ones are refused |
 | `MAX_PLAYERS` | `maxPlayers` | `0` (unlimited; `init` and the example `.env` use `20`) | Players per realm, e.g. `20` or `pve:60,hardcore:30`. Extra players wait in a queue |
 | `DAY_CYCLE_MINUTES` | `dayCycleMinutes` | `120` | Length of one day and night, in minutes. `0` = always daytime |
 | `JOIN_NOTICES` | `joinNotices` | `all` | Who hears "Mia picked up a brush!" when a hero arrives: `all`, `family` or `off` |
@@ -64,7 +64,7 @@ The full, commented `.env` example is here: [.env.example](https://github.com/Tw
 | `TS_AUTHKEY`, `TS_HOSTNAME` | Tailscale auth key and machine name (`--profile tailscale`) |
 | `TS_SERVE_FILE` | `tailscale-serve.json` (private) or `tailscale-funnel.json` (public) |
 | `BRUSHFALL_DOMAIN` | Your domain for Caddy (`--profile https`) |
-| `BRUSHFALL_TAG` | Image version: `latest`, or pin one like `0.2.0` |
+| `BRUSHFALL_TAG` | Image version: `latest`, `early` (every early build), or pin one like `0.2.0` |
 
 ## Backups
 

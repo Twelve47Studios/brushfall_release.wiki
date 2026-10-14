@@ -23,9 +23,9 @@ The easiest way is the Studio Desk: **Settings → Who can join**, then **Save C
 
 | Mode | What happens | Good for |
 |---|---|---|
-| `approval` (default) | Anyone with the address can ask to join. They wait in **Approvals** until a World Helper or admin says yes | Families |
+| `approval` (default, for every new server) | Anyone with the address can ask to join. They wait in **Approvals** until a World Helper or admin says yes | Families |
 | `invite` | Only people with an invite link can sign up | Friends and communities |
-| `open` | Anyone can sign up straight away | A private home network only |
+| `open` | Anyone can sign up straight away | A private home network only (refused once `PUBLIC_URL` is a public address) |
 | `closed` | Nobody new | When everyone's already in |
 
 **Approvals:** when someone asks to join, the Studio Desk's **Approvals** tab ("Who's knocking?") shows a badge, and so does the **Studio** button in the game for World Helpers and admins (its **New Players** tab). Only approve people you know. If you don't recognise a sign-up, press **Turn Away**.

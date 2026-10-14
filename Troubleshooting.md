@@ -7,7 +7,7 @@
 `brushfall doctor` checks your Node version, your settings file, data folder permissions, disk space and the port. If your world is open to the internet, it also checks HTTPS and sign-ups. It tells you what to fix.
 
 - **Docker:** `docker compose exec brushfall brushfall doctor`
-- **Download:** `node brushfall.mjs doctor`
+- **Download:** `./brushfall doctor` (Windows: `brushfall doctor`; the `brushfall-server` download: `node brushfall.mjs doctor`)
 
 `brushfall status` shows whether the server is running, the version, how many accounts and heroes you have, your admins, the latest backup and whether an update is ready.
 
@@ -18,7 +18,10 @@
 | "port is already allocated", "address already in use", or the doctor says "port 8080 is used by another program" | Something else is using it. Set `BRUSHFALL_PORT=8090` (Docker) or `PORT=8090` (download), restart, then use that port in the address |
 | `docker: command not found` or "Cannot connect to the Docker daemon" | Docker isn't installed or isn't running. Start Docker Desktop (Windows, macOS) and wait for the whale icon to settle. On Linux: `sudo systemctl start docker` |
 | "permission denied" when running `docker` on Linux | Run `sudo usermod -aG docker $USER`, then log out and back in |
-| `node` isn't recognised / "Brushfall needs Node.js 24" | Install Node.js 24 from <https://nodejs.org>, then open a **new** terminal |
+| "Brushfall couldn't run Node.js (…/runtime/node)" | That download is for another kind of computer (for example the Intel Mac file on an Apple-chip Mac, or `linux-x64` on a Raspberry Pi). Download the file for yours (see [Choosing a Setup](Choosing-a-Setup#docker-or-a-download)) |
+| "Brushfall couldn't run Node.js (node)" / `node` isn't recognised | That's the `brushfall-server` download, which needs Node.js 24: download the file for your computer instead (it has Node.js inside), or install Node.js 24 from <https://nodejs.org> and open a **new** terminal |
+| Mac: "start.command" Not Opened / can't be opened | Once only: **Done**, then **System Settings → Privacy & Security → Open Anyway** (see [macOS](macOS)) |
+| Windows: "Windows protected your PC" | Once only: **More info → Run anyway** (see [Windows](Windows)) |
 | `./start.sh: Permission denied` | Run `sh start.sh` instead (or `chmod +x start.sh` once) |
 | Phone says "Your connection is not private" | Expected with `TLS=self-signed`: tap **Advanced → Proceed** once per device |
 | Other devices can't connect | Use the computer's address rather than `localhost` (the Studio Desk's **Hosting** tab shows it), allow Node/Docker through the firewall, and make sure both devices are on the same Wi-Fi (not a guest network) |

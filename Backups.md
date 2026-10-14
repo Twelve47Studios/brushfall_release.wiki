@@ -12,7 +12,7 @@ You can change that with `BACKUP_INTERVAL_HOURS` (`0` turns automatic backups of
 
 - **Studio Desk:** **Backups → Back Up Now**.
 - **Docker:** `docker compose exec brushfall brushfall backup`
-- **Download:** `node brushfall.mjs backup`
+- **Download:** `./brushfall backup` (Windows: `brushfall backup`)
 
 Want to keep more this time? Add `--keep 10`.
 
@@ -22,7 +22,7 @@ Backing up is safe while people are playing. Do one before every update.
 
 - **Studio Desk:** the **Backups** tab lists each file, its size and when it was made.
 - **Docker:** `docker compose exec brushfall brushfall backups`
-- **Download:** `node brushfall.mjs backups`
+- **Download:** `./brushfall backups` (Windows: `brushfall backups`)
 
 Files are named by date and time (in UTC, so it may be a few hours off your clock), like `brushfall-20261002-030000.db`. The command-line list also shows the `pre-restore-….db` copies described below.
 
@@ -40,10 +40,10 @@ docker compose run --rm brushfall brushfall restore brushfall-20261002-030000.db
 docker compose up -d
 ```
 
-**Download:** stop the server (close the `start.cmd` window, or Ctrl+C in Terminal), then:
+**Download:** stop the server (close the `start.cmd` window, or Ctrl+C in Terminal), then (Windows: `brushfall restore …`; the `brushfall-server` download: `node brushfall.mjs restore …`):
 
 ```sh
-node brushfall.mjs restore brushfall-20261002-030000.db
+./brushfall restore brushfall-20261002-030000.db
 ```
 
 and start it again.

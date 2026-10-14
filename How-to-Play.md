@@ -29,8 +29,8 @@ Guides:
 ## Quests
 
 - People with a **!** over their head have a quest for you. Walk up and press **F** (or tap the big round button) to talk.
-- **Just arrived?** You start out facing the first person with a job for you, the Mayor (or Elder Whorl) calls out where to go, and a painted trail leads the way. Nothing in your quest log? The quest tracker says who has a job for you next and where; tap Show the way or Take me there.
-- Your quests show on the right of the screen. **Quests (L)** opens the full log. The quest you're tracking shows a picture of what to find, with a stamp for each one; tap the picture to hear what to do. **Settings → Play → Quest pictures** switches back to plain words.
+- **Just arrived?** You start out facing the first person with a job for you, the Mayor (or Elder Whorl) calls out where to go, and a painted trail leads the way. Nothing in your quest log? The quest tracker says who has a job for you next and where. Tap their face to hear it and see the painted trail to them; tap it again and you're walked there. When you hand in a quest and your log is empty, the trail to the next person paints itself. If their job needs you a little bigger, the tracker shows the creatures to practise on instead (and the level), and the trail goes there until you're ready.
+- Your quests show on the right of the screen. **Quests (L)** opens the full log. The quest you're tracking shows a picture of what to find, with a stamp for each one; tap the picture to hear what to do and see the way there (tap again to be walked there). Once it's done, the picture is the person to bring it back to. **Settings → Play → Quest pictures** switches back to plain words.
 - Tap or click someone, a plant, treasure or a door to walk over and use it (on a touch screen, tapping a creature walks you into reach). Settings › Controls › "Click to go and use" turns this off.
 - **Show the way** (Shift+G) paints a trail on the ground to your next step, and you walk it yourself.
 - **Take me there** (G) walks you along the trail. Move yourself and you take over; the trail stays.

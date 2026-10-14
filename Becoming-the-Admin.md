@@ -6,32 +6,26 @@ The admin is the grown-up in charge of the world: approving sign-ups, hanging pa
 
 ## Make your admin account
 
-Pick **one** of these.
+A new server sets itself up in the browser. Open **`/admin`** (for example **http://localhost:8080/admin**) and you get the setup page: name your world, make your admin account and choose who may join. That's all; there's no file to edit.
 
-**Docker, before the first start:** set these two lines in `.env` (remove the `#`):
+**The setup code.** So nobody else on your network (or the internet) can claim a fresh server first, the setup page asks for a one-time code like `K7QM-3XDP`:
 
-```sh
-ADMIN_USERNAME=Parent
-ADMIN_PASSWORD=pick-a-good-password
-```
+- **The setup script** prints it.
+- **Docker:** in your Brushfall folder, run `docker compose exec brushfall brushfall setup-code`.
+- **A download:** it's in the window Brushfall runs in, or run `./brushfall setup-code` (Windows: `brushfall setup-code`). On the computer Brushfall runs on, **http://localhost:8080/admin** needs no code at all.
 
-The account is made when the server starts, if that name is free. You can delete the two lines after your first sign-in.
+The code works once: after setup it's gone, and the page becomes the normal sign-in. Until setup is done, nobody can sign up in the game from another device.
 
-**Docker, any time:**
+Names are 3 to 16 letters. Passwords are 8 or more characters, and an admin password can't be one of the examples from our guides (like `change-me-please`) or one of the most common passwords.
 
-```sh
-docker compose exec brushfall brushfall admin create YourName
-```
-
-**Download, any time** (in your Brushfall folder; it works before or after the first start):
+**Setting up without a browser** (scripts, automated installs): set `ADMIN_USERNAME` and `ADMIN_PASSWORD` in `.env` before the first start (the account is made when the server starts, if that name is free; delete the two lines after your first sign-in), or make the account from a terminal any time:
 
 ```sh
-node brushfall.mjs admin create YourName
+docker compose exec brushfall brushfall admin create YourName   # Docker
+./brushfall admin create YourName                              # a download (Windows: brushfall admin create YourName)
 ```
 
-It asks you to choose a password. Names are 3 to 16 letters. Passwords are 8 or more characters.
-
-Then open **http://localhost:8080/admin** and sign in.
+It asks you to choose a password.
 
 ## Roles
 
@@ -55,7 +49,7 @@ brushfall admin promote Grandpa moderator   # "moderator" is the World Helper ro
 
 ## Keep the admin account safe
 
-- **Turn on 2-step sign-in:** Studio Desk → **My Account → Set Up 2-Step Sign-In**, then scan the code with an authenticator app (Google Authenticator, Microsoft Authenticator, 1Password...). Do this for every admin and World Helper, especially if your world is reachable from the internet.
+- **2-step sign-in:** Studio Desk → **My Account → Set Up 2-Step Sign-In**, then scan the code with an authenticator app (Google Authenticator, Microsoft Authenticator, 1Password...). On a world the internet can reach (a public `PUBLIC_URL`), it's **required** for every admin and World Helper: the Studio Desk asks you to set it up before anything else, and it stays on. On a home-network world it's optional but still a good idea.
 - **Keep the admin account grown-up only.** Don't share the admin password with kids. Give older teens the Framer role for art instead.
 - **Forgot your password?** Make a new admin with `brushfall admin create NewName`, sign in, then manage the old account in **Players**. Another admin can also reset it for you (Players → tap the player → **Reset Password**). You'll get a temporary password and choose a new one when you next sign in.
 - **Locked out by 2-step sign-in?** Another admin can turn it off for you (Players → your name → **Turn Off 2-Step Sign-In**), or make a new admin from a terminal.

@@ -1,6 +1,6 @@
 # Quick Start (Docker)
 
-This gets a Brushfall world running on your computer in about 10 minutes. You'll copy and paste three or four commands, and that's it.
+This gets a Brushfall world running on your computer in about 10 minutes. You paste **one line** into a terminal, and a setup script does the rest.
 
 > **Not sure Docker is right for you?** See [Choosing a Setup](Choosing-a-Setup). For step-by-step help on your kind of computer, see [Windows](Windows), [macOS](macOS), [Linux](Linux) or [Raspberry Pi](Raspberry-Pi).
 
@@ -11,15 +11,54 @@ This gets a Brushfall world running on your computer in about 10 minutes. You'll
 - A computer that's often switched on: a desktop, a laptop, a NAS, a Raspberry Pi 4/5, or a small cloud server. See [How big a computer do I need?](Choosing-a-Setup#how-big-a-computer-do-i-need)
 - **Docker.** On Windows and macOS, install [Docker Desktop](https://docs.docker.com/get-docker/) and start it (look for the little whale icon). On Linux and Raspberry Pi, see the [Linux](Linux#1-install-docker) page.
 
-## Step 1: Make a folder and get the two files
-
-Open a terminal:
+## Step 1: Open a terminal
 
 - **Windows:** press the Windows key, type `PowerShell`, press Enter.
 - **macOS:** press Cmd+Space, type `Terminal`, press Enter.
-- **Linux / Raspberry Pi:** open Terminal.
+- **Linux / Raspberry Pi:** open Terminal (or connect with `ssh`).
 
-Copy and paste these lines (all of them at once is fine) and press Enter.
+## Step 2: Run the setup script
+
+Copy and paste this line and press Enter.
+
+**macOS, Linux, Raspberry Pi:**
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/Twelve47Studios/brushfall_release/main/setup.sh -o setup.sh && sh setup.sh
+```
+
+**Windows (PowerShell):**
+
+```powershell
+irm https://raw.githubusercontent.com/Twelve47Studios/brushfall_release/main/setup.ps1 -OutFile setup.ps1; powershell -ExecutionPolicy Bypass -File setup.ps1
+```
+
+The script talks you through it in plain words. It:
+
+1. checks Docker is installed and running (and tells you what to do if not),
+2. makes a `brushfall` folder in your home folder with two files: `docker-compose.yml` (what to run) and `.env` (your settings),
+3. picks a free port, starting at 8080 (it tells you if 8080 was taken and which one it chose),
+4. starts Brushfall and waits until your world is awake (the first time, Docker downloads it: a minute or two),
+5. shows you the address to open, a one-time **setup code**, and the address family on your home Wi-Fi can use,
+6. opens the address in your browser.
+
+> **Like to read a script before you run it?** Good habit! Download it first with the part before `&&` (or before `;` on Windows), open `setup.sh` (or `setup.ps1`) in any text editor, then run the rest. It only touches the `brushfall` folder in your home folder (or the folder you give it, e.g. `sh setup.sh ~/games/brushfall`), and it's safe to run again: it never replaces your `.env`.
+
+If your computer asks whether to allow incoming connections, choose **Allow**, or family can't join.
+
+## Step 3: Make your world
+
+The browser opens the **Studio Desk** (your admin panel) at **http://localhost:8080/admin** (or the port the script chose). Type the setup code from the script, give your world a name and make your own admin account. That's it: your world is running!
+
+- **Other devices at home** (tablets, phones, laptops): use the address the script printed, for example `http://192.168.1.20:8080`. Or open the Studio Desk, go to the **Hosting** tab and scan the QR code with the device's camera.
+- Lost the setup code? In your `brushfall` folder, run `docker compose exec brushfall brushfall setup-code`.
+- It starts again by itself when the computer restarts, as long as Docker is running.
+
+> Your world is stored in a Docker volume called `brushfall-data`. It survives restarts and updates. Brushfall also [backs it up](Backups) every day.
+
+## Prefer to do it by hand?
+
+The script only runs a few commands you can type yourself. In a terminal:
 
 **macOS, Linux, Raspberry Pi:**
 
@@ -27,6 +66,7 @@ Copy and paste these lines (all of them at once is fine) and press Enter.
 mkdir -p ~/brushfall && cd ~/brushfall
 curl -fsSLO https://raw.githubusercontent.com/Twelve47Studios/brushfall_release/main/docker-compose.yml
 curl -fsSL https://raw.githubusercontent.com/Twelve47Studios/brushfall_release/main/.env.example -o .env
+docker compose up -d
 ```
 
 **Windows (PowerShell):**
@@ -35,49 +75,16 @@ curl -fsSL https://raw.githubusercontent.com/Twelve47Studios/brushfall_release/m
 mkdir $HOME\brushfall; cd $HOME\brushfall
 curl.exe -fsSLO https://raw.githubusercontent.com/Twelve47Studios/brushfall_release/main/docker-compose.yml
 curl.exe -fsSL https://raw.githubusercontent.com/Twelve47Studios/brushfall_release/main/.env.example -o .env
-```
-
-You now have a `brushfall` folder in your home folder with two files: `docker-compose.yml` (what to run) and `.env` (your settings).
-
-## Step 2: Name your world
-
-Open `.env` in a text editor:
-
-- **Windows:** `notepad .env`
-- **macOS:** `open -e .env`
-- **Linux / Raspberry Pi:** `nano .env` (save with Ctrl+O, Enter, then Ctrl+X)
-
-Change these lines:
-
-```sh
-SERVER_NAME=The Rivera Family Studio
-```
-
-and, to have your admin account made for you on the first start, remove the `#` at the start of these two lines and pick your own name (3 to 16 letters) and password (8 or more characters):
-
-```sh
-ADMIN_USERNAME=Parent
-ADMIN_PASSWORD=pick-a-good-password
-```
-
-Leave `REGISTRATION=approval` as it is. It means new sign-ups wait until you say yes. Save the file.
-
-## Step 3: Start it
-
-```sh
 docker compose up -d
 ```
 
-The first time, Docker downloads Brushfall (a minute or two). When the command finishes, your world is running in the background. It starts again by itself when the computer restarts, as long as Docker is running.
+Then get the one-time setup code:
 
-## Step 4: Play!
+```sh
+docker compose exec brushfall brushfall setup-code
+```
 
-Open **http://localhost:8080** in your browser. That's your world!
-
-- The admin panel, the **Studio Desk**, is at **http://localhost:8080/admin**. Sign in with the admin name and password from Step 2. (You can now delete those two lines from `.env`.)
-- **Other devices at home** (tablets, phones, laptops): open the Studio Desk, go to the **Hosting** tab and scan the QR code with the device's camera. Or type `http://<this computer's address>:8080`, for example `http://192.168.1.20:8080`.
-
-> Your world is stored in a Docker volume called `brushfall-data`. It survives restarts and updates. Brushfall also [backs it up](Backups) every day.
+Open **http://localhost:8080/admin**, type the code, name your world and make your admin account. There's nothing to edit in `.env` (if port 8080 is already used on your computer, change `BRUSHFALL_PORT=8080` in `.env` to a free one, like `8081`, and run `docker compose up -d` again).
 
 ## What next?
 

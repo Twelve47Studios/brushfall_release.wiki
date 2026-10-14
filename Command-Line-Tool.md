@@ -7,12 +7,13 @@ Most things you'll ever need are in the **Studio Desk** (`http://your-server:808
 | Your setup | How you run a command |
 |---|---|
 | [Docker (Quick Start)](#docker-quick-start) | `docker compose exec brushfall brushfall <command>` |
-| [Windows download](#windows-download) | `node brushfall.mjs <command>` in the Brushfall folder |
-| [macOS or Linux download](#macos-or-linux-download) | `node brushfall.mjs <command>` in the Brushfall folder |
+| [Windows download](#windows-download) | `brushfall <command>` in the Brushfall folder (Command Prompt) |
+| [macOS or Linux download](#macos-or-linux-download) | `./brushfall <command>` in the Brushfall folder |
 | [Raspberry Pi](#raspberry-pi) | same as Linux |
-| [Linux service (systemd)](#linux-service-systemd) | `sudo -u brushfall env DATA_DIR=/var/lib/brushfall node /opt/brushfall/brushfall.mjs <command>` |
+| [Linux service (systemd)](#linux-service-systemd) | `sudo -u brushfall env DATA_DIR=/var/lib/brushfall /opt/brushfall/brushfall <command>` |
+| `brushfall-server` download (your own Node.js 24) | `node brushfall.mjs <command>` in the Brushfall folder |
 
-Not sure which one you have? If you started Brushfall with `docker compose up`, it's Docker. If you double-clicked `start.cmd` or ran `./start.sh`, it's a download.
+Not sure which one you have? If you started Brushfall with `docker compose up`, it's Docker. If you double-clicked `start.cmd` or `start.command`, or ran `./start.sh`, it's a download. A download with a `runtime` folder brought its own Node.js; without one, it's the `brushfall-server` download.
 
 ---
 
@@ -49,15 +50,17 @@ docker exec -it brushfall brushfall status
 
 ## Windows (download)
 
-1. Open the folder where you unzipped Brushfall (the one with `start.cmd` and `brushfall.mjs`).
-2. Click the folder's address bar, type `powershell`, and press **Enter**. A blue window opens, already in the right folder.
-3. Type commands with `node brushfall.mjs` in front:
+1. Open the folder where you unzipped Brushfall (the one with `start.cmd` and `brushfall.cmd`).
+2. Click the folder's address bar, type `cmd`, and press **Enter**. A black window opens, already in the right folder.
+3. Type commands with `brushfall` in front (that's `brushfall.cmd`, which runs the Node.js in the `runtime` folder):
 
-```powershell
-node brushfall.mjs status
-node brushfall.mjs admin create YourName
-node brushfall.mjs backup
+```bat
+brushfall status
+brushfall admin create YourName
+brushfall backup
 ```
+
+In PowerShell instead, type `.\brushfall status`. With the `brushfall-server` download (your own Node.js), type `node brushfall.mjs status`.
 
 Your world lives in the `data` folder next to `brushfall.mjs`. If you put it somewhere else, add `--data-dir "D:\Brushfall\data"` to each command.
 
@@ -69,13 +72,15 @@ Your world lives in the `data` folder next to `brushfall.mjs`. If you put it som
 cd ~/brushfall
 ```
 
-2. Type commands with `node brushfall.mjs` in front:
+2. Type commands with `./brushfall` in front (it runs the Node.js in the `runtime` folder):
 
 ```sh
-node brushfall.mjs status
-node brushfall.mjs admin create YourName
-node brushfall.mjs backup
+./brushfall status
+./brushfall admin create YourName
+./brushfall backup
 ```
+
+With the `brushfall-server` download (your own Node.js), type `node brushfall.mjs status` instead.
 
 <details>
 <summary>Tip: make <code>brushfall</code> work from anywhere</summary>
@@ -83,7 +88,7 @@ node brushfall.mjs backup
 Add this line to `~/.zshrc` (macOS) or `~/.bashrc` (Linux), then open a new terminal:
 
 ```sh
-alias brushfall='node ~/brushfall/brushfall.mjs --data-dir ~/brushfall/data'
+alias brushfall='~/brushfall/brushfall'
 ```
 
 Now `brushfall status` works in any folder.
@@ -98,9 +103,11 @@ Same as [Linux](#macos-or-linux-download). If you manage the Pi from another com
 If you set Brushfall up as a service ([Linux guide](Linux)), run commands as the service's user, with its data folder, so files keep the right owner:
 
 ```sh
-sudo -u brushfall env DATA_DIR=/var/lib/brushfall node /opt/brushfall/brushfall.mjs status
-sudo -u brushfall env DATA_DIR=/var/lib/brushfall node /opt/brushfall/brushfall.mjs backup
+sudo -u brushfall env DATA_DIR=/var/lib/brushfall /opt/brushfall/brushfall status
+sudo -u brushfall env DATA_DIR=/var/lib/brushfall /opt/brushfall/brushfall backup
 ```
+
+(`brushfall-server` download with your own Node.js: `node /opt/brushfall/brushfall.mjs` instead of `/opt/brushfall/brushfall`.)
 
 (Change `/opt/brushfall` and `/var/lib/brushfall` if you used other folders.) To restore a backup, stop the service first: `sudo systemctl stop brushfall`, run `restore`, then `sudo systemctl start brushfall`.
 
@@ -108,7 +115,7 @@ sudo -u brushfall env DATA_DIR=/var/lib/brushfall node /opt/brushfall/brushfall.
 
 ## Commands
 
-Write these after the prefix for your setup (for example `docker compose exec brushfall brushfall status`, or `node brushfall.mjs status`).
+Write these after the prefix for your setup (for example `docker compose exec brushfall brushfall status`, `./brushfall status`, or `node brushfall.mjs status`).
 
 | Command | What it does |
 |---|---|
@@ -116,6 +123,7 @@ Write these after the prefix for your setup (for example `docker compose exec br
 | `doctor` | Checks this computer is ready to host and tells you what to fix |
 | `init` | First-time setup: create the data folder and `brushfall.config.json` (`--server-name "Our Studio"`, `--profile family` or `community`, `--registration`, `--port`, `--public-url`, `--donate-url-host`; `--force` rewrites the settings file, never the world) |
 | `start` | Start the server (the download's `start.cmd` and `./start.sh` do the same job) |
+| `setup-code` | The one-time code for the setup page at `/admin`, until the first admin exists (then it says the server is already set up) |
 | `admin create <name>` | Make an admin account. Asks for a password, or use `--password`. `--role framer` makes a Framer instead |
 | `admin promote <name> <role>` | Change a role: `player`, `framer`, `moderator` or `admin` |
 | `invite create` | Make an invite link and QR code. One use and 7 days unless you say otherwise: `--uses 5`, `--days 30`, `--note "Cousins"` (`0` = unlimited) |
