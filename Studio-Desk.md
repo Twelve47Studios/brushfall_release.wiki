@@ -4,7 +4,15 @@ The Studio Desk is your world's control room. Open **`/admin`** on your server, 
 
 ![The Studio Desk](https://raw.githubusercontent.com/Twelve47Studios/brushfall_release/main/assets/screenshots/studio-desk.png)
 
-Use the **System / Paper / Ink** switch in the top bar for light or dark mode.
+The top bar keeps every section in sight, on any screen size:
+
+- **Overview**, **Paintings** and **Reports** sit on the bar itself.
+- **People**: Approvals, Players, Invites and Families.
+- **World**: Message, First Hour and Log.
+- **Server**: Settings, Hosting, Restarts & Events, Backups and Link.
+- **Your name** (top right): My Account, Support, the **System / Paper / Ink** switch for light or dark mode, and Sign Out.
+
+A number on a menu shows what's waiting inside it, such as sign-ups to approve.
 
 | Role | Tabs they see |
 |---|---|
@@ -100,7 +108,7 @@ Send a short message to everyone online (up to 280 characters): "Dinner in 10 mi
 
 Your world is backed up every day automatically. See the list, press **Back Up Now**, and read how to restore. See [Backups](Backups).
 
-## Server
+## Restarts & Events
 
 - **Restart** in 5, 15 or 30 minutes. Players get a friendly heads-up and are saved first.
 - **Events:** start a Double Inspiration (XP), Treasure Trove or Cozy Weekend event for 2 hours up to 3 days.
@@ -120,12 +128,12 @@ The moderation log (admins): every approval, mute, time out, role change and res
 
 ## Settings
 
-Change common settings without editing files, then press **Save Changes**: world name, welcome message, who can join, default chat, players per realm, day length, join notices ("Mia picked up a brush!") and the tea-break check-in. Most take effect right away. A setting fixed in your `.env` shows a painted lock. Everything else is shown read-only, with a note on where it lives (`.env` or `brushfall.config.json`). The **Updates** card is here too: check for updates, update now, pick a time at night for updates to install, or go back to the version before. See [All Settings](All-Settings).
+Change common settings without editing files, then press **Save Changes**: world name, welcome message, who can join, the sign-up puzzle, default chat, players per realm, day length, join notices ("Mia picked up a brush!") and the tea-break check-in. Most take effect right away. A setting fixed in your `.env` shows a painted lock. Everything else is shown read-only, with a note on where it lives (`.env` or `brushfall.config.json`). The **Updates** card is here too: check for updates, update now, pick a time at night for updates to install, or go back to the version before. See [All Settings](All-Settings).
 
 ## My Account
 
-**2-step sign-in** (required for every admin and World Helper on a world the internet can reach, recommended everywhere else): **Set Up 2-Step Sign-In**, then scan the code with an authenticator app.
+Under your name, top right. **2-step sign-in** (required for every admin and World Helper on a world the internet can reach, for everything but hanging paintings; recommended everywhere else): **Set Up 2-Step Sign-In**, then scan the code with an authenticator app.
 
 ## Support
 
-A preview of how the support links look to your players: small and quiet, on the sign-in screen and in the About panel. See [Supporting Brushfall](Supporting-Brushfall).
+Under your name, top right. A preview of how the support links look to your players: small and quiet, on the sign-in screen and in the About panel. See [Supporting Brushfall](Supporting-Brushfall).

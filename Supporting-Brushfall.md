@@ -20,6 +20,6 @@ Running a server costs a little electricity, or a few dollars a month for a clou
 - **Docker:** `DONATE_URL_HOST=https://...` in `.env`
 - **Download:** `"donateUrlHost": "https://..."` in `data/brushfall.config.json`
 
-Players see it as one small, quiet line on the sign-in screen and in the About panel, never as a pop-up. The Studio Desk's **Support** tab shows a preview. Leave it empty to hide it.
+Players see it as one small, quiet line on the sign-in screen and in the About panel, never as a pop-up. The Studio Desk's **Support** page (under your name, top right) shows a preview. Leave it empty to hide it.
 
 As the [license](License-in-Plain-Words) says, donations to a host must stay voluntary: nobody may get anything in the game for them.

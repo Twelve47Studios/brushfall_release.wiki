@@ -115,8 +115,9 @@ For a bigger community, also change these in `.env` (then run step 6 again):
 ```sh
 REGISTRATION=invite
 REGISTRATION_CAPTCHA=on
-MAX_PLAYERS=150
 ```
+
+and set a player limit (say 150) in **Studio Desk → Settings**; it applies at once and you can change it any time.
 
 (With a download, `./brushfall init --profile community --server-name "Your Server Name" --force` writes the same community settings. `--force` replaces your whole `brushfall.config.json`, so redo any other changes you made there.) Add **World Helpers**, and go through the checklist below.
 
@@ -125,11 +126,11 @@ MAX_PLAYERS=150
 Once your world is reachable from the internet, run through this list. The Studio Desk's **Hosting** tab and `brushfall doctor` check most of it for you.
 
 - **HTTPS always:** use a tunnel, Tailscale or Caddy. Never send people to a plain `http://` address on the internet.
-- **Limit sign-ups:** `approval` or `invite`, never `open`. Keep the sign-up puzzle on (`REGISTRATION_CAPTCHA=auto` or `on`).
-- **2-step sign-in for every admin and World Helper:** required once your `PUBLIC_URL` is a public address. The Studio Desk asks you to set it up at your next sign-in (it takes a minute with an authenticator app). Open sign-ups are refused on a public server: use approval or invite links.
+- **Limit sign-ups:** `approval` or `invite`, never `open`. Keep the sign-up puzzle on (Studio Desk → **Settings** → Sign-up puzzle, or `REGISTRATION_CAPTCHA`). Its Automatic choice skips invite-only servers, so if you post an invite link publicly, pick **Always on**.
+- **2-step sign-in for every admin and World Helper:** required once your `PUBLIC_URL` is a public address, for everything but hanging paintings. The Studio Desk shows a **Set Up 2-Step Sign-In** button at the top until you do (it takes a minute with an authenticator app). Open sign-ups are refused on a public server: use approval or invite links.
 - **World Helpers:** give a trusted grown-up the World Helper role (Players → **Make World Helper**). They can approve sign-ups, mute, kick, give time outs and read reports about players; everything they do appears in the **Log**.
 - **Chat:** keep `DEFAULT_CHAT_MODE=filtered` (or `presets` for younger kids). Families can tighten chat per child.
-- **Room limits:** set `MAX_PLAYERS` so your computer and upload never get overwhelmed.
+- **Room limits:** set a player limit in **Studio Desk → Settings** so your computer and upload never get overwhelmed. You can change it any time, live.
 - **Backups:** they're automatic; copy them off the machine now and then.
 - **Updates:** the Studio Desk shows when a new version is ready. Updates often include safety fixes.
 - **The local admin key:** when the server starts it writes `.admin-token` in your data folder. Some `brushfall` commands use it, and it only works from the same computer. Treat that file, like the whole data folder and your backups, as private as the world itself.

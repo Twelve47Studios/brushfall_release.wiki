@@ -107,7 +107,7 @@ Sitting next to your child? On a Sprout hero or a child's account, open **Settin
 |---|---|
 | `REGISTRATION` | `approval` or `invite` (see [Inviting Your Family](Inviting-Your-Family)). Never `open` on the internet |
 | `DEFAULT_CHAT_MODE` | `filtered` (default), or `presets` for a world of younger kids, or `off` |
-| `MAX_PLAYERS` | A sensible cap so the world never gets crowded |
+| Player limit (**Studio Desk → Settings**) | A sensible cap so the world never gets crowded. Change it any time; it applies at once |
 | `REGISTRATION_CAPTCHA` | Leave on `auto` so bots can't sign up |
 | `JOIN_NOTICES` | Who hears "Mia picked up a brush!" when a hero arrives: `all` (default), `family` or `off` |
 | `PARENTS_HANG_CHILD_ART` | `true` (default) lets a child's grown-ups hang their paintings; `false` leaves it to Framers |

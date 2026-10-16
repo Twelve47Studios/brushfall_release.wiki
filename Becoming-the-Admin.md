@@ -49,7 +49,7 @@ brushfall admin promote Grandpa moderator   # "moderator" is the World Helper ro
 
 ## Keep the admin account safe
 
-- **2-step sign-in:** Studio Desk → **My Account → Set Up 2-Step Sign-In**, then scan the code with an authenticator app (Google Authenticator, Microsoft Authenticator, 1Password...). On a world the internet can reach (a public `PUBLIC_URL`), it's **required** for every admin and World Helper: the Studio Desk asks you to set it up before anything else, and it stays on. On a home-network world it's optional but still a good idea.
+- **2-step sign-in:** Studio Desk → your name (top right) → **My Account → Set Up 2-Step Sign-In**, then scan the code with an authenticator app (Google Authenticator, Microsoft Authenticator, 1Password...). On a world the internet can reach (a public `PUBLIC_URL`), it's **required** for every admin and World Helper: the Studio Desk asks you to set it up before anything else, and it stays on. On a home-network world it's optional but still a good idea.
 - **Keep the admin account grown-up only.** Don't share the admin password with kids. Give older teens the Framer role for art instead.
 - **Forgot your password?** Make a new admin with `brushfall admin create NewName`, sign in, then manage the old account in **Players**. Another admin can also reset it for you (Players → tap the player → **Reset Password**). You'll get a temporary password and choose a new one when you next sign in.
 - **Locked out by 2-step sign-in?** Another admin can turn it off for you (Players → your name → **Turn Off 2-Step Sign-In**), or make a new admin from a terminal.

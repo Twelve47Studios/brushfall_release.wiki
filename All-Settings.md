@@ -36,7 +36,7 @@ The full, commented `.env` example is here: [.env.example](https://github.com/Tw
 | Env var | Config key | Default | What it does |
 |---|---|---|---|
 | `DEFAULT_CHAT_MODE` | `defaultChatMode` | `filtered` | Chat for accounts without their own setting: `full`, `filtered`, `presets`, `off` |
-| `REGISTRATION_CAPTCHA` | `registrationCaptcha` | `auto` | Sign-up puzzle against bots: `auto` (on for internet servers with open or approval sign-ups), `on`, `off` |
+| `REGISTRATION_CAPTCHA` | `registrationCaptcha` | `auto` | Sign-up puzzle against bots: `auto` (on for internet servers with open or approval sign-ups), `on`, `off`; also a Studio Desk setting (live) |
 | `PARENTS_HANG_CHILD_ART` | `parentsHangChildArt` | on | A linked parent may hang or send back their own child's paintings from the Family panel. `off`: only Framers and up review art (needs a restart) |
 | `MAX_CONN_PER_IP` | `maxConnPerIp` | `20` | Connections allowed from one address |
 | `BRUSHFALL_ADMIN_TOKEN` | | | Your own local admin key (16+ characters) instead of the generated `.admin-token` |

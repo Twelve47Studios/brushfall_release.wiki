@@ -51,6 +51,7 @@ Guides:
 - Abilities use **Ink** (the blue bar). It refills by itself, faster when you're not fighting.
 - Out of a fight, your health and Ink come back quickly.
 - **Big boss moves wind up first.** A ring rolls out on the ground for a big splash, or a wedge for a big swing. Step out of it!
+- **The world boss grows.** Each time the Puddle Monarch is beaten it comes back a level stronger (up to level 20), with better treasure: more coin, better gear and a bigger chance of a masterpiece. Its level shows on its name. Left undefeated for a day, it settles back a level.
 - **With a controller:** **RB** and **LB** pick the next or last creature, **A B X Y** are actions 1 to 4, and holding **LT** or **RT** swaps them to actions 5 to 8 or 9 and 10. **D-pad up** talks and uses, **D-pad left** and **right** drink from your quick slots, **Start** opens the menu and **Select** opens the map and party. Change any button in **Settings → Controls**.
 
 ## Friends and parties
