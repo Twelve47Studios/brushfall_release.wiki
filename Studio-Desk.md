@@ -31,6 +31,8 @@ Staff don't have to leave the game for the everyday jobs. Framers, World Helpers
 
 Each tab has a **More in the Studio Desk** link for everything else.
 
+On a world the internet can reach, New Players, Players & Roles and Server need 2-step sign-in. Until you set it up they show a **Set Up 2-Step Sign-In** button, which opens the setup in the Studio Desk. Paintings works either way.
+
 ## Overview
 
 "How's the world doing?" (admins). Who's painting right now, an update notice when a new version is ready, **What's new in Brushfall** (the release notes), and the **How hard is the server working?** card (memory, tick times, connections). Until you have a second Admin or Framer, it also suggests sharing the work: **Pick a Player**.
@@ -128,7 +130,7 @@ The moderation log (admins): every approval, mute, time out, role change and res
 
 ## Settings
 
-Change common settings without editing files, then press **Save Changes**: world name, welcome message, who can join, the sign-up puzzle, default chat, players per realm, day length, join notices ("Mia picked up a brush!") and the tea-break check-in. Most take effect right away. A setting fixed in your `.env` shows a painted lock. Everything else is shown read-only, with a note on where it lives (`.env` or `brushfall.config.json`). The **Updates** card is here too: check for updates, update now, pick a time at night for updates to install, or go back to the version before. See [All Settings](All-Settings).
+Change common settings without editing files, then press **Save Changes**: world name, welcome message, who can join, the sign-up puzzle, default chat, players per realm, day length, join notices ("Mia picked up a brush!") and the tea-break check-in. Most take effect right away. A setting fixed in your `.env` shows a painted lock: to change it here instead, delete that line from `.env` and restart. Everything else is shown read-only, with a note on where it lives (`.env` or `brushfall.config.json`). The **Updates** card is here too: check for updates, update now, pick a time at night for updates to install, or go back to the version before. See [All Settings](All-Settings).
 
 ## My Account
 
