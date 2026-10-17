@@ -17,7 +17,17 @@ These guides are written for grown-ups who have never run a server before. If yo
 2. **[Becoming the Admin](Becoming-the-Admin)**: make your grown-up account and open the [Studio Desk](Studio-Desk).
 3. **[Inviting Your Family](Inviting-Your-Family)**: invite links, QR codes, and making accounts for the kids.
 4. **[Family and Kid Safety](Family-and-Kid-Safety)**: chat settings, Safe Paths, play time and quiet hours, per child.
-5. **Play!** Brew a cup of tea (or a teapot) and finish the painting together. New players: [How to Play](How-to-Play) and [Stats](Stats).
+5. **Play!** Brew a cup of tea (or a teapot) and finish the painting together. New players: [How to Play](How-to-Play), [Stats](Stats) and the [game guide](#the-game-guide).
+
+## The game guide
+
+Pictures and tables of everything in the world, for players who want to know it all:
+
+| | | |
+|---|---|---|
+| <img src="images/callings/card-easel_knight.webp" width="120" alt=""><br>**[Callings](Callings)**: the six ways to play, every move and talent | <img src="images/folk/portrait-lotling.webp" width="120" alt=""><br>**[Folk](Folk)**: the seven kinds of hero and the two sides | <img src="images/gear/model-mallet.webp" width="80" alt=""><br>**[Gear and Treasure](Gear-and-Treasure)**: Scribble to Masterpiece, weapons, armour, tonics |
+| <img src="images/professions/node-pigment_petal.webp" width="90" alt=""><br>**[Professions](Professions)**: gathering, crafting and every recipe | <img src="images/creatures/tantrum_teacup.webp" width="90" alt=""><br>**[Creatures](Creatures)**: who lives where, and what they shout | <img src="images/creatures/puddle_monarch.webp" width="110" alt=""><br>**[Bosses, Dungeons and the Raid](Bosses-Dungeons-and-the-Raid)**: what to watch for, and the treasure |
+| <img src="images/world/glazebrook.webp" width="180" alt=""><br>**[The World](The-World)**: every place, from Gessoshire to the Blank Expanse | <img src="images/atelier/rank_4.webp" width="80" alt=""><br>**[The Atelier](The-Atelier)**: painting your world, painter ranks and milestones | <img src="images/callings/hero-doodle_bard.webp" width="120" alt=""><br>**[How to Play](How-to-Play)**: controls, quests, parties and Sprouts |
 
 ## When you're ready for more
 

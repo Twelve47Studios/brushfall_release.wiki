@@ -4,10 +4,14 @@ Welcome to Brushfall! This page gets you playing. For every key and button, open
 
 Guides:
 - **[Stats](Stats)**: what Might, Finesse, Wit, Grit and Heart do, with the real numbers.
+- **[Callings](Callings)** and **[Folk](Folk)**: every calling's moves and talents, and every folk's special trick, with pictures.
+- **[Gear and Treasure](Gear-and-Treasure)** and **[Professions](Professions)**: rarities, weapons, armour, tonics and every recipe.
+- **[The World](The-World)**, **[Creatures](Creatures)** and **[Bosses, Dungeons and the Raid](Bosses-Dungeons-and-the-Raid)**: where to go and who you'll meet.
+- **[The Atelier](The-Atelier)**: painting your world, painter ranks and world milestones.
 
 ## Your first minutes
 
-- **Making a hero:** pick a side, a folk, a calling and a name. Can't choose? **Surprise me** on the first step picks all of it (and a silly name) and takes you to the name to check.
+- **Making a hero:** pick a side, a folk, a calling and a name. Hover or tap a folk card to see it do its little act. The calling cards show *your* folk in each calling's kit. On the name step, tap a paint colour and something to wear (a sun hat, a scarf, round glasses, or none): your hero wears it in the world, and other players see it too. Can't choose? **Surprise me** on the first step picks all of it (and a silly name) and takes you to the name to check.
 - **A short story** plays when you arrive (about half a minute). Tap anywhere to turn the page. Tap **Skip**, or hold Esc or A, to skip it. Two more short pages of the story come later: when your first big boss cools down, and the first time you reach Glazebrook Ford. **Settings → More → Replay intro** plays the ones you've seen again.
 - **Want someone to show you around?** Once per account, a card asks. **Show me around** brings Dab, a friendly dab of paint who pops up with a tip now and then (about eight in all, never two close together, never in a fight). **I'll find my own way** means no helper at all: the world shows you instead. Ability buttons glow when a creature is in reach, the bag and quest buttons bounce the first time you need them, and a bar on your screen shimmers once the first time it matters. Change your mind any time in **Settings → Play → Show me around**. Dab's own **That's enough, thanks** button sends him off too.
 - Sprout heroes never see the card: their grown-up decides, in **Grown-up Settings** or the **Family** panel.
@@ -38,6 +42,7 @@ Guides:
 - When a quest is done, a **?** shows over the person to bring it back to.
 - **Follow the road.** The first time you walk into one of the road's places, its name shows for a moment, and the map draws the road (painted where you've been, pencil where you haven't). Your first hour is one painted road out of town: four little places, each with someone who lives there and a few quests (the Crayon Field, Teacup Terrace, Gobbler Meadow and the Kiln Yard for the Vivid Accord; Puddle Shallows, the Bookworm Stacks, Toad Bog and the Lily Pad Court for the Gentle Smudge). Finish a place's quests and the next stretch of road paints itself in. You go home to town twice, for a painting and a cheer. Doing just the road's quests gets you about one level per place.
 - **Glazebrook Ford** (levels 5 to 7) is where both sides' roads meet: a stilt bridge, a tea tent on each bank, and a big crowned puddle you'll want friends for. From there the road goes on to the Smeared Middle and its Midway Mixing Post (levels 7 to 10).
+- **The south coast.** Walk south from Primerton or Bleedwater and the world ends at a torn paper edge, with a sea beyond it that the Vivid Navy is still painting. Admiral Ladle's half-painted flagship waits at a little dock (its gangplank is only a pencil line, so nobody can board yet), and Keeper Wick's lighthouse sweeps the sea at night. Once you've crossed the Ford both ways, both of them would love you to paint their ship and their lighthouse in the Atelier.
 - Some everyday quests (gathering, shopping, waving, teaming up, trading) only appear when they make sense, like when you're standing by a sparkly plant or another hero is close. They give a small present instead of experience.
 
 ## Fighting
@@ -56,14 +61,30 @@ Guides:
 
 ## Friends and parties
 
+- **Who's here:** when you come in, a card shows everyone already playing, and a card pops up when someone arrives (Settings → **Tell me when friends arrive** turns these off). **Hop To** jumps you to them; **Ask over** asks them to hop to you, and they get a card with **Hop over** and **Not now**. Hops work the usual way: not mid-fight, once a minute, and only to the door of someone else's dungeon. Sprouts stay near their grown-ups: only their family can ask them over, and they hop only to family or their party.
+- **Who's Online** (the three friends in the menu) lists everyone playing right now: their calling, level and where they are, with **Invite** / **Join** / **Hop To**, **Show the way** (the compass), **Ask over** (the waving hand) and **Inspect** (the magnifying glass, when they're close). The same list is in the Party panel.
 - **Party (O)** opens **Play Together**: everyone playing right now, your family first. Press **Invite** on someone who isn't in a party, or **Join** on someone who is: their leader gets a card asking to let you in. You can also right-click (or long-press) a hero, or tap a name in chat, to invite them, ask to join, trade, follow them and more.
-- **Where is everyone?** Your party frames and the Party panel say where each person is ("in Gessoshire", "in Pip's house"). Someone inside a house or a Gallery shows on your map at its door, and **Walk to** takes you there.
+- **Where is everyone?** Open the map (M) or **Who's Online** and every hero playing shows as a dot: blue for your party, pink with a heart for your family, teal for everyone else (you're the gold arrow). The map shows names; on the minimap, point at a dot to see who it is. The minimap always shows your party, and a party member past its edge waits on its rim, pointing the way. Your party frames and the Party panel say where each person is ("in Gessoshire", "in Pip's house"). Someone inside a house or a Gallery shows on your map at its door, and **Walk to** takes you there. Everyone on your server can see where everyone is.
+- **Help with their quests:** your party can see each other's quests. Tap the little scroll on a party member's frame, or pick **Help with Mia's quests** in their frame's menu or the Party panel, and the Quest Log opens on **Mia's** quests. **Show the way** and **Take me there** lead you to where her next step happens (the creatures, the herb patch, the person to talk to, or who to hand it in to), and the trail says whose quest it is. A step that isn't a place (painting, making things) offers **Go to Mia** instead. You can look and help, but only Mia changes her own list. Great for helping a little one along.
 - **Hop to** (party frame menu, Party panel or Play Together) jumps you straight to a party member's side, even into their house or Gallery when you could follow them in. You can't hop in the middle of a fight, and it takes a minute to recharge. Just joined a party far away? You're offered a hop to the leader.
+- **Bring Here** (party leaders, on a Sprout): the little sprout button on a Sprout's party frame, in its menu or the Party panel brings that Sprout straight to your side, the way a hop lands. The Sprout doesn't have to say yes, and it works even if the Sprout is stuck in a fight. Once a minute per Sprout.
 - **F1 to F5** target you and your party members. **J** looks at (inspects) the hero you have targeted.
 - **H** follows the party member you have targeted. **Shift+H** asks everyone to follow you.
 - **X** puts a "meet here" flag where your mouse is, for the whole party.
 - **Enter** opens chat.
 - Grown-ups can press **Y** (or the Sprout button) to let their own hero walk with the party leader and help by itself.
+
+## The Unfinished Cathedral (the raid)
+
+At level 18 and up, the Cathedral portal at the far end of the Blank Expanse takes your family into the place where the Maker stopped painting. It is a long climb: four wings, four bosses, and a puzzle in each wing, so plan on half an hour to an hour together.
+
+- **Each wing is an art lesson.** Ink the sketched stair by getting all four ink wells inked at once, turn the prisms so their light mixes into the colour the door wants, roll the lanterns until a shadow lies across the chasm (shadows are solid down there), and find the one spot where the broken bridge lines up.
+- **Use** works on the puzzle pieces: Turn a prism, Push a lantern, Light a brazier, Hop at an easel. Keyboard **F**, controller **A**, or the big Use button on touch. The pieces look like what they do: prisms sit on turntables painted with round arrows, lanterns ride little carts on rails, ink wells show footprints where to stand and turn blue when inked, and the painted eyes in the belfry open when someone stands on them.
+- **Every piece can be repainted.** Pick a prism, a lantern, a stained-glass window or the Committee and choose **Paint this** to give it your own picture in the Atelier.
+- **Bosses say hello first.** The first time you step into a boss's room, everyone sees a short intro. Hold Esc, hold A, or press and hold the screen to skip it.
+- **Wiped? No long walk.** Every boss you beat lights an easel; you touch up at the furthest one, and Use on an easel hops you there.
+- **Small family? That's fine, even if it's just you.** The whole Cathedral sizes itself to how many of you are inside and up (a Sprout counts as half): the bosses and their guards get smaller, and the puzzles that want several feet at once give a small group more time. An ink well, an ink blot or the painted eye stays wet after you step off it (watch the gold ring round it shrink), and the fewer of you there are, the longer it stays wet (a grown-up with a Sprout gets the same time as a painter on their own), so one painter can run from well to well, or open the eye and walk the bridge before it closes. A big group gets the old puzzle: everyone on a plate at once. If someone drops out or is knocked out mid-puzzle, the ink stays wet longer at once, so nobody is ever stuck. A grown-up on their own can carry the Committee's vote too, and so can a Sprout when no grown-up is there.
+- Everything you solve stays solved for your group until you start a fresh run.
 
 ## Sprouts (young painters)
 
@@ -79,6 +100,7 @@ A Sprout hero is for a young child. When you make one, a last step asks who it's
 - Bosses sometimes take a breather and glow. That's the moment: **Hit it!** and they wobble.
 - On the child's own screen, **Settings › More › Grown-up Settings** (after a grown-up question) changes the hero's reading level and How much help, Voices, Kid-readable text, interface size and calm motion without logging out. Chat, play time, Safe Paths, party invites and painting settings for a linked child change only in the grown-up's own Family panel.
 - Grown-ups can also change each child's Sprout heroes in **Settings, More, Family**: the reading level (**Not reading yet**, **Reading a little**, **Reads on their own**) and **How much help**: **Play for me** (the game plays for them; they press Hit it!) or **Play with me** (three moves of their own on **1 2 3**, controller **A B X**, and they tap quests themselves).
+- Your own children (linked in the Family panel) join your party by themselves when you're both playing, whoever signs in first.
 - Invite a Sprout and they join your party straight away: there's nothing for them to accept. (Children's accounts still only take invites from family.) Switched to another of your heroes? Just invite your Sprout again: they come over from your old party.
 - In a party, grown-ups can press **Say It** in the Party panel to have a Sprout's screen read its quest out loud, and **Drop** to take a quest off the Sprout's list (one it can't do yet; it can pick it up again later).
 
@@ -94,17 +116,28 @@ The little houses in the towns, the teapot cottages, Mrs Pourwell's cottage and 
 ## Painting
 
 Brushfall is a painted world, and you can paint it.
-- **Atelier** (the brush button) is where you paint. Your paintings go to your server's grown-ups (the Framers) for approval, then show up in everyone's world. While a painting waits, you already see it in your own world.
+- **Atelier** is where you paint: tap the **Paint** button (the brush, bottom right, beside Sprout), or the brush in the menu. Your paintings go to your server's grown-ups (the Framers) for approval, then show up in everyone's world. While a painting waits, you already see it in your own world. It opens on **Nearby**: everything you can see right now, close things first (even the moon at night).
 - **Right-click** (or long-press) almost anything and pick **Paint this**, or press **U** to paint what you have targeted.
 - Approved paintings also give your party small helpful buffs when you stand near them.
-- **Little painters** (Sprouts on Play for me) get the Little Atelier, and a Sprout who isn't reading yet always gets the guide with no words: tap a picture, pick a pot, paint and stamp, then tap the big check. Paint stays inside the picture, and a trail leads you to it in the world.
+- **Little painters** (Sprouts on Play for me) get the Little Atelier, and a Sprout who isn't reading yet always gets the guide with no words: tap a picture, pick a pot, paint and stamp, then tap the big check, which sends it straight away. Paint stays inside the picture, and a trail leads you to it in the world. A painting left unfinished waits first on the picture shelf, with a little brush on it.
 - Parents can hang or send back their own child's paintings in **Settings, More, Family**. If a painting comes back, you'll see why and can paint it again.
 
 ## Getting stronger
 
 - You gain experience from quests and creatures. Each level makes your stats grow (see **[Stats](Stats)**).
 - **Sketchbook (N)** is where you spend talent points.
-- **Spellbook (P)** lists your abilities. Drag them onto your action bar.
+- **Spellbook (P)** lists your abilities. Tap **Put on Bar**, then a slot.
+- **Swap a slot in one go:** right-click a slot (mouse), or press and hold it (touch). A short hold on a slot with a move shows what it does and its reach; keep holding until the ring around the slot fills to pick a move you know or a potion or food from your bags. Empty slots open the choices straight away. Something already on the bar trades places.
+- **New moves as you grow.** Every calling learns ten moves: two at the start, then more at levels 3, 6, 8, 10, 12, 14, 17 and 20 (the Tinctor's come at 8, 9, 10, 12, 17 and 20). A new move lands on an empty action bar slot and shows its skill card. The later ones each add a new choice:
+
+  | Calling | Level 8 | Level 12 | Level 17 | Level 20 |
+  |---|---|---|---|---|
+  | Easel Knight | **Stand Guard**: shield a friend | **Hold the Line**: everyone nearby takes less damage | **Center Stage**: every creature close by turns on you | **Gilded Gallery**: a shield for the whole party |
+  | Tinctor | **Varnish** (level 9): a shield on a friend before the hit | **Clean Brush**: wash creature drips off a friend | **Watercolor Rain**: heal everyone a little at a time | **Grand Restoration**: a big heal for everyone, and less damage for a while |
+  | Splattermancer | **Wet Floor**: splash and slow a crowd | **Drip Burst**: pop all your Drip Drip drips at once | **Inkwell**: get 60 Ink back | **Downpour**: soak everything around your target and leave it dripping |
+  | Smudgeblade | **Quick Sketch**: run much faster for a moment | **Fan Brush**: hit and slow every creature close by | **Final Flourish**: your Palette Knife streak lands all at once, doubled | **Masterstroke**: more damage and haste for 12 seconds |
+  | Charcoal Ranger | **Sketchy Net**: stop a crowd for 2 seconds | **Step Back**: creatures forget you; run and take less damage | **X Marks the Spot**: everyone hits that creature harder | **Final Draft**: one huge shot from very far away |
+  | Doodle Bard | **Tempo Tune**: everyone nearby acts faster | **Inkwell Song**: tops up everyone's Ink | **Spotlight**: one friend deals more damage and healing | **Curtain Call**: heal everyone and fire them up |
 - **Character (C)** shows your gear and stats. **Bags (B)** holds everything you carry; tap gear to wear it.
 - **Map (M)** shows the world and your road. Blank paper is the part you haven't explored yet.
 - Heroes can grow up to **level 20**.

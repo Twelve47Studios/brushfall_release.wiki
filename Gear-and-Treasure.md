@@ -1,0 +1,172 @@
+# Gear and Treasure
+
+Creatures drop gear, bosses drop special named treasure, shops sell the basics, and crafters can make their own (see [Professions](Professions)). Open **Bags (B)** to see what you carry and tap a piece to wear it; **Character (C)** shows what you're wearing. Hover or hold any item to read its card.
+
+Treasure is **personal**: when a creature drops something, it drops it for *you*. Nobody in your party can take it first, so there's never any squabbling over loot.
+
+## Rarity: Scribble to Masterpiece
+
+Every piece of gear has a rarity. It's shown by the colour of its border and a little painted shape in the corner, so you can tell them apart even without reading.
+
+<img src="images/gear/slots-every-rarity.webp" width="480" alt="The same Grand Brush Staff in all five rarities, as bag slots show it">
+
+<!-- wiki:gen rarity -->
+|  | Rarity | Colour | From an everyday creature | Bonus stats | Stat strength |
+|---|---|---|---|---|---|
+| <img src="images/gear/rarity-scribble.webp" width="28" alt=""> | **Scribble** | `#9d9d9d` | about 70% of gear drops | none | ×1 |
+| <img src="images/gear/rarity-sketch.webp" width="28" alt=""> | **Sketch** | `#3fbf5a` | about 22% of gear drops | 1 extra | ×1.2 |
+| <img src="images/gear/rarity-inked.webp" width="28" alt=""> | **Inked** | `#3a8ee6` | about 6.5% of gear drops | 1 extra | ×1.45 |
+| <img src="images/gear/rarity-gilded.webp" width="28" alt=""> | **Gilded** | `#b05cf0` | about 1.4% of gear drops | 2 extra | ×1.75 |
+| <img src="images/gear/rarity-masterpiece.webp" width="28" alt=""> | **Masterpiece** | `#ff9a1f` | about 0.1% of gear drops | 3 extra | ×2.1 |
+<!-- /wiki:gen -->
+
+Better rarity means bigger numbers (the "stat strength" above) and more **bonus stats**. A bonus stat also gives the piece its name: a sketchbow with extra Grit becomes a "Sketchbow **of Stubbornness**", and one with extra haste becomes a "**Hasty** Sketchbow". Here is one Grand Sketchbow in every rarity:
+
+| Scribble | Sketch | Inked |
+|---|---|---|
+| <img src="images/gear/tooltip-scribble.webp" width="290" alt="Scribble Grand Sketchbow"> | <img src="images/gear/tooltip-sketch.webp" width="290" alt="Sketch Grand Sketchbow"> | <img src="images/gear/tooltip-inked.webp" width="290" alt="Inked Grand Sketchbow"> |
+| **Gilded** | **Masterpiece** | |
+| <img src="images/gear/tooltip-gilded.webp" width="290" alt="Gilded Grand Sketchbow"> | <img src="images/gear/tooltip-masterpiece.webp" width="290" alt="Masterpiece Grand Sketchbow"> | |
+
+The bonus names are:
+
+| Bonus | Name |
+|---|---|
+| Might | …of Bold Strokes |
+| Finesse | …of the Steady Hand |
+| Wit | …of Big Ideas |
+| Grit | …of Stubbornness |
+| Heart | …of Warm Fuzzies |
+| Critical hits | Lucky… |
+| Haste | Hasty… |
+
+### Gilded and Masterpiece gear shows
+
+Wear a Gilded or Masterpiece weapon or shield and everyone can see it: Gilded gear gets a faint gold edge, and Masterpiece gear a bright gilt frame with a shine that sweeps across it and the odd twinkle. A Masterpiece hat or chest piece makes your whole outline shine.
+
+![Three Easel Knights: Masterpiece gear on the left, Gilded in the middle, plain Inked on the right](images/gear/gilt-in-the-world.webp)
+
+*Masterpiece on the left, Gilded in the middle, plain Inked on the right. Look at the edges of the mallets and easels.*
+
+## Tiers: gear for every level
+
+Everyday gear comes in five tiers. The first word of its name tells you which:
+
+<!-- wiki:gen tiers -->
+| Tier | Gear is called… | Wear it from level |
+|---|---|---|
+| 1 | **Scrappy** (Scrappy Mallet, Scrappy Smock…) | 1 |
+| 2 | **Sturdy** (Sturdy Mallet, Sturdy Smock…) | 5 |
+| 3 | **Fine** (Fine Mallet, Fine Smock…) | 9 |
+| 4 | **Grand** (Grand Mallet, Grand Smock…) | 13 |
+| 5 | **Luminous** (Luminous Mallet, Luminous Smock…) | 17 |
+<!-- /wiki:gen -->
+
+## Weapons
+
+Each calling has its own weapons. Here they are as they look in your hand, with their bag icons:
+
+<!-- wiki:gen weapons -->
+|  |  | Weapon | Hand | Kind | Used by |
+|---|---|---|---|---|---|
+| <img src="images/gear/model-mallet.webp" width="96" alt=""> | <img src="images/items/item-mallet.webp" width="40" alt=""> | **Mallet** | Main hand | Up close, a swing every 2.4s | Easel Knight |
+| <img src="images/gear/model-easel_shield.webp" width="96" alt=""> | <img src="images/items/item-easel_shield.webp" width="40" alt=""> | **Easel Shield** | Off hand | A shield: armour, not swings | Easel Knight |
+| <img src="images/gear/model-brush_staff.webp" width="96" alt=""> | <img src="images/items/item-brush_staff.webp" width="40" alt=""> | **Brush Staff** | Main hand | Ranged, a swing every 2.8s | Tinctor, Splattermancer and Doodle Bard |
+| <img src="images/gear/model-palette_knife.webp" width="96" alt=""> | <img src="images/items/item-palette_knife.webp" width="40" alt=""> | **Palette Knife** | Main hand | Up close, a swing every 1.8s | Smudgeblade |
+| <img src="images/gear/model-sketchbow.webp" width="96" alt=""> | <img src="images/items/item-sketchbow.webp" width="40" alt=""> | **Sketchbow** | Main hand | Ranged, a swing every 2.6s | Charcoal Ranger |
+| <img src="images/gear/model-lute.webp" width="96" alt=""> | <img src="images/items/item-lute.webp" width="40" alt=""> | **Lute** | Main hand | Ranged, a swing every 2.6s | Doodle Bard |
+<!-- /wiki:gen -->
+
+## Armour
+
+There are three kinds of armour. Plate is the sturdiest, cloth the lightest. Each calling can wear the kinds listed on the right (and gear you can't use says so in red on its card).
+
+<!-- wiki:gen armour -->
+| Armour | Head | Chest | Hands | Legs | Feet | Worn by |
+|---|---|---|---|---|---|---|
+| **Cloth** | <img src="images/items/item-cloth_head.webp" width="36" alt=""><br>Beret | <img src="images/items/item-cloth_chest.webp" width="36" alt=""><br>Smock | <img src="images/items/item-cloth_hands.webp" width="36" alt=""><br>Mitts | <img src="images/items/item-cloth_legs.webp" width="36" alt=""><br>Trousers | <img src="images/items/item-cloth_feet.webp" width="36" alt=""><br>Slippers | Easel Knight, Tinctor, Splattermancer, Smudgeblade, Charcoal Ranger and Doodle Bard |
+| **Leather** | <img src="images/items/item-leather_head.webp" width="36" alt=""><br>Cap | <img src="images/items/item-leather_chest.webp" width="36" alt=""><br>Apron | <img src="images/items/item-leather_hands.webp" width="36" alt=""><br>Gloves | <img src="images/items/item-leather_legs.webp" width="36" alt=""><br>Breeches | <img src="images/items/item-leather_feet.webp" width="36" alt=""><br>Boots | Easel Knight, Smudgeblade, Charcoal Ranger and Doodle Bard |
+| **Plate** | <img src="images/items/item-plate_head.webp" width="36" alt=""><br>Pot Helm | <img src="images/items/item-plate_chest.webp" width="36" alt=""><br>Breastplate | <img src="images/items/item-plate_hands.webp" width="36" alt=""><br>Gauntlets | <img src="images/items/item-plate_legs.webp" width="36" alt=""><br>Shin Plates | <img src="images/items/item-plate_feet.webp" width="36" alt=""><br>Clompers | Easel Knight |
+<!-- /wiki:gen -->
+
+Every hero can also wear a **Charm** in the trinket slot.
+
+## Named treasure
+
+Bosses drop handmade pieces with their own names, fixed rarities and a joke on every card. A boss gives one piece to each hero who helped beat it. The Puddle Monarch's treasure even has a small chance to come out as a Masterpiece, and the very best pieces in the world come from the end of the [Unfinished Cathedral](Bosses-Dungeons-and-the-Raid#the-unfinished-cathedral-the-raid).
+
+<img src="images/gear/tooltip-first-brush.webp" width="300" alt="The First Brush, a Masterpiece staff">
+
+<!-- wiki:gen named-gear -->
+|  | Treasure | Rarity | Slot | Level | From | Says |
+|---|---|---|---|---|---|---|
+| <img src="images/items/item-plate_head.webp" width="32" alt=""> | **Lid of the Grumpy Kiln** | <img src="images/gear/rarity-inked.webp" width="18" alt=""> Inked | Head | 4 | The Grumpy Kiln | *Still warm. Smells faintly of burnt toast and apology.* |
+| <img src="images/items/item-charm.webp" width="32" alt=""> | **The Kiln's Little Window** | <img src="images/gear/rarity-inked.webp" width="18" alt=""> Inked | Trinket | 4 | The Grumpy Kiln | *A tiny painted window. Open it whenever things get heated.* |
+| <img src="images/items/item-leather_hands.webp" width="32" alt=""> | **Kiln-Warm Oven Mitts** | <img src="images/gear/rarity-inked.webp" width="18" alt=""> Inked | Hands | 4 | The Grumpy Kiln | *Toasty inside. Someone stitched 'NOT GRUMPY' on the cuff.* |
+| <img src="images/items/item-plate_head.webp" width="32" alt=""> | **Lily Pad Helm** | <img src="images/gear/rarity-inked.webp" width="18" alt=""> Inked | Head | 4 | Bogtoad Supreme | *Wide brim, a little damp, and very royal. Ribbit-resistant.* |
+| <img src="images/items/item-charm.webp" width="32" alt=""> | **Soggy Scroll of Insight** | <img src="images/gear/rarity-inked.webp" width="18" alt=""> Inked | Trinket | 4 | Bogtoad Supreme | *The ink ran, but the wisdom stayed.* |
+| <img src="images/items/item-leather_hands.webp" width="32" alt=""> | **Bogtoad's Grippy Gloves** | <img src="images/gear/rarity-inked.webp" width="18" alt=""> Inked | Hands | 4 | Bogtoad Supreme | *Ribbit. (Grippily.)* |
+| <img src="images/items/item-cloth_chest.webp" width="32" alt=""> | **Curator Mildew's Musty Smock** | <img src="images/gear/rarity-gilded.webp" width="18" alt=""> Gilded | Chest | 9 | Curator Mildew | *Do not ask what that smell is. It is "vintage".* |
+| <img src="images/items/item-mallet.webp" width="32" alt=""> | **Frame Breaker** | <img src="images/gear/rarity-gilded.webp" width="18" alt=""> Gilded | Main hand | 9 | Curator Mildew | *Art critics fear it. Grisaille has asked for one.* |
+| <img src="images/items/item-leather_feet.webp" width="32" alt=""> | **Boots of Constant Dripping** | <img src="images/gear/rarity-gilded.webp" width="18" alt=""> Gilded | Feet | 9 | The Docent and Curator Mildew | *Squelch. Like stepping in a puddle in fresh socks. Forever.* |
+| <img src="images/items/item-sketchbow.webp" width="32" alt=""> | **Gallery Guard Sketchbow** | <img src="images/gear/rarity-gilded.webp" width="18" alt=""> Gilded | Main hand | 9 | The Docent and Curator Mildew | *Comes with a tiny velvet rope. Please stand behind it.* |
+| <img src="images/items/item-lute.webp" width="32" alt=""> | **Lute of Polite Applause** | <img src="images/gear/rarity-gilded.webp" width="18" alt=""> Gilded | Main hand | 9 | The Docent and Curator Mildew | *Plays a polite golf clap on every strum. Also knows one song about a fish family. Sorry.* |
+| <img src="images/items/item-easel_shield.webp" width="32" alt=""> | **Shavings of Gristle** | <img src="images/gear/rarity-gilded.webp" width="18" alt=""> Gilded | Off hand | 13 | Gristle the Eraser | *Rubbery. Smells like the back of a school bus.* |
+| <img src="images/items/item-palette_knife.webp" width="32" alt=""> | **Pink Edge** | <img src="images/gear/rarity-gilded.webp" width="18" alt=""> Gilded | Main hand | 13 | Gristle the Eraser | *It wants everything perfect. It is learning to relax.* |
+| <img src="images/items/item-brush_staff.webp" width="32" alt=""> | **Staff of Undoing** | <img src="images/gear/rarity-gilded.webp" width="18" alt=""> Gilded | Main hand | 13 | Gristle the Eraser | *It can undo almost anything. Not a yes to a sleepover. Nothing can undo that.* |
+| <img src="images/items/item-cloth_feet.webp" width="32" alt=""> | **Five-More-Minutes Slippers** | <img src="images/gear/rarity-gilded.webp" width="18" alt=""> Gilded | Feet | 13 | Mister Snooze and The Someday Pile | *So comfy you will want to stay in bed. Wear them out of bed anyway.* |
+| <img src="images/items/item-leather_head.webp" width="32" alt=""> | **Nightcap of Big Dreams** | <img src="images/gear/rarity-gilded.webp" width="18" alt=""> Gilded | Head | 13 | Mister Snooze and The Someday Pile | *The pompom bounces when you have a good idea. It bounces a lot.* |
+| <img src="images/items/item-mallet.webp" width="32" alt=""> | **The Pillow Fight** | <img src="images/gear/rarity-gilded.webp" width="18" alt=""> Gilded | Main hand | 13 | Mister Snooze and The Someday Pile | *FWUMP. Feathers everywhere. Nobody is cross, somehow.* |
+| <img src="images/items/item-easel_shield.webp" width="32" alt=""> | **The Someday Shield** | <img src="images/gear/rarity-gilded.webp" width="18" alt=""> Gilded | Off hand | 13 | The Someday Pile | *Made of every lid the Maker meant to put back on. Today, it holds.* |
+| <img src="images/items/item-sketchbow.webp" width="32" alt=""> | **Deadline** | <img src="images/gear/rarity-gilded.webp" width="18" alt=""> Gilded | Main hand | 13 | The Someday Pile | *Always arrives on time. Unlike certain homework.* |
+| <img src="images/items/item-brush_staff.webp" width="32" alt=""> | **Staff of Getting Round To It** | <img src="images/gear/rarity-gilded.webp" width="18" alt=""> Gilded | Main hand | 13 | The Someday Pile | *A round tuit, carved at last. Now you have no excuse.* |
+| <img src="images/items/item-lute.webp" width="32" alt=""> | **Lute of One More Verse** | <img src="images/gear/rarity-gilded.webp" width="18" alt=""> Gilded | Main hand | 13 | The Someday Pile | *Plays the song to the end. Every time. A first for this studio.* |
+| <img src="images/items/item-charm.webp" width="32" alt=""> | **Sticky Note of Courage** | <img src="images/gear/rarity-gilded.webp" width="18" alt=""> Gilded | Trinket | 13 | The Someday Pile | *It says: START SMALL. START NOW. It is right, and it knows it.* |
+| <img src="images/items/item-brush_staff.webp" width="32" alt=""> | **Scepter of Gentle Drizzle** | <img src="images/gear/rarity-gilded.webp" width="18" alt=""> Gilded | Main hand | 7 | The Puddle Monarch | *Point it at a friend and they feel better. Point it at a cloud and the cloud feels better too.* |
+| <img src="images/items/item-sketchbow.webp" width="32" alt=""> | **The Rainbow After** | <img src="images/gear/rarity-gilded.webp" width="18" alt=""> Gilded | Main hand | 7 | The Puddle Monarch | *Every arrow leaves a little rainbow behind. The rain has to stop sometime.* |
+| <img src="images/items/item-mallet.webp" width="32" alt=""> | **Royal Mop of Reckoning** | <img src="images/gear/rarity-gilded.webp" width="18" alt=""> Gilded | Main hand | 7 | The Puddle Monarch | *Mops up puddles. Also monsters. Mostly puddles.* |
+| <img src="images/items/item-palette_knife.webp" width="32" alt=""> | **Puddle-Skipper** | <img src="images/gear/rarity-gilded.webp" width="18" alt=""> Gilded | Main hand | 7 | The Puddle Monarch | *Skips across a puddle four times. Five, on a good day.* |
+| <img src="images/items/item-easel_shield.webp" width="32" alt=""> | **Umbrella of Utter Dryness** | <img src="images/gear/rarity-gilded.webp" width="18" alt=""> Gilded | Off hand | 7 | The Puddle Monarch | *Opens with a satisfying FWUMP. Not one raindrop has ever gotten past it.* |
+| <img src="images/items/item-charm.webp" width="32" alt=""> | **The Monarch's Rubber Ducky** | <img src="images/gear/rarity-gilded.webp" width="18" alt=""> Gilded | Trinket | 7 | The Puddle Monarch | *Squeaks with royal authority. Bath time is now an official ceremony.* |
+| <img src="images/items/item-cloth_head.webp" width="32" alt=""> | **The Soggy Crown** | <img src="images/gear/rarity-gilded.webp" width="18" alt=""> Gilded | Head | 7 | The Puddle Monarch | *Slightly damp. Extremely regal. Puddles bow as you walk past.* |
+| <img src="images/items/item-leather_feet.webp" width="32" alt=""> | **Wellington's Spare Galoshes** | <img src="images/gear/rarity-inked.webp" width="18" alt=""> Inked | Feet | 7 | the quest "The Monarch's Pond" | *A little big. Stomp in every puddle anyway.* |
+| <img src="images/items/item-cloth_chest.webp" width="32" alt=""> | **Drizzle-Proof Raincoat** | <img src="images/gear/rarity-inked.webp" width="18" alt=""> Inked | Chest | 7 | the quest "The Monarch's Pond" | *Bright yellow, so the rain can see you coming and politely go around.* |
+| <img src="images/items/item-plate_feet.webp" width="32" alt=""> | **Puddle-Stomper Clompers** | <img src="images/gear/rarity-inked.webp" width="18" alt=""> Inked | Feet | 7 | the quest "The Monarch's Pond" | *SPLOOSH. SPLOOSH. SPLOOSH. Every step is a celebration.* |
+| <img src="images/items/item-plate_head.webp" width="32" alt=""> | **Sir Reginald's Correction Helm** | <img src="images/gear/rarity-gilded.webp" width="18" alt=""> Gilded | Head | 18 | Sir Reginald Whiteout and The Committee | *Covers up mistakes, like a really good filter. Nobody has to know.* |
+| <img src="images/items/item-charm.webp" width="32" alt=""> | **Minutes of the Committee** | <img src="images/gear/rarity-gilded.webp" width="18" alt=""> Gilded | Trinket | 18 | The Committee | *Item four: snacks. The only motion ever carried on the first vote.* |
+| <img src="images/items/item-plate_hands.webp" width="32" alt=""> | **Gavel-Grip Gauntlets** | <img src="images/gear/rarity-gilded.webp" width="18" alt=""> Gilded | Hands | 18 | Sir Reginald Whiteout and The Committee | *Order! ORDER! ...Thank you. Please continue.* |
+| <img src="images/items/item-plate_feet.webp" width="32" alt=""> | **Gesso-Primed Greaves** | <img src="images/gear/rarity-gilded.webp" width="18" alt=""> Gilded | Feet | 18 | Sir Reginald Whiteout | *Primed and ready. Every step leaves a little white footprint, and that is fine.* |
+| <img src="images/items/item-charm.webp" width="32" alt=""> | **The Casting Vote** | <img src="images/gear/rarity-gilded.webp" width="18" alt=""> Gilded | Trinket | 18 | The Committee | *When everyone else is stuck, it decides. Usually for snacks.* |
+| <img src="images/items/item-cloth_chest.webp" width="32" alt=""> | **Cloak of the Long Shadow** | <img src="images/gear/rarity-gilded.webp" width="18" alt=""> Gilded | Chest | 18 | The Shadow of a Doubt | *Makes you look taller at sunset. And a little braver.* |
+| <img src="images/items/item-charm.webp" width="32" alt=""> | **The Little Lantern** | <img src="images/gear/rarity-gilded.webp" width="18" alt=""> Gilded | Trinket | 18 | The Shadow of a Doubt | *A small light for the next person who feels unsure.* |
+| <img src="images/items/item-leather_hands.webp" width="32" alt=""> | **Chiaroscuro Gloves** | <img src="images/gear/rarity-gilded.webp" width="18" alt=""> Gilded | Hands | 18 | The Shadow of a Doubt | *One light glove, one dark glove. Both clap.* |
+| <img src="images/items/item-easel_shield.webp" width="32" alt=""> | **Easel of the Horizon** | <img src="images/gear/rarity-masterpiece.webp" width="18" alt=""> Masterpiece | Off hand | 20 | Vanishing Point | *Every line in the world leads to it. It leads back to you.* |
+| <img src="images/items/item-brush_staff.webp" width="32" alt=""> | **The First Brush** | <img src="images/gear/rarity-masterpiece.webp" width="18" alt=""> Masterpiece | Main hand | 20 | Vanishing Point | *The Maker's own brush. It hums when you hold it like you mean it.* |
+| <img src="images/items/item-sketchbow.webp" width="32" alt=""> | **Horizon Line** | <img src="images/gear/rarity-masterpiece.webp" width="18" alt=""> Masterpiece | Main hand | 20 | Vanishing Point | *Every arrow lands on the vanishing point. One does not simply miss.* |
+| <img src="images/items/item-mallet.webp" width="32" alt=""> | **Mallet of Final Say** | <img src="images/gear/rarity-masterpiece.webp" width="18" alt=""> Masterpiece | Main hand | 20 | Vanishing Point | *Case closed. Discussion over. Why? Because the mallet said so.* |
+| <img src="images/items/item-palette_knife.webp" width="32" alt=""> | **Twin Vanishing Palette Knives** | <img src="images/gear/rarity-masterpiece.webp" width="18" alt=""> Masterpiece | Main hand | 20 | Vanishing Point | *Now you see them. Now you see them again. They come back.* |
+| <img src="images/items/item-lute.webp" width="32" alt=""> | **The Last Song** | <img src="images/gear/rarity-masterpiece.webp" width="18" alt=""> Masterpiece | Main hand | 20 | Vanishing Point | *Everyone cries. In a good way.* |
+<!-- /wiki:gen -->
+
+## Tonics, food and gadgets
+
+Things you use up. Put a healing tonic in your **Health quick slot (Z)** and an ink one in your **Ink quick slot (`)**. All the healing tonics share one recharge, and so do the ink ones.
+
+<!-- wiki:gen consumables -->
+|  | Item | What it does | Where to get it | Says |
+|---|---|---|---|---|
+| <img src="images/items/potion-heal.webp" width="32" alt=""> | **Minor Mending Tonic** | heals 60 health (then wait 30 s) | creatures, shops, a quest and Alchemy | *Tastes like strawberries. Fixes small scrapes. Not a substitute for a kiss on the knee.* |
+| <img src="images/items/potion-heal.webp" width="32" alt=""> | **Mending Tonic** | heals 180 health (then wait 30 s) | creatures, shops, a quest and Alchemy | *Nurse Lotty's orders: drink this, sit down, and maybe stop standing in the glowing puddles.* |
+| <img src="images/items/potion-ink.webp" width="32" alt=""> | **Bottled Ink** | gives back 60 Ink (then wait 30 s) | shops and Alchemy | *A fresh splash of ink for when your big ideas run dry. Like tea, but for painting.* |
+| <img src="images/items/potion-might.webp" width="32" alt=""> | **Elixir of Bold Strokes** | +8 Might and +8 Finesse for 10 min | Alchemy | *Confidence in a bottle. Side effects include overestimating your dance moves at weddings.* |
+| <img src="images/items/potion-wit.webp" width="32" alt=""> | **Elixir of Big Ideas** | +8 Wit and +8 Heart for 10 min | Alchemy | *Like the first cup of tea in the morning: suddenly, everything makes sense.* |
+| <img src="images/items/gadget-paint_bomb.webp" width="32" alt=""> | **Paint Balloon** | bursts for 60 paint damage on everything nearby (then wait 10 s) | Engineering | *Throw it at foes, not at siblings. We have been over this.* |
+| <img src="images/items/gadget-paint_bomb.webp" width="32" alt=""> | **Extremely Big Paint Balloon** | bursts for 180 paint damage on everything nearby, and stuns them for 1.5 s (then wait 15 s) | Engineering | *For when the regular balloon is not getting your point across. Stand well back.* |
+| <img src="images/items/gadget-kite.webp" width="32" alt=""> | **Wobble Kite** | +40% speed for 1 min (then wait 1 min) | Engineering | *Whee! Works even better outside. The real outside. It is like this, but with weather.* |
+| <img src="images/items/food-tea_cup.webp" width="32" alt=""> | **Half-and-Half Tea** | +3 Heart for 10 min | a quest | *Half Accord breakfast, half Smudge chamomile. Both tents say their half is the good half.* |
+| <img src="images/items/food-toast.webp" width="32" alt=""> | **Slightly Burnt Toast** | heals 60 health over 15 s (then wait 15 s) | creatures, shops and a quest | *Slightly burnt, because somebody had to go and find a missing shoe halfway through.* |
+<!-- /wiki:gen -->
+
+## Money
+
+Brushfall money is paint: **dabs** (copper), **drops** (silver, 100 dabs) and **gallons** (gold, 100 drops). Sell gear you don't need at any shop, and junk (<img src="images/items/junk-bent_brush.webp" width="24" alt=""> bent brushes, <img src="images/items/junk-dried_paint.webp" width="24" alt=""> crusty paint chips, <img src="images/items/junk-sock.webp" width="24" alt=""> somebody's lost sock) is only good for selling. Nothing in Brushfall is bought with real money.

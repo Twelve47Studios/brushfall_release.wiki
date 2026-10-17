@@ -50,9 +50,11 @@ Then set chat, play time, Safe Paths and more for each child. See [Family and Ki
 
 Admins can also link a grown-up and a kid from the Studio Desk's **Families** tab: type both account names and press **Link** (no ask needed; do it again with another grown-up to give a child several).
 
+**Playing at the same time?** A linked child joins their grown-up's party by themselves when you're both playing on the same server and realm, whoever signs in first. See [Family and Kid Safety](Family-and-Kid-Safety#playing-together-without-asking).
+
 ## Two households, one adventure
 
-Is your brother's family playing on the same server? Link your families (**Settings → More → Family → Linked families**, see [Family and Kid Safety](Family-and-Kid-Safety#linked-families)), so their kids' "family only" invites let you in too. Then open **Party (O)**, press **Join** next to them, and **Hop to** them once you're in.
+Is your brother's family playing on the same server? Link your families (**Settings → More → Family → Linked families**, see [Family and Kid Safety](Family-and-Kid-Safety#linked-families)), so their kids' "family only" invites let you in too. Then open **Party (O)**, press **Join** next to them, and **Hop to** them once you're in. In a party you can see each other's quests: tap the scroll on someone's party frame (or **Help with Mia's quests** in their menu) and **Take me there** walks you to where they need a hand.
 
 ## Joining from tablets and phones
 

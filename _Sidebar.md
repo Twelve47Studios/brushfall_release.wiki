@@ -4,6 +4,16 @@
 - [How to Play](How-to-Play)
 - [Stats](Stats)
 
+**Game guide**
+- [Callings](Callings)
+- [Folk](Folk)
+- [Gear and Treasure](Gear-and-Treasure)
+- [Professions](Professions)
+- [The World](The-World)
+- [Creatures](Creatures)
+- [Bosses, Dungeons and the Raid](Bosses-Dungeons-and-the-Raid)
+- [The Atelier](The-Atelier)
+
 **Get started**
 - [Quick Start (Docker)](Quick-Start)
 - [Choosing a Setup](Choosing-a-Setup)

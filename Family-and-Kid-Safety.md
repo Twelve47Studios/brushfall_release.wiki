@@ -73,6 +73,10 @@ A new Sprout starts on whatever you pick; Sprout heroes made before this update 
 **Follow me!** With "Always follow me" on, a child follows straight away when one of their grown-ups taps Follow me! in a party. If two of their grown-ups are in the party, they follow the party leader (when the leader is one of their grown-ups), otherwise the grown-up who joined the party first; a Follow me! from the other one asks the child first.
 - **Anyone on this server:** any hero can send an invite. They can always say no.
 
+### Who can see where your child is
+
+Everyone playing on your server can see where everyone else is on the map, children included, and can use **Show the way** to walk over to them. Your server is a family-and-friends space: nobody gets in unless the host approved or invited them. Heroes inside a dungeon or a little house only show which part of the world they're in. Party invites still follow the setting above.
+
 ### Linked families
 
 Grandparents, aunts and uncles, cousins: link your family with another grown-up's in **Settings → More → Family → Linked families**. Type their account name and press **Link Families**; they say yes in their own Family panel. Then both households count as family for "family only" invites, you hear when each other arrives, and you're at the top of each other's Play Together list.
@@ -92,6 +96,16 @@ When your child sends a painting from the Atelier, it shows up here, for every o
 - **Show me around:** whether Dab, the friendly helper, pops up with tips.
 - **Sign my paintings:** when on, your child's hero name (never the account name) shows on their hung paintings. When off, it says "a mystery apprentice".
 - **Other heroes can inspect their gear:** turn it off to keep their gear private. A child can turn it off, but only a grown-up can turn it back on.
+
+### Playing together without asking
+
+When your child and you are both playing on the same server and realm, they're put in your party by themselves, whoever signs in first: you lead, and their party frame shows up on your screen. Brothers and sisters all join the same party. If two of their grown-ups are playing, they join the one already playing with family, otherwise their first grown-up. If they're far away or inside a house, the party still forms and you can **Hop to** them. If they're playing a Sprout hero, you can also bring them to you with **Bring Here**: the little sprout button on their party frame pops them in beside you, even out of a fight or a house, without them having to say yes.
+
+- **Playing with a friend?** They aren't pulled away. If everyone in their party is family, you join it; otherwise you get the usual invite card to go along.
+- **You're in another party?** You get a card to let them in; nobody moves unless you say yes.
+- **Party full?** Nobody moves, and you're told why.
+- **Left the party on purpose** (or removed from it, or you said no to the card)? They're left alone until one of you next signs in or switches heroes.
+- With **Always follow me** on and you right there, they start following you straight away.
 
 ### Always follow me when we're in a party
 
