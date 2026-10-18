@@ -33,10 +33,15 @@
 | "Couldn't check for updates" | Harmless: your world runs fine offline. It usually means the computer can't reach the internet, or (with "no release has been published to the update feed yet") there's nothing to compare with yet |
 | Something broke after an update | **Studio Desk › Settings › Updates › Go back** to the version you had before. If the world itself looks wrong, restore the backup made just before the update (see [Backups](Backups)). Then [tell us](https://github.com/Twelve47Studios/brushfall_release/issues/new/choose) |
 | Tunnel or Tailscale address doesn't work | Check `TUNNEL_TOKEN` / `TS_AUTHKEY` in `.env`, that you started with the right `--profile`, and look at `docker compose logs cloudflared` or `docker compose logs tailscale` |
+| The server stopped or restarted by itself | Look at the log (below) with "Errors and crashes": the server writes the whole error there before it stops. `brushfall doctor` also says when it last crashed |
 | Caddy can't get a certificate | Your domain must point at this machine, and ports 80 and 443 must be open to the internet. See `docker compose logs caddy` |
 
 ## See what the server is saying
 
+Your server keeps its own log in the `logs` folder inside your data folder (Docker: inside the `brushfall-data` volume). It's kept for a while, even after a crash or a restart.
+
+- **Studio Desk:** **Server › Server Log** shows the newest lines, with "Errors and crashes" to see only the bad news, a search box, and **Download Logs** to save it all as one file. A report also has **Server log around this time**.
+- **Command line:** `brushfall logs` (works with the server stopped). `--level error` for errors and crashes only, `--follow` to keep watching. From another computer: `brushfall logs --server https://your.address --user YourAdminName`
 - **Docker:** `docker compose logs -f brushfall` (Ctrl+C to stop watching)
 - **Download:** the messages are in the `start.cmd` / Terminal window
 - **systemd:** `journalctl -u brushfall -f`

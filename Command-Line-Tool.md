@@ -132,12 +132,13 @@ Write these after the prefix for your setup (for example `docker compose exec br
 | `restore <file>` | Restore a backup (stop the server first; your current world is backed up first) |
 | `update` | Install the newest version now and restart (`--check` to only look) |
 | `reports` | Player reports, newest first (`--status new`, `--category bug`, `--limit 20`) |
+| `logs` | The server log, newest last: starts, stops, warnings, crashes and players' game errors. Works with the server stopped. `--lines 500`, `--level warn` or `error`, `--search Pip`, `--follow` to keep watching. From another computer: `--server https://your.address --user YourAdminName` (asks for the password) |
 | `unstuck <hero>` | Send a stuck hero back to the nearest Easel (`--realm pve` or `hardcore` if two heroes share the name) |
 | `event start <kind>` | Start an event: `double_xp`, `bonus_loot` or `cozy_weekend` for 24 hours (`--hours 48`, up to a week). `event status` shows it, `event end` stops it |
 | `link status` | Realm Link: linked servers and sync. Also `link pair`, `link handoff`, `link takeover` and `link leave` ([Realm Link](Realm-Link)) |
 | `--help` | List every command and option |
 | `--version` | Show the version |
 
-`unstuck`, `event` and `link` talk to the running server, so Brushfall must be on (when it's off, `link status` shows what it last knew). `status`, `doctor`, `reports` and `link status` also take `--json` for scripts.
+`unstuck`, `event` and `link` talk to the running server, so Brushfall must be on (when it's off, `link status` shows what it last knew). `status`, `doctor`, `reports`, `logs` and `link status` also take `--json` for scripts.
 
 **Something not working?** `doctor` is the best first step. Then see [Troubleshooting](Troubleshooting), or [ask for help](https://github.com/Twelve47Studios/brushfall_release/issues/new/choose) and paste what `status` says (it never includes passwords).
