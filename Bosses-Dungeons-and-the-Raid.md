@@ -82,6 +82,8 @@ A huge, splashy, very royal puddle holds court at Glazebrook Ford, where the two
 <img src="images/items/item-brush_staff.webp" width="28" alt=""> Scepter of Gentle Drizzle · <img src="images/items/item-sketchbow.webp" width="28" alt=""> The Rainbow After · <img src="images/items/item-mallet.webp" width="28" alt=""> Royal Mop of Reckoning · <img src="images/items/item-palette_knife.webp" width="28" alt=""> Puddle-Skipper · <img src="images/items/item-easel_shield.webp" width="28" alt=""> Umbrella of Utter Dryness · <img src="images/items/item-charm.webp" width="28" alt=""> The Monarch's Rubber Ducky
 
 **Once in a while:** <img src="images/items/item-cloth_head.webp" width="28" alt=""> The Soggy Crown
+
+**Rarely, a Masterpiece once it has grown to level 18** (one that suits your hero, if any of these do): <img src="images/items/item-named-u_fx_rain_check.webp" width="28" alt=""> Rain Check
 <!-- /wiki:gen -->
 
 ### Gristle the Eraser
@@ -103,6 +105,8 @@ Out in Charcoal Crags, something is rubbing out the world. Gristle wants everyth
 **Treasure** (one of these for each hero who helped)
 
 <img src="images/items/item-easel_shield.webp" width="28" alt=""> Shavings of Gristle · <img src="images/items/item-palette_knife.webp" width="28" alt=""> Pink Edge · <img src="images/items/item-brush_staff.webp" width="28" alt=""> Staff of Undoing
+
+**Rarely, a Masterpiece** (one that suits your hero, if any of these do): <img src="images/items/item-named-u_fx_happy_accident.webp" width="28" alt=""> The Happy Accident · <img src="images/items/item-named-u_fx_second_smear.webp" width="28" alt=""> Second Smear
 <!-- /wiki:gen -->
 
 ## Dungeons
@@ -184,6 +188,8 @@ Up in Charcoal Crags is the studio where the Maker kept everything they meant to
 **Treasure** (one of these for each hero who helped)
 
 <img src="images/items/item-cloth_feet.webp" width="28" alt=""> Five-More-Minutes Slippers · <img src="images/items/item-leather_head.webp" width="28" alt=""> Nightcap of Big Dreams · <img src="images/items/item-mallet.webp" width="28" alt=""> The Pillow Fight
+
+**Rarely, a Masterpiece** (one that suits your hero, if any of these do): <img src="images/items/item-named-u_fx_bunny_slippers.webp" width="28" alt=""> Not-Even-Tired Bunny Slippers
 <!-- /wiki:gen -->
 
 #### The Someday Pile
@@ -204,6 +210,8 @@ Up in Charcoal Crags is the studio where the Maker kept everything they meant to
 **Treasure** (one of these for each hero who helped)
 
 <img src="images/items/item-easel_shield.webp" width="28" alt=""> The Someday Shield · <img src="images/items/item-sketchbow.webp" width="28" alt=""> Deadline · <img src="images/items/item-brush_staff.webp" width="28" alt=""> Staff of Getting Round To It · <img src="images/items/item-lute.webp" width="28" alt=""> Lute of One More Verse · <img src="images/items/item-charm.webp" width="28" alt=""> Sticky Note of Courage · <img src="images/items/item-cloth_feet.webp" width="28" alt=""> Five-More-Minutes Slippers · <img src="images/items/item-leather_head.webp" width="28" alt=""> Nightcap of Big Dreams · <img src="images/items/item-mallet.webp" width="28" alt=""> The Pillow Fight
+
+**Rarely, a Masterpiece** (one that suits your hero, if any of these do): <img src="images/items/item-named-u_fx_echo_brush.webp" width="28" alt=""> The Brush of Saying It Twice · <img src="images/items/item-named-u_fx_snack_apron.webp" width="28" alt=""> Snack-Break Apron
 <!-- /wiki:gen -->
 
 ## The Unfinished Cathedral (the raid)
@@ -236,6 +244,8 @@ At the far end of the Blank Expanse is the place where the Maker stopped paintin
 **Treasure** (one of these for each hero who helped)
 
 <img src="images/items/item-plate_head.webp" width="28" alt=""> Sir Reginald's Correction Helm · <img src="images/items/item-plate_hands.webp" width="28" alt=""> Gavel-Grip Gauntlets · <img src="images/items/item-plate_feet.webp" width="28" alt=""> Gesso-Primed Greaves
+
+**Rarely, a Masterpiece** (one that suits your hero, if any of these do): <img src="images/items/item-named-u_mp_cloth_head.webp" width="28" alt=""> Beret of the Last Light · <img src="images/items/item-named-u_mp_leather_head.webp" width="28" alt=""> Burnt Umber Cap · <img src="images/items/item-named-u_mp_plate_head.webp" width="28" alt=""> Gold-Leaf Pot Helm · <img src="images/items/item-named-u_mp_cloth_feet.webp" width="28" alt=""> Slippers of Quiet Genius · <img src="images/items/item-named-u_mp_leather_feet.webp" width="28" alt=""> Turpentine Treads · <img src="images/items/item-named-u_mp_plate_feet.webp" width="28" alt=""> Clompers of the Grand Entrance
 <!-- /wiki:gen -->
 
 ### The Committee (the Stained-Glass Transept)
@@ -254,6 +264,8 @@ At the far end of the Blank Expanse is the place where the Maker stopped paintin
 **Treasure** (one of these for each hero who helped)
 
 <img src="images/items/item-charm.webp" width="28" alt=""> Minutes of the Committee · <img src="images/items/item-plate_hands.webp" width="28" alt=""> Gavel-Grip Gauntlets · <img src="images/items/item-plate_head.webp" width="28" alt=""> Sir Reginald's Correction Helm · <img src="images/items/item-charm.webp" width="28" alt=""> The Casting Vote
+
+**Rarely, a Masterpiece** (one that suits your hero, if any of these do): <img src="images/items/item-named-u_mp_cloth_hands.webp" width="28" alt=""> Mitts of the Final Touch · <img src="images/items/item-named-u_mp_leather_hands.webp" width="28" alt=""> Gloves of the Unbroken Line · <img src="images/items/item-named-u_mp_plate_hands.webp" width="28" alt=""> Gauntlets of the Gentle Giant · <img src="images/items/item-named-u_mp_gold_star.webp" width="28" alt=""> Gold Star Sticker · <img src="images/items/item-named-u_mp_pencil_stub.webp" width="28" alt=""> The Lucky Pencil Stub
 <!-- /wiki:gen -->
 
 ### The Shadow of a Doubt (the Chiaroscuro Crypt)
@@ -273,6 +285,8 @@ At the far end of the Blank Expanse is the place where the Maker stopped paintin
 **Treasure** (one of these for each hero who helped)
 
 <img src="images/items/item-cloth_chest.webp" width="28" alt=""> Cloak of the Long Shadow · <img src="images/items/item-charm.webp" width="28" alt=""> The Little Lantern · <img src="images/items/item-leather_hands.webp" width="28" alt=""> Chiaroscuro Gloves
+
+**Rarely, a Masterpiece** (one that suits your hero, if any of these do): <img src="images/items/item-named-u_mp_cloth_chest.webp" width="28" alt=""> The Maker's Own Smock · <img src="images/items/item-named-u_mp_leather_chest.webp" width="28" alt=""> Apron of a Hundred Pockets · <img src="images/items/item-named-u_mp_plate_chest.webp" width="28" alt=""> Breastplate of the Big Picture · <img src="images/items/item-named-u_mp_brave_badge.webp" width="28" alt=""> Badge of Big Brave Steps · <img src="images/items/item-named-u_fx_brave_locket.webp" width="28" alt=""> Locket of Brave Faces
 <!-- /wiki:gen -->
 
 ### Vanishing Point (the Perspective Belfry)
@@ -294,5 +308,7 @@ At the far end of the Blank Expanse is the place where the Maker stopped paintin
 
 **Treasure** (one of these for each hero who helped)
 
-<img src="images/items/item-brush_staff.webp" width="28" alt=""> The First Brush · <img src="images/items/item-sketchbow.webp" width="28" alt=""> Horizon Line · <img src="images/items/item-mallet.webp" width="28" alt=""> Mallet of Final Say · <img src="images/items/item-palette_knife.webp" width="28" alt=""> Twin Vanishing Palette Knives · <img src="images/items/item-lute.webp" width="28" alt=""> The Last Song · <img src="images/items/item-easel_shield.webp" width="28" alt=""> Easel of the Horizon
+<img src="images/items/item-named-u_vp_brush.webp" width="28" alt=""> The First Brush · <img src="images/items/item-named-u_vp_bow.webp" width="28" alt=""> Horizon Line · <img src="images/items/item-named-u_vp_mallet.webp" width="28" alt=""> Mallet of Final Say · <img src="images/items/item-named-u_vp_knives.webp" width="28" alt=""> Twin Vanishing Palette Knives · <img src="images/items/item-named-u_vp_lute.webp" width="28" alt=""> The Last Song · <img src="images/items/item-named-u_horizon_easel.webp" width="28" alt=""> Easel of the Horizon
+
+**Rarely, a Masterpiece** (one that suits your hero, if any of these do): <img src="images/items/item-named-u_mp_cloth_legs.webp" width="28" alt=""> Trousers of the Long Afternoon · <img src="images/items/item-named-u_mp_leather_legs.webp" width="28" alt=""> Breeches of the Bold Line · <img src="images/items/item-named-u_mp_plate_legs.webp" width="28" alt=""> Impasto Shin Plates · <img src="images/items/item-named-u_mp_thimble.webp" width="28" alt=""> The Maker's Thimble
 <!-- /wiki:gen -->

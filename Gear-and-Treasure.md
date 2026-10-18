@@ -97,7 +97,20 @@ Every hero can also wear a **Charm** in the trinket slot.
 
 ## Named treasure
 
-Bosses drop handmade pieces with their own names, fixed rarities and a joke on every card. A boss gives one piece to each hero who helped beat it. The Puddle Monarch's treasure even has a small chance to come out as a Masterpiece, and the very best pieces in the world come from the end of the [Unfinished Cathedral](Bosses-Dungeons-and-the-Raid#the-unfinished-cathedral-the-raid).
+Bosses drop handmade pieces with their own names, fixed rarities and a joke on every card. A boss gives one piece to each hero who helped beat it. The Puddle Monarch's treasure even has a small chance to come out as a Masterpiece, and the very best pieces in the world come from the [Unfinished Cathedral](Bosses-Dungeons-and-the-Raid#the-unfinished-cathedral-the-raid).
+
+### A Masterpiece for every slot
+
+At level 20 every hero can work toward a full set of named Masterpieces: a head, chest, hands, legs and feet piece in their own kind of armor (cloth, leather or plate), a trinket that suits them, and the weapon (and, for Easel Knights, the shield) they fight with. Each Cathedral boss has a rare chance to drop one, on top of its usual treasure:
+
+| Boss | Masterpieces it can drop |
+|---|---|
+| Sir Reginald Whiteout | head and feet pieces |
+| The Committee | hands pieces, and a Wit or a Finesse trinket |
+| The Shadow of a Doubt | chest pieces, a Might trinket and the Locket of Brave Faces |
+| Vanishing Point | legs pieces and a Heart trinket, plus its weapons and shield (one every time) |
+
+A rare drop is always one your hero can use and would want: a knight gets plate, a tinctor gets cloth, and a trinket comes with the stats your calling is built on. It's rare, so a full set takes a few trips. There's no timer and no daily limit: come back whenever your family feels like a raid night.
 
 <img src="images/gear/tooltip-first-brush.webp" width="300" alt="The First Brush, a Masterpiece staff">
 
@@ -144,12 +157,56 @@ Bosses drop handmade pieces with their own names, fixed rarities and a joke on e
 | <img src="images/items/item-cloth_chest.webp" width="32" alt=""> | **Cloak of the Long Shadow** | <img src="images/gear/rarity-gilded.webp" width="18" alt=""> Gilded | Chest | 18 | The Shadow of a Doubt | *Makes you look taller at sunset. And a little braver.* |
 | <img src="images/items/item-charm.webp" width="32" alt=""> | **The Little Lantern** | <img src="images/gear/rarity-gilded.webp" width="18" alt=""> Gilded | Trinket | 18 | The Shadow of a Doubt | *A small light for the next person who feels unsure.* |
 | <img src="images/items/item-leather_hands.webp" width="32" alt=""> | **Chiaroscuro Gloves** | <img src="images/gear/rarity-gilded.webp" width="18" alt=""> Gilded | Hands | 18 | The Shadow of a Doubt | *One light glove, one dark glove. Both clap.* |
-| <img src="images/items/item-easel_shield.webp" width="32" alt=""> | **Easel of the Horizon** | <img src="images/gear/rarity-masterpiece.webp" width="18" alt=""> Masterpiece | Off hand | 20 | Vanishing Point | *Every line in the world leads to it. It leads back to you.* |
-| <img src="images/items/item-brush_staff.webp" width="32" alt=""> | **The First Brush** | <img src="images/gear/rarity-masterpiece.webp" width="18" alt=""> Masterpiece | Main hand | 20 | Vanishing Point | *The Maker's own brush. It hums when you hold it like you mean it.* |
-| <img src="images/items/item-sketchbow.webp" width="32" alt=""> | **Horizon Line** | <img src="images/gear/rarity-masterpiece.webp" width="18" alt=""> Masterpiece | Main hand | 20 | Vanishing Point | *Every arrow lands on the vanishing point. One does not simply miss.* |
-| <img src="images/items/item-mallet.webp" width="32" alt=""> | **Mallet of Final Say** | <img src="images/gear/rarity-masterpiece.webp" width="18" alt=""> Masterpiece | Main hand | 20 | Vanishing Point | *Case closed. Discussion over. Why? Because the mallet said so.* |
-| <img src="images/items/item-palette_knife.webp" width="32" alt=""> | **Twin Vanishing Palette Knives** | <img src="images/gear/rarity-masterpiece.webp" width="18" alt=""> Masterpiece | Main hand | 20 | Vanishing Point | *Now you see them. Now you see them again. They come back.* |
-| <img src="images/items/item-lute.webp" width="32" alt=""> | **The Last Song** | <img src="images/gear/rarity-masterpiece.webp" width="18" alt=""> Masterpiece | Main hand | 20 | Vanishing Point | *Everyone cries. In a good way.* |
+| <img src="images/items/item-named-u_horizon_easel.webp" width="32" alt=""> | **Easel of the Horizon** | <img src="images/gear/rarity-masterpiece.webp" width="18" alt=""> Masterpiece | Off hand | 20 | Vanishing Point | *Every line in the world leads to it. It leads back to you.* |
+| <img src="images/items/item-named-u_vp_brush.webp" width="32" alt=""> | **The First Brush** | <img src="images/gear/rarity-masterpiece.webp" width="18" alt=""> Masterpiece | Main hand | 20 | Vanishing Point | *The Maker's own brush. It hums when you hold it like you mean it.* |
+| <img src="images/items/item-named-u_vp_bow.webp" width="32" alt=""> | **Horizon Line** | <img src="images/gear/rarity-masterpiece.webp" width="18" alt=""> Masterpiece | Main hand | 20 | Vanishing Point | *Every arrow lands on the vanishing point. One does not simply miss.* |
+| <img src="images/items/item-named-u_vp_mallet.webp" width="32" alt=""> | **Mallet of Final Say** | <img src="images/gear/rarity-masterpiece.webp" width="18" alt=""> Masterpiece | Main hand | 20 | Vanishing Point | *Case closed. Discussion over. Why? Because the mallet said so.* |
+| <img src="images/items/item-named-u_vp_knives.webp" width="32" alt=""> | **Twin Vanishing Palette Knives** | <img src="images/gear/rarity-masterpiece.webp" width="18" alt=""> Masterpiece | Main hand | 20 | Vanishing Point | *Now you see them. Now you see them again. They come back.* |
+| <img src="images/items/item-named-u_vp_lute.webp" width="32" alt=""> | **The Last Song** | <img src="images/gear/rarity-masterpiece.webp" width="18" alt=""> Masterpiece | Main hand | 20 | Vanishing Point | *Everyone cries. In a good way.* |
+| <img src="images/items/item-named-u_mp_cloth_head.webp" width="32" alt=""> | **Beret of the Last Light** | <img src="images/gear/rarity-masterpiece.webp" width="18" alt=""> Masterpiece | Head | 20 | Sir Reginald Whiteout | *Tilted just so. The sunset keeps asking to borrow it.* |
+| <img src="images/items/item-named-u_mp_leather_head.webp" width="32" alt=""> | **Burnt Umber Cap** | <img src="images/gear/rarity-masterpiece.webp" width="18" alt=""> Masterpiece | Head | 20 | Sir Reginald Whiteout | *The color of toast done exactly right. Nobody has ever managed it twice.* |
+| <img src="images/items/item-named-u_mp_plate_head.webp" width="32" alt=""> | **Gold-Leaf Pot Helm** | <img src="images/gear/rarity-masterpiece.webp" width="18" alt=""> Masterpiece | Head | 20 | Sir Reginald Whiteout | *Still a cooking pot. A very fancy one now. Soup tastes richer in it.* |
+| <img src="images/items/item-named-u_mp_cloth_feet.webp" width="32" alt=""> | **Slippers of Quiet Genius** | <img src="images/gear/rarity-masterpiece.webp" width="18" alt=""> Masterpiece | Feet | 20 | Sir Reginald Whiteout | *Silent on every stair. Good ideas sneak up on you instead.* |
+| <img src="images/items/item-named-u_mp_leather_feet.webp" width="32" alt=""> | **Turpentine Treads** | <img src="images/gear/rarity-masterpiece.webp" width="18" alt=""> Masterpiece | Feet | 20 | Sir Reginald Whiteout | *They leave every floor cleaner than they found it. Your room is still a mess, though.* |
+| <img src="images/items/item-named-u_mp_plate_feet.webp" width="32" alt=""> | **Clompers of the Grand Entrance** | <img src="images/gear/rarity-masterpiece.webp" width="18" alt=""> Masterpiece | Feet | 20 | Sir Reginald Whiteout | *Every door opens a little wider when it hears these coming.* |
+| <img src="images/items/item-named-u_mp_cloth_hands.webp" width="32" alt=""> | **Mitts of the Final Touch** | <img src="images/gear/rarity-masterpiece.webp" width="18" alt=""> Masterpiece | Hands | 20 | The Committee | *For the very last dab. You will know it when you feel it.* |
+| <img src="images/items/item-named-u_mp_leather_hands.webp" width="32" alt=""> | **Gloves of the Unbroken Line** | <img src="images/gear/rarity-masterpiece.webp" width="18" alt=""> Masterpiece | Hands | 20 | The Committee | *Draw a circle in one go. A perfect one. Show everybody.* |
+| <img src="images/items/item-named-u_mp_plate_hands.webp" width="32" alt=""> | **Gauntlets of the Gentle Giant** | <img src="images/gear/rarity-masterpiece.webp" width="18" alt=""> Masterpiece | Hands | 20 | The Committee | *Strong enough to hold up a castle wall. Soft enough to hold a baby bird.* |
+| <img src="images/items/item-named-u_mp_cloth_chest.webp" width="32" alt=""> | **The Maker's Own Smock** | <img src="images/gear/rarity-masterpiece.webp" width="18" alt=""> Masterpiece | Chest | 20 | The Shadow of a Doubt | *Every stain on it is a whole world. One of them is yours.* |
+| <img src="images/items/item-named-u_mp_leather_chest.webp" width="32" alt=""> | **Apron of a Hundred Pockets** | <img src="images/gear/rarity-masterpiece.webp" width="18" alt=""> Masterpiece | Chest | 20 | The Shadow of a Doubt | *Ninety-nine pockets hold supplies. The hundredth holds a snack, for emergencies.* |
+| <img src="images/items/item-named-u_mp_plate_chest.webp" width="32" alt=""> | **Breastplate of the Big Picture** | <img src="images/gear/rarity-masterpiece.webp" width="18" alt=""> Masterpiece | Chest | 20 | The Shadow of a Doubt | *Step back and look. It all fits together. So do you.* |
+| <img src="images/items/item-named-u_mp_cloth_legs.webp" width="32" alt=""> | **Trousers of the Long Afternoon** | <img src="images/gear/rarity-masterpiece.webp" width="18" alt=""> Masterpiece | Legs | 20 | Vanishing Point | *Pockets for brushes, snacks, and one very good idea.* |
+| <img src="images/items/item-named-u_mp_leather_legs.webp" width="32" alt=""> | **Breeches of the Bold Line** | <img src="images/gear/rarity-masterpiece.webp" width="18" alt=""> Masterpiece | Legs | 20 | Vanishing Point | *Patched at the knee with gold leaf, because heroes still fall over.* |
+| <img src="images/items/item-named-u_mp_plate_legs.webp" width="32" alt=""> | **Impasto Shin Plates** | <img src="images/gear/rarity-masterpiece.webp" width="18" alt=""> Masterpiece | Legs | 20 | Vanishing Point | *Painted on so thick they stand up by themselves. Very handy at bedtime.* |
+| <img src="images/items/item-named-u_mp_gold_star.webp" width="32" alt=""> | **Gold Star Sticker** | <img src="images/gear/rarity-masterpiece.webp" width="18" alt=""> Masterpiece | Trinket | 20 | The Committee | *Every grown-up secretly still wants one. This is the shiniest one there is.* |
+| <img src="images/items/item-named-u_mp_pencil_stub.webp" width="32" alt=""> | **The Lucky Pencil Stub** | <img src="images/gear/rarity-masterpiece.webp" width="18" alt=""> Masterpiece | Trinket | 20 | The Committee | *Worn down to a nub by a thousand good drawings. It has one more in it.* |
+| <img src="images/items/item-named-u_mp_brave_badge.webp" width="32" alt=""> | **Badge of Big Brave Steps** | <img src="images/gear/rarity-masterpiece.webp" width="18" alt=""> Masterpiece | Trinket | 20 | The Shadow of a Doubt | *For trying something scary. Pin it on before you knock on the door.* |
+| <img src="images/items/item-named-u_mp_thimble.webp" width="32" alt=""> | **The Maker's Thimble** | <img src="images/gear/rarity-masterpiece.webp" width="18" alt=""> Masterpiece | Trinket | 20 | Vanishing Point | *Tiny, silver and still warm. The Maker stitched every cloud with it.* |
+| <img src="images/items/item-named-u_fx_happy_accident.webp" width="32" alt=""> | **The Happy Accident** | <img src="images/gear/rarity-masterpiece.webp" width="18" alt=""> Masterpiece | Main hand | 18 | Gristle the Eraser | *It slipped, it splashed, and it came out better than the plan.* |
+| <img src="images/items/item-named-u_fx_second_smear.webp" width="32" alt=""> | **Second Smear** | <img src="images/gear/rarity-masterpiece.webp" width="18" alt=""> Masterpiece | Main hand | 18 | Gristle the Eraser | *Smears it once. Then, just to be sure, smears it again.* |
+| <img src="images/items/item-named-u_fx_echo_brush.webp" width="32" alt=""> | **The Brush of Saying It Twice** | <img src="images/gear/rarity-masterpiece.webp" width="18" alt=""> Masterpiece | Main hand | 18 | The Someday Pile | *Some ideas are so good it paints them again. It is a bit of a show-off.* |
+| <img src="images/items/item-named-u_fx_snack_apron.webp" width="32" alt=""> | **Snack-Break Apron** | <img src="images/gear/rarity-masterpiece.webp" width="18" alt=""> Masterpiece | Chest | 18 | The Someday Pile | *Every job done earns a snack. The apron insists, and the apron is right.* |
+| <img src="images/items/item-named-u_fx_bunny_slippers.webp" width="32" alt=""> | **Not-Even-Tired Bunny Slippers** | <img src="images/gear/rarity-masterpiece.webp" width="18" alt=""> Masterpiece | Feet | 18 | Mister Snooze | *Boing! Boing! Nobody could possibly nap in these. That is the whole problem.* |
+| <img src="images/items/item-named-u_fx_brave_locket.webp" width="32" alt=""> | **Locket of Brave Faces** | <img src="images/gear/rarity-masterpiece.webp" width="18" alt=""> Masterpiece | Trinket | 18 | The Shadow of a Doubt | *Open it when you feel wobbly. Inside is a tiny painting of you, being brave.* |
+| <img src="images/items/item-named-u_fx_rain_check.webp" width="32" alt=""> | **Rain Check** | <img src="images/gear/rarity-masterpiece.webp" width="18" alt=""> Masterpiece | Main hand | 18 | The Puddle Monarch | *Every lucky shot comes with a free refill. It is only fair, after all that drizzle.* |
+<!-- /wiki:gen -->
+
+## Pieces with a trick
+
+A few rare pieces do something special while you wear them: a splash of paint, a second go at a spell, a burst of speed. The card shows the trick in gold with its own little picture, and when it goes off you'll see it (and hear a bright little "ting-ting!"). They come from the toughest fights: the Someday Studio, Gristle the Eraser, a Puddle Monarch that has grown all the way up, and the Cathedral. Tricks are fun, not magic buttons: none of them makes a boss easy.
+
+<img src="images/gear/tooltip-happy-accident.webp" width="300" alt="The Happy Accident, a Masterpiece mallet whose card shows its trick, Splish-Splash, in gold">
+
+<!-- wiki:gen trick-gear -->
+|  | Treasure | Slot | Level | Its trick | From |
+|---|---|---|---|---|---|
+| <img src="images/items/item-named-u_fx_happy_accident.webp" width="32" alt=""> | **The Happy Accident** | Main hand | 18 | **Splish-Splash** Your hits sometimes splash paint on up to 3 other creatures fighting you nearby, for 40% of the hit. | Gristle the Eraser |
+| <img src="images/items/item-named-u_fx_second_smear.webp" width="32" alt=""> | **Second Smear** | Main hand | 18 | **Wet Smear** Your critical hits leave a wet smear that paints the creature for 30% more over 4 seconds. | Gristle the Eraser |
+| <img src="images/items/item-named-u_fx_echo_brush.webp" width="32" alt=""> | **The Brush of Saying It Twice** | Main hand | 18 | **Say It Twice** Spells with a cast time sometimes go off a second time on the same target, at 50% strength. | The Someday Pile |
+| <img src="images/items/item-named-u_fx_snack_apron.webp" width="32" alt=""> | **Snack-Break Apron** | Chest | 18 | **Snack Break** Beating a creature mends 12% of your health over 6 seconds. | The Someday Pile |
+| <img src="images/items/item-named-u_fx_bunny_slippers.webp" width="32" alt=""> | **Not-Even-Tired Bunny Slippers** | Feet | 18 | **Boing!** Every hop puts a spring in your step: 25% faster for 2 seconds. | Mister Snooze |
+| <img src="images/items/item-named-u_fx_brave_locket.webp" width="32" alt=""> | **Locket of Brave Faces** | Trinket | 18 | **Brave Face** When a hit drops you below 35% health, a coat of gesso shields you for 20% of your health. Rests 1 minute after. | The Shadow of a Doubt |
+| <img src="images/items/item-named-u_fx_rain_check.webp" width="32" alt=""> | **Rain Check** | Main hand | 18 | **Free Refill** Your critical hits give back 3% of your Ink. | The Puddle Monarch |
 <!-- /wiki:gen -->
 
 ## Tonics, food and gadgets
