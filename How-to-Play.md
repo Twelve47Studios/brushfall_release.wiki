@@ -32,7 +32,10 @@ Guides:
 | Auto-run | T | | Press the left stick |
 | Camera behind you | V | | Press the right stick |
 
-**Every region feels different.** Your footprints change with the ground (paint, charcoal, ripples, pencil, sand), each region has its own music that blends into the next as you walk, its own little animals (butterflies, crows, ink-fish, sketch-rabbits, fireflies, crabs) and townsfolk dressed for where they live. Crossing into a new region shows its name for a moment, with a bigger welcome the first time. Look out for little puddles of paint: walk through one and your footprints take its color, and two colors mix like real paint (blue and yellow make green). Jump in for a big splash; water washes your feet clean.
+**Every region feels different.** Your footprints change with the ground (paint, charcoal, ripples, pencil, sand) and look like your folk's own feet: bird prints for a Crowcourt, little hands for a Lotling, a slime trail for a Shellback. Nothing is left while you're in the air, and you land with a little splat. Each region has its own music that blends into the next as you walk, its own little animals (butterflies, crows, ink-fish, sketch-rabbits, fireflies, crabs) and townsfolk dressed for where they live. Crossing into a new region shows its name for a moment, with a bigger welcome the first time. Look out for little puddles of paint: walk through one and your footprints take its color, and two colors mix like real paint (blue and yellow make green). Jump in for a big splash; water washes your feet clean.
+
+<img src="images/loops/folk-footprints.webp" width="480" alt="A Crowcourt hero walks leaving three-toed bird prints left and right, hops, and lands with its wingtips brushing the grass">
+<img src="images/loops/snail-slime.webp" width="480" alt="A Shellback hero slides round a curve leaving one glistening slime trail, hops, and lands in a short slide">
 
 ## Quests
 
