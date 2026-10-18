@@ -15,7 +15,7 @@ Sign in with your grown-up account and open **Settings → More → Family**. Ma
 
 ### Grown-ups (more than one per child)
 
-A child can have several grown-ups: mum, dad, a grandparent, a step-parent (up to 6). Each child's card lists all of them. Every grown-up has the same say: any of them can change any setting below, and the others see the change the next time they open the panel (a child who is playing gets it straight away).
+A child can have several grown-ups: mom, dad, a grandparent, a step-parent (up to 6). Each child's card lists all of them. Every grown-up has the same say: any of them can change any setting below, and the others see the change the next time they open the panel (a child who is playing gets it straight away).
 
 - **Add a grown-up:** type their account name under **Grown-ups** and press **Ask**. They see "… asked you to help look after …" at the top of their own Family panel and press **Say Yes** (or **No Thanks**). It has to be a grown-up's account, not a child's.
 - **Remove:** any of the child's grown-ups can take another one off, or **Cancel** an ask that's still waiting.

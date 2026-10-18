@@ -11,7 +11,11 @@ In Brushfall you don't just explore the painting, you get to paint it. Almost ev
 3. Paint! Trace over the old picture, paint on top of it, or start on a blank page. The preview on the right shows your painting on the real thing as you go.
 4. **Send it to the Framers.** While it waits, you already see it in your own world. If it comes back, you'll see why and can try again.
 
+<img src="images/loops/paint-this.webp" width="480" alt="Right-click the Mayor, pick Paint This Face, choose Paint over it and paint some strokes">
+
 Little painters (Sprouts) get the **Little Atelier**: tap a picture, pick a pot, paint and stamp, then tap the big check. Paint stays inside the picture, so it always looks good.
+
+<img src="images/loops/little-atelier.webp" width="480" alt="A Sprout holds Paint, taps a picture, picks paint pots, paints two stripes and stamps eyes">
 
 ## Why paint?
 
@@ -29,11 +33,11 @@ Every painting the Framers hang counts toward your **painter rank** (for your wh
 |  | Rank | Paintings hung | Your title | Also unlocks |
 |---|---|---|---|---|
 | <img src="images/atelier/rank_1.webp" width="48" alt=""> | **First Stroke** | 1 | *Apprentice Dauber* | the **Flick** paint-splash emote |
-| <img src="images/atelier/rank_2.webp" width="48" alt=""> | **Second Coat** | 3 | *Fearless Dabbler* | a **Buttercup** name colour |
+| <img src="images/atelier/rank_2.webp" width="48" alt=""> | **Second Coat** | 3 | *Fearless Dabbler* | a **Buttercup** name color (sunny yellow) |
 | <img src="images/atelier/rank_3.webp" width="48" alt=""> | **Bold Palette** | 6 | *Brush Wrangler* | the **Ribbon Stroke** paint trail |
-| <img src="images/atelier/rank_4.webp" width="48" alt=""> | **Gallery Wall** | 10 | *Gallery Darling* | a **Lagoon** name colour and the **Boop** paint-splash emote |
+| <img src="images/atelier/rank_4.webp" width="48" alt=""> | **Gallery Wall** | 10 | *Gallery Darling* | a **Lagoon** name color (sea green) and the **Boop** paint-splash emote |
 | <img src="images/atelier/rank_5.webp" width="48" alt=""> | **Grand Mural** | 20 | *Wet-Paint Legend* | the **Watercolor Bloom** paint trail |
-| <img src="images/atelier/rank_6.webp" width="48" alt=""> | **Masterwork** | 35 | *Master of the Canvas* | a **Sunset Blend** name colour |
+| <img src="images/atelier/rank_6.webp" width="48" alt=""> | **Masterwork** | 35 | *Master of the Canvas* | a **Sunset Blend** name color (red fading into blue) |
 <!-- /wiki:gen -->
 
 ## World milestones
@@ -49,7 +53,7 @@ Paintings hung by **everyone** in your world add up, and big round numbers chang
 | 40 | **Notes in the Margin** | Forty paintings hang in the world! The edge of the page has unfolded west of Gessoshire. The Margin is open. Go say hi to the doodles! |
 <!-- /wiki:gen -->
 
-At the **Gallery Shop**, Gilbert Glaze (Primerton) and Vera Vellum (Bleedwater) sell **frames** for your nameplate and **dyes** that recolour your hero:
+At the **Gallery Shop**, Gilbert Glaze (Primerton) and Vera Vellum (Bleedwater) sell **frames** for your nameplate and **dyes** that recolor your hero:
 
 | <img src="images/items/cosmetic-frame_wood.webp" width="48" alt=""> | <img src="images/items/cosmetic-frame_floral.webp" width="48" alt=""> | <img src="images/items/cosmetic-frame_gilded.webp" width="48" alt=""> | <img src="images/items/cosmetic-dye_vermilion.webp" width="48" alt=""> | <img src="images/items/cosmetic-dye_cobalt.webp" width="48" alt=""> | <img src="images/items/cosmetic-dye_gold.webp" width="48" alt=""> |
 |---|---|---|---|---|---|

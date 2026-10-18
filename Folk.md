@@ -4,7 +4,7 @@ Your **folk** is what kind of creature your hero is (other games call it a race)
 
 ![Every folk standing in a row in Gessoshire's meadow](images/folk/everyone.webp)
 
-Your folk gives you a small starting stat bonus and one special trick. They're all small, so pick the one you like the look of: every folk can take every [calling](Callings). On the last step of making a hero you also pick a paint colour and something to wear (a sun hat, a scarf or round glasses), and everyone else sees it in the world.
+Your folk gives you a small starting stat bonus and one special trick. They're all small, so pick the one you like the look of: every folk can take every [calling](Callings). On the last step of making a hero you also pick a paint color and something to wear (a sun hat, a scarf or round glasses), and everyone else sees it in the world.
 
 ## The two sides
 

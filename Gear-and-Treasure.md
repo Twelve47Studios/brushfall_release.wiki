@@ -4,23 +4,25 @@ Creatures drop gear, bosses drop special named treasure, shops sell the basics, 
 
 Treasure is **personal**: when a creature drops something, it drops it for *you*. Nobody in your party can take it first, so there's never any squabbling over loot.
 
+<img src="images/loops/looting.webp" width="480" alt="A crayon is beaten, the hero clicks its treasure and takes it with Take All">
+
 ## Rarity: Scribble to Masterpiece
 
-Every piece of gear has a rarity. It's shown by the colour of its border and a little painted shape in the corner, so you can tell them apart even without reading.
+Every piece of gear has a rarity. It's shown by the color of its border and a little painted shape in the corner, so you can tell them apart even without reading.
 
 <img src="images/gear/slots-every-rarity.webp" width="480" alt="The same Grand Brush Staff in all five rarities, as bag slots show it">
 
 <!-- wiki:gen rarity -->
-|  | Rarity | Colour | From an everyday creature | Bonus stats | Stat strength |
+|  | Rarity | Looks like | Gear from everyday creatures | Bonus stats | Numbers on the card |
 |---|---|---|---|---|---|
-| <img src="images/gear/rarity-scribble.webp" width="28" alt=""> | **Scribble** | `#9d9d9d` | about 70% of gear drops | none | ×1 |
-| <img src="images/gear/rarity-sketch.webp" width="28" alt=""> | **Sketch** | `#3fbf5a` | about 22% of gear drops | 1 extra | ×1.2 |
-| <img src="images/gear/rarity-inked.webp" width="28" alt=""> | **Inked** | `#3a8ee6` | about 6.5% of gear drops | 1 extra | ×1.45 |
-| <img src="images/gear/rarity-gilded.webp" width="28" alt=""> | **Gilded** | `#b05cf0` | about 1.4% of gear drops | 2 extra | ×1.75 |
-| <img src="images/gear/rarity-masterpiece.webp" width="28" alt=""> | **Masterpiece** | `#ff9a1f` | about 0.1% of gear drops | 3 extra | ×2.1 |
+| <img src="images/gear/rarity-scribble.webp" width="28" alt="Scribble mark"> | **Scribble** | Gray border | about 7 in 10 | none | the usual |
+| <img src="images/gear/rarity-sketch.webp" width="28" alt="Sketch mark"> | **Sketch** | Green border and a triangle | about 1 in 5 | 1 extra | 20% bigger |
+| <img src="images/gear/rarity-inked.webp" width="28" alt="Inked mark"> | **Inked** | Blue border and a diamond | about 1 in 15 | 1 extra | 45% bigger |
+| <img src="images/gear/rarity-gilded.webp" width="28" alt="Gilded mark"> | **Gilded** | Purple border and a star | about 1 in 70 | 2 extra | 75% bigger |
+| <img src="images/gear/rarity-masterpiece.webp" width="28" alt="Masterpiece mark"> | **Masterpiece** | Orange border and a starburst | about 1 in 1,000 | 3 extra | just over double |
 <!-- /wiki:gen -->
 
-Better rarity means bigger numbers (the "stat strength" above) and more **bonus stats**. A bonus stat also gives the piece its name: a sketchbow with extra Grit becomes a "Sketchbow **of Stubbornness**", and one with extra haste becomes a "**Hasty** Sketchbow". Here is one Grand Sketchbow in every rarity:
+Better rarity means bigger numbers on the card and more **bonus stats**. A bonus stat also gives the piece its name: a sketchbow with extra Grit becomes a "Sketchbow **of Stubbornness**", and one with extra haste becomes a "**Hasty** Sketchbow". Here is one Grand Sketchbow in every rarity:
 
 | Scribble | Sketch | Inked |
 |---|---|---|
@@ -69,20 +71,20 @@ Each calling has its own weapons. Here they are as they look in your hand, with 
 <!-- wiki:gen weapons -->
 |  |  | Weapon | Hand | Kind | Used by |
 |---|---|---|---|---|---|
-| <img src="images/gear/model-mallet.webp" width="96" alt=""> | <img src="images/items/item-mallet.webp" width="40" alt=""> | **Mallet** | Main hand | Up close, a swing every 2.4s | Easel Knight |
-| <img src="images/gear/model-easel_shield.webp" width="96" alt=""> | <img src="images/items/item-easel_shield.webp" width="40" alt=""> | **Easel Shield** | Off hand | A shield: armour, not swings | Easel Knight |
-| <img src="images/gear/model-brush_staff.webp" width="96" alt=""> | <img src="images/items/item-brush_staff.webp" width="40" alt=""> | **Brush Staff** | Main hand | Ranged, a swing every 2.8s | Tinctor, Splattermancer and Doodle Bard |
-| <img src="images/gear/model-palette_knife.webp" width="96" alt=""> | <img src="images/items/item-palette_knife.webp" width="40" alt=""> | **Palette Knife** | Main hand | Up close, a swing every 1.8s | Smudgeblade |
-| <img src="images/gear/model-sketchbow.webp" width="96" alt=""> | <img src="images/items/item-sketchbow.webp" width="40" alt=""> | **Sketchbow** | Main hand | Ranged, a swing every 2.6s | Charcoal Ranger |
-| <img src="images/gear/model-lute.webp" width="96" alt=""> | <img src="images/items/item-lute.webp" width="40" alt=""> | **Lute** | Main hand | Ranged, a swing every 2.6s | Doodle Bard |
+| <img src="images/gear/model-mallet.webp" width="96" alt=""> | <img src="images/items/item-mallet.webp" width="40" alt=""> | **Mallet** | Main hand | Up close, a swing every 2.4 seconds | Easel Knight |
+| <img src="images/gear/model-easel_shield.webp" width="96" alt=""> | <img src="images/items/item-easel_shield.webp" width="40" alt=""> | **Easel Shield** | Off hand | A shield: armor, not swings | Easel Knight |
+| <img src="images/gear/model-brush_staff.webp" width="96" alt=""> | <img src="images/items/item-brush_staff.webp" width="40" alt=""> | **Brush Staff** | Main hand | Ranged, a swing every 2.8 seconds | Tinctor, Splattermancer and Doodle Bard |
+| <img src="images/gear/model-palette_knife.webp" width="96" alt=""> | <img src="images/items/item-palette_knife.webp" width="40" alt=""> | **Palette Knife** | Main hand | Up close, a swing every 1.8 seconds | Smudgeblade |
+| <img src="images/gear/model-sketchbow.webp" width="96" alt=""> | <img src="images/items/item-sketchbow.webp" width="40" alt=""> | **Sketchbow** | Main hand | Ranged, a swing every 2.6 seconds | Charcoal Ranger |
+| <img src="images/gear/model-lute.webp" width="96" alt=""> | <img src="images/items/item-lute.webp" width="40" alt=""> | **Lute** | Main hand | Ranged, a swing every 2.6 seconds | Doodle Bard |
 <!-- /wiki:gen -->
 
-## Armour
+## Armor
 
-There are three kinds of armour. Plate is the sturdiest, cloth the lightest. Each calling can wear the kinds listed on the right (and gear you can't use says so in red on its card).
+There are three kinds of armor. Plate is the sturdiest, cloth the lightest. Each calling can wear the kinds listed on the right (and gear you can't use says so in red on its card).
 
-<!-- wiki:gen armour -->
-| Armour | Head | Chest | Hands | Legs | Feet | Worn by |
+<!-- wiki:gen armor -->
+| Armor | Head | Chest | Hands | Legs | Feet | Worn by |
 |---|---|---|---|---|---|---|
 | **Cloth** | <img src="images/items/item-cloth_head.webp" width="36" alt=""><br>Beret | <img src="images/items/item-cloth_chest.webp" width="36" alt=""><br>Smock | <img src="images/items/item-cloth_hands.webp" width="36" alt=""><br>Mitts | <img src="images/items/item-cloth_legs.webp" width="36" alt=""><br>Trousers | <img src="images/items/item-cloth_feet.webp" width="36" alt=""><br>Slippers | Easel Knight, Tinctor, Splattermancer, Smudgeblade, Charcoal Ranger and Doodle Bard |
 | **Leather** | <img src="images/items/item-leather_head.webp" width="36" alt=""><br>Cap | <img src="images/items/item-leather_chest.webp" width="36" alt=""><br>Apron | <img src="images/items/item-leather_hands.webp" width="36" alt=""><br>Gloves | <img src="images/items/item-leather_legs.webp" width="36" alt=""><br>Breeches | <img src="images/items/item-leather_feet.webp" width="36" alt=""><br>Boots | Easel Knight, Smudgeblade, Charcoal Ranger and Doodle Bard |
@@ -155,16 +157,16 @@ Things you use up. Put a healing tonic in your **Health quick slot (Z)** and an 
 <!-- wiki:gen consumables -->
 |  | Item | What it does | Where to get it | Says |
 |---|---|---|---|---|
-| <img src="images/items/potion-heal.webp" width="32" alt=""> | **Minor Mending Tonic** | heals 60 health (then wait 30 s) | creatures, shops, a quest and Alchemy | *Tastes like strawberries. Fixes small scrapes. Not a substitute for a kiss on the knee.* |
-| <img src="images/items/potion-heal.webp" width="32" alt=""> | **Mending Tonic** | heals 180 health (then wait 30 s) | creatures, shops, a quest and Alchemy | *Nurse Lotty's orders: drink this, sit down, and maybe stop standing in the glowing puddles.* |
-| <img src="images/items/potion-ink.webp" width="32" alt=""> | **Bottled Ink** | gives back 60 Ink (then wait 30 s) | shops and Alchemy | *A fresh splash of ink for when your big ideas run dry. Like tea, but for painting.* |
-| <img src="images/items/potion-might.webp" width="32" alt=""> | **Elixir of Bold Strokes** | +8 Might and +8 Finesse for 10 min | Alchemy | *Confidence in a bottle. Side effects include overestimating your dance moves at weddings.* |
-| <img src="images/items/potion-wit.webp" width="32" alt=""> | **Elixir of Big Ideas** | +8 Wit and +8 Heart for 10 min | Alchemy | *Like the first cup of tea in the morning: suddenly, everything makes sense.* |
-| <img src="images/items/gadget-paint_bomb.webp" width="32" alt=""> | **Paint Balloon** | bursts for 60 paint damage on everything nearby (then wait 10 s) | Engineering | *Throw it at foes, not at siblings. We have been over this.* |
-| <img src="images/items/gadget-paint_bomb.webp" width="32" alt=""> | **Extremely Big Paint Balloon** | bursts for 180 paint damage on everything nearby, and stuns them for 1.5 s (then wait 15 s) | Engineering | *For when the regular balloon is not getting your point across. Stand well back.* |
-| <img src="images/items/gadget-kite.webp" width="32" alt=""> | **Wobble Kite** | +40% speed for 1 min (then wait 1 min) | Engineering | *Whee! Works even better outside. The real outside. It is like this, but with weather.* |
-| <img src="images/items/food-tea_cup.webp" width="32" alt=""> | **Half-and-Half Tea** | +3 Heart for 10 min | a quest | *Half Accord breakfast, half Smudge chamomile. Both tents say their half is the good half.* |
-| <img src="images/items/food-toast.webp" width="32" alt=""> | **Slightly Burnt Toast** | heals 60 health over 15 s (then wait 15 s) | creatures, shops and a quest | *Slightly burnt, because somebody had to go and find a missing shoe halfway through.* |
+| <img src="images/items/potion-heal.webp" width="32" alt=""> | **Minor Mending Tonic** | heals 60 health (then wait 30 seconds) | creatures, shops, a quest and Alchemy | *Tastes like strawberries. Fixes small scrapes. Not a substitute for a kiss on the knee.* |
+| <img src="images/items/potion-heal.webp" width="32" alt=""> | **Mending Tonic** | heals 180 health (then wait 30 seconds) | creatures, shops, a quest and Alchemy | *Nurse Lotty's orders: drink this, sit down, and maybe stop standing in the glowing puddles.* |
+| <img src="images/items/potion-ink.webp" width="32" alt=""> | **Bottled Ink** | gives back 60 Ink (then wait 30 seconds) | shops and Alchemy | *A fresh splash of ink for when your big ideas run dry. Like tea, but for painting.* |
+| <img src="images/items/potion-might.webp" width="32" alt=""> | **Elixir of Bold Strokes** | +8 Might and +8 Finesse for 10 minutes | Alchemy | *Confidence in a bottle. Side effects include overestimating your dance moves at weddings.* |
+| <img src="images/items/potion-wit.webp" width="32" alt=""> | **Elixir of Big Ideas** | +8 Wit and +8 Heart for 10 minutes | Alchemy | *Like the first cup of tea in the morning: suddenly, everything makes sense.* |
+| <img src="images/items/gadget-paint_bomb.webp" width="32" alt=""> | **Paint Balloon** | bursts for 60 paint damage on everything nearby (then wait 10 seconds) | Engineering | *Throw it at foes, not at siblings. We have been over this.* |
+| <img src="images/items/gadget-paint_bomb.webp" width="32" alt=""> | **Extremely Big Paint Balloon** | bursts for 180 paint damage on everything nearby, and stuns them for 1.5 seconds (then wait 15 seconds) | Engineering | *For when the regular balloon is not getting your point across. Stand well back.* |
+| <img src="images/items/gadget-kite.webp" width="32" alt=""> | **Wobble Kite** | +40% speed for 1 minute (then wait 1 minute) | Engineering | *Whee! Works even better outside. The real outside. It is like this, but with weather.* |
+| <img src="images/items/food-tea_cup.webp" width="32" alt=""> | **Half-and-Half Tea** | +3 Heart for 10 minutes | a quest | *Half Accord breakfast, half Smudge chamomile. Both tents say their half is the good half.* |
+| <img src="images/items/food-toast.webp" width="32" alt=""> | **Slightly Burnt Toast** | heals 60 health over 15 seconds (then wait 15 seconds) | creatures, shops and a quest | *Slightly burnt, because somebody had to go and find a missing shoe halfway through.* |
 <!-- /wiki:gen -->
 
 ## Money

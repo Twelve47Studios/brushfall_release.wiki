@@ -28,7 +28,7 @@ A Raspberry Pi handles a family (up to about 20 online). A small cloud server ha
 
 ### Is it safe for my kids?
 
-It's made for them. Only people you approve can join, chat is filtered by default (or limited to friendly phrases, or off), and each child's grown-ups (as many as you like: mum, dad, grandparents) set play time, quiet hours and Safe Paths. Reports about other players stay on your server. See [Family and Kid Safety](Family-and-Kid-Safety).
+It's made for them. Only people you approve can join, chat is filtered by default (or limited to friendly phrases, or off), and each child's grown-ups (as many as you like: mom, dad, grandparents) set play time, quiet hours and Safe Paths. Reports about other players stay on your server. See [Family and Kid Safety](Family-and-Kid-Safety).
 
 ### Does my server send anything to you?
 

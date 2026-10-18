@@ -19,7 +19,7 @@
 | `docker: command not found` or "Cannot connect to the Docker daemon" | Docker isn't installed or isn't running. Start Docker Desktop (Windows, macOS) and wait for the whale icon to settle. On Linux: `sudo systemctl start docker` |
 | "permission denied" when running `docker` on Linux | Run `sudo usermod -aG docker $USER`, then log out and back in |
 | "Brushfall couldn't run Node.js (…/runtime/node)" | That download is for another kind of computer (for example the Intel Mac file on an Apple-chip Mac, or `linux-x64` on a Raspberry Pi). Download the file for yours (see [Choosing a Setup](Choosing-a-Setup#docker-or-a-download)) |
-| "Brushfall couldn't run Node.js (node)" / `node` isn't recognised | That's the `brushfall-server` download, which needs Node.js 24: download the file for your computer instead (it has Node.js inside), or install Node.js 24 from <https://nodejs.org> and open a **new** terminal |
+| "Brushfall couldn't run Node.js (node)" / `node` isn't recognized | That's the `brushfall-server` download, which needs Node.js 24: download the file for your computer instead (it has Node.js inside), or install Node.js 24 from <https://nodejs.org> and open a **new** terminal |
 | Mac: "start.command" Not Opened / can't be opened | Once only: **Done**, then **System Settings → Privacy & Security → Open Anyway** (see [macOS](macOS)) |
 | Windows: "Windows protected your PC" | Once only: **More info → Run anyway** (see [Windows](Windows)) |
 | `./start.sh: Permission denied` | Run `sh start.sh` instead (or `chmod +x start.sh` once) |

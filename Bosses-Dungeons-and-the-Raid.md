@@ -29,7 +29,7 @@ Each starting road ends at a boss for your whole family to beat together, at aro
 
 **What to watch for**
 
-- <img src="images/bosses/icon-opening.webp" width="22" alt=""> **Out of Breath**: It gets **tired** now and then and glows for 4 s. Hit it now: it wobbles (a Sprout's own hit lands extra hard). *"Phew... need... a breather..."*
+- <img src="images/bosses/icon-opening.webp" width="22" alt=""> **Out of Breath**: It gets **tired** now and then and glows for 4 seconds. Hit it now: it wobbles (a Sprout's own hit lands extra hard). *"Phew... need... a breather..."*
 - <img src="images/bosses/icon-pulse.webp" width="22" alt=""> **Heat Wave**: It winds up and splashes everything close around itself. Step back while it winds up. *"IT IS TOO HOT IN HERE AND IT IS YOUR FAULT!"*
 
 **Treasure** (one of these for each hero who helped)
@@ -46,7 +46,7 @@ Each starting road ends at a boss for your whole family to beat together, at aro
 
 **What to watch for**
 
-- <img src="images/bosses/icon-opening.webp" width="22" alt=""> **Throat Puff**: It gets **tired** now and then and glows for 4 s. Hit it now: it wobbles (a Sprout's own hit lands extra hard). *"Hold on. Must re-puff my magnificent throat."*
+- <img src="images/bosses/icon-opening.webp" width="22" alt=""> **Throat Puff**: It gets **tired** now and then and glows for 4 seconds. Hit it now: it wobbles (a Sprout's own hit lands extra hard). *"Hold on. Must re-puff my magnificent throat."*
 - <img src="images/bosses/icon-circle.webp" width="22" alt=""> **Belly Flop**: It drops an orange ring under someone. Step out before it lands. *"BEHOLD! THE BELLY FLOP!"*
 
 **Treasure** (one of these for each hero who helped)
@@ -69,13 +69,13 @@ A huge, splashy, very royal puddle holds court at Glazebrook Ford, where the two
 
 **What to watch for**
 
-- <img src="images/bosses/icon-opening.webp" width="22" alt=""> **Crown Slip**: It gets **tired** now and then and glows for 4 s. Hit it now: it wobbles (a Sprout's own hit lands extra hard). *"Oof! The royal crown slipped! Nobody LOOK!"*
+- <img src="images/bosses/icon-opening.webp" width="22" alt=""> **Crown Slip**: It gets **tired** now and then and glows for 4 seconds. Hit it now: it wobbles (a Sprout's own hit lands extra hard). *"Oof! The royal crown slipped! Nobody LOOK!"*
 - <img src="images/bosses/icon-pulse.webp" width="22" alt=""> **Splash Wave**: It winds up and splashes everything in the whole area. Healers: get ready. *"Make WAVES, my subjects! Big ones!"*
-- <img src="images/bosses/icon-dot.webp" width="22" alt=""> **Soggy Socks**: It drips on 2 heroes for 9 s. Healers, keep them topped up. *"Enjoy your SOGGY SOCKS! Royal decree!"*
+- <img src="images/bosses/icon-dot.webp" width="22" alt=""> **Soggy Socks**: It drips on 2 heroes for 9 seconds. Healers, keep them topped up. *"Enjoy your SOGGY SOCKS! Royal decree!"*
 - <img src="images/bosses/icon-circle.webp" width="22" alt=""> **Splash Down**: It drops an orange ring under **every** hero at once: spread out so the rings don't stack. Step out before it lands. *"EVERYONE gets a puddle! Do not share!"*
 - <img src="images/bosses/icon-circle.webp" width="22" alt=""> **Big Drip**: It drops an orange ring under someone. Step out before it lands. *"Drip... drip... DROP!"*
 - <img src="images/bosses/icon-shield.webp" width="22" alt=""> **Paint Totems**: At 75% and 40% health it hides in a bubble and calls 3 Paint Totems. Pop the helpers to pop the bubble, quickly: it starts healing if you wait. *"Rise, my TOTEMS! Nobody splashes the Monarch!"*
-- <img src="images/bosses/icon-clock.webp" width="22" alt=""> **Royal Tantrum**: After 4 min it runs out of patience and hits much harder. Try to finish before then! *"ENOUGH! The Monarch is now EXTREMELY splashy!"*
+- <img src="images/bosses/icon-clock.webp" width="22" alt=""> **Royal Tantrum**: After 4 minutes it runs out of patience and hits much harder. Try to finish before then! *"ENOUGH! The Monarch is now EXTREMELY splashy!"*
 
 **Treasure** (one of these for each hero who helped)
 
@@ -95,9 +95,9 @@ Out in Charcoal Crags, something is rubbing out the world. Gristle wants everyth
 
 **What to watch for**
 
-- <img src="images/bosses/icon-opening.webp" width="22" alt=""> **Crumb Break**: It gets **tired** now and then and glows for 4 s. Hit it now: it wobbles (a Sprout's own hit lands extra hard). *"CRUMBS. EVERYWHERE. MUST. BRUSH. THEM. OFF."*
+- <img src="images/bosses/icon-opening.webp" width="22" alt=""> **Crumb Break**: It gets **tired** now and then and glows for 4 seconds. Hit it now: it wobbles (a Sprout's own hit lands extra hard). *"CRUMBS. EVERYWHERE. MUST. BRUSH. THEM. OFF."*
 - <img src="images/bosses/icon-cleave.webp" width="22" alt=""> **Rub Out**: It winds up a big swing in front of itself. Step to the side (and keep it pointed away from friends). *"MISTAKE DETECTED."*
-- <img src="images/bosses/icon-circle.webp" width="22" alt=""> **Eraser Shavings**: It drops 3 orange rings under someone. Step out before it lands. *"NOT. GOOD. ENOUGH."*
+- <img src="images/bosses/icon-circle.webp" width="22" alt=""> **Eraser Shavings**: It drops 3 orange rings under someone. Step out before they land. *"NOT. GOOD. ENOUGH."*
 - <img src="images/bosses/icon-pulse.webp" width="22" alt=""> **Clean Slate**: Once it is below 40% health, it winds up and splashes everything close around itself. Step back while it winds up. *"EVERYTHING MUST BE CLEAN."*
 
 **Treasure** (one of these for each hero who helped)
@@ -132,7 +132,7 @@ The Maker's old gallery, under the Smeared Middle. It's damp, it's dusty, and th
 
 **What to watch for**
 
-- <img src="images/bosses/icon-opening.webp" width="22" alt=""> **Lost My Place**: It gets **tired** now and then and glows for 4 s. Hit it now: it wobbles (a Sprout's own hit lands extra hard). *"Pardon me. I seem to have lost my place."*
+- <img src="images/bosses/icon-opening.webp" width="22" alt=""> **Lost My Place**: It gets **tired** now and then and glows for 4 seconds. Hit it now: it wobbles (a Sprout's own hit lands extra hard). *"Pardon me. I seem to have lost my place."*
 - <img src="images/bosses/icon-circle.webp" width="22" alt=""> **Lengthy Explanation**: It drops an orange ring under someone. Step out before it lands. *"And if you look to your LEFT..."*
 - <img src="images/bosses/icon-summon.webp" width="22" alt=""> **Tour Group**: It calls 2 Frame Ghosts to help. *"Stay together, everyone! No wandering off!"*
 
@@ -150,10 +150,10 @@ The Maker's old gallery, under the Smeared Middle. It's damp, it's dusty, and th
 
 **What to watch for**
 
-- <img src="images/bosses/icon-opening.webp" width="22" alt=""> **Big Sneeze**: It gets **tired** now and then and glows for 4 s. Hit it now: it wobbles (a Sprout's own hit lands extra hard). *"Ah... ah... ACHOO! The dust! The dreadful DUST!"*
+- <img src="images/bosses/icon-opening.webp" width="22" alt=""> **Big Sneeze**: It gets **tired** now and then and glows for 4 seconds. Hit it now: it wobbles (a Sprout's own hit lands extra hard). *"Ah... ah... ACHOO! The dust! The dreadful DUST!"*
 - <img src="images/bosses/icon-pulse.webp" width="22" alt=""> **Musty Aura**: It winds up and splashes everything in the whole area. Healers: get ready. *"Do NOT open a window! The art might get a DRAFT!"*
-- <img src="images/bosses/icon-circle.webp" width="22" alt=""> **Damp Patch**: It drops 2 orange rings under someone. Step out before it lands. *"Everything here is VINTAGE!"*
-- <img src="images/bosses/icon-clock.webp" width="22" alt=""> **Full Bloom**: After 3 min it runs out of patience and hits much harder. Try to finish before then! *"NOBODY touches ANYTHING ever again!"*
+- <img src="images/bosses/icon-circle.webp" width="22" alt=""> **Damp Patch**: It drops 2 orange rings under someone. Step out before they land. *"Everything here is VINTAGE!"*
+- <img src="images/bosses/icon-clock.webp" width="22" alt=""> **Full Bloom**: After 3 minutes it runs out of patience and hits much harder. Try to finish before then! *"NOBODY touches ANYTHING ever again!"*
 
 **Treasure** (one of these for each hero who helped)
 
@@ -175,11 +175,11 @@ Up in Charcoal Crags is the studio where the Maker kept everything they meant to
 
 **What to watch for**
 
-- <img src="images/bosses/icon-opening.webp" width="22" alt=""> **Big Yawn**: It gets **tired** now and then and glows for 4 s. Hit it now: it wobbles (a Sprout's own hit lands extra hard). *"Hmm? Oh. Just resting my eyes. Five more minutes..."*
+- <img src="images/bosses/icon-opening.webp" width="22" alt=""> **Big Yawn**: It gets **tired** now and then and glows for 4 seconds. Hit it now: it wobbles (a Sprout's own hit lands extra hard). *"Hmm? Oh. Just resting my eyes. Five more minutes..."*
 - <img src="images/bosses/icon-pulse.webp" width="22" alt=""> **Lullaby**: It winds up and splashes everything close around itself. Step back while it winds up. *"Shhh... hush now... everybody... nap time..."*
 - <img src="images/bosses/icon-circle.webp" width="22" alt=""> **Pillow Plop**: It drops an orange ring under someone. Step out before it lands. *"Fluff incoming! Mind your heads!"*
-- <img src="images/bosses/icon-summon.webp" width="22" alt=""> **Fluff the Pillows**: It calls 2 Dust Bunnys to help. *"Bunnies! Fluff the pillows! Nobody is getting up today!"*
-- <img src="images/bosses/icon-clock.webp" width="22" alt=""> **Alarm Clock**: After 3 min it runs out of patience and hits much harder. Try to finish before then! *"BRRRING! Oh no, I am LATE! For EVERYTHING!"*
+- <img src="images/bosses/icon-summon.webp" width="22" alt=""> **Fluff the Pillows**: It calls 2 Dust Bunnies to help. *"Bunnies! Fluff the pillows! Nobody is getting up today!"*
+- <img src="images/bosses/icon-clock.webp" width="22" alt=""> **Alarm Clock**: After 3 minutes it runs out of patience and hits much harder. Try to finish before then! *"BRRRING! Oh no, I am LATE! For EVERYTHING!"*
 
 **Treasure** (one of these for each hero who helped)
 
@@ -195,11 +195,11 @@ Up in Charcoal Crags is the studio where the Maker kept everything they meant to
 
 **What to watch for**
 
-- <img src="images/bosses/icon-opening.webp" width="22" alt=""> **Lost Track**: It gets **tired** now and then and glows for 4 s. Hit it now: it wobbles (a Sprout's own hit lands extra hard). *"Wait. What was I about to do? I made a list somewhere..."*
+- <img src="images/bosses/icon-opening.webp" width="22" alt=""> **Lost Track**: It gets **tired** now and then and glows for 4 seconds. Hit it now: it wobbles (a Sprout's own hit lands extra hard). *"Wait. What was I about to do? I made a list somewhere..."*
 - <img src="images/bosses/icon-cleave.webp" width="22" alt=""> **Pile On**: It winds up a big swing in front of itself. Step to the side (and keep it pointed away from friends). *"That can wait! EVERYTHING can wait!"*
 - <img src="images/bosses/icon-circle.webp" width="22" alt=""> **Paperwork Avalanche**: It drops an orange ring under **every** hero at once: spread out so the rings don't stack. Step out before it lands. *"Look out! The to-do list is FALLING OVER!"*
 - <img src="images/bosses/icon-shield.webp" width="22" alt=""> **Sticky Notes**: At 50% health it hides in a bubble and calls 3 Sticky Notes. Pop the helpers to pop the bubble, quickly: it starts healing if you wait. *"Reminders! Remind me to deal with you LATER!"*
-- <img src="images/bosses/icon-clock.webp" width="22" alt=""> **Deadline**: After 210 s it runs out of patience and hits much harder. Try to finish before then! *"Oh no. Oh NO. It is due TODAY?!"*
+- <img src="images/bosses/icon-clock.webp" width="22" alt=""> **Deadline**: After 3½ minutes it runs out of patience and hits much harder. Try to finish before then! *"Oh no. Oh NO. It is due TODAY?!"*
 
 **Treasure** (one of these for each hero who helped)
 
@@ -210,7 +210,11 @@ Up in Charcoal Crags is the studio where the Maker kept everything they meant to
 
 ![The Sketch Nave, the first wing of the Unfinished Cathedral](images/bosses/cathedral-nave.webp)
 
-At the far end of the Blank Expanse is the place where the Maker stopped painting. From level 18, your family can climb it together: four wings, four bosses, and a puzzle in every wing, each one an art lesson (line, colour, light and shadow, and perspective). Plan on half an hour to an hour. The bosses size themselves to how many of you came in, so three to six players can win, and every boss you beat lights an easel to touch up at. How the puzzles work is in **[How to Play](How-to-Play#the-unfinished-cathedral-the-raid)**.
+At the far end of the Blank Expanse is the place where the Maker stopped painting. From level 18, your family can climb it together: four wings, four bosses, and a puzzle in every wing, each one an art lesson (line, color, light and shadow, and perspective). Plan on half an hour to an hour. The bosses size themselves to how many of you came in, so three to six players can win, and every boss you beat lights an easel to touch up at. The puzzles work for any group size, even one painter on their own, but the fights are a real raid: bring friends. How the puzzles work is in **[How to Play](How-to-Play#the-unfinished-cathedral-the-raid)**.
+
+<img src="images/loops/cathedral-ink-well.webp" width="480" alt="A hero steps onto an ink well, it turns blue, and after stepping off its gold ring shows how long it stays wet">
+
+*Ink stays wet for a while after you step off (the gold ring shrinks as it dries), longer when fewer of you are inside, so one painter can run from well to well.*
 
 ![The Stained-Glass Transept, with its prisms and the Rainbow Door](images/bosses/cathedral-transept.webp)
 
@@ -223,11 +227,11 @@ At the far end of the Blank Expanse is the place where the Maker stopped paintin
 
 **What to watch for**
 
-- <img src="images/bosses/icon-opening.webp" width="22" alt=""> **Self Correction**: It gets **tired** now and then and glows for 4 s. Hit it now: it wobbles (a Sprout's own hit lands extra hard). *"Oh dear. I appear to have smudged myself. One moment."*
+- <img src="images/bosses/icon-opening.webp" width="22" alt=""> **Self Correction**: It gets **tired** now and then and glows for 4 seconds. Hit it now: it wobbles (a Sprout's own hit lands extra hard). *"Oh dear. I appear to have smudged myself. One moment."*
 - <img src="images/bosses/icon-cleave.webp" width="22" alt=""> **Correction Stroke**: It winds up a big swing in front of itself. Step to the side (and keep it pointed away from friends). *"Terribly sorry. Must cover that up."*
-- <img src="images/bosses/icon-circle.webp" width="22" alt=""> **Liquid Paper**: It drops 3 orange rings under someone. Step out before it lands. *"Let me just... FIX that."*
-- <img src="images/bosses/icon-dot.webp" width="22" alt=""> **Cover-Up**: It drips on 2 heroes for 8 s. Healers, keep them topped up. *"Hold still. A tiny mistake, right... there."*
-- <img src="images/bosses/icon-clock.webp" width="22" alt=""> **Perfectionism**: After 6 min it runs out of patience and hits much harder. Try to finish before then! *"UNACCEPTABLE! ALL OF IT! Cover it ALL up!"*
+- <img src="images/bosses/icon-circle.webp" width="22" alt=""> **Liquid Paper**: It drops 3 orange rings under someone. Step out before they land. *"Let me just... FIX that."*
+- <img src="images/bosses/icon-dot.webp" width="22" alt=""> **Cover-Up**: It drips on 2 heroes for 8 seconds. Healers, keep them topped up. *"Hold still. A tiny mistake, right... there."*
+- <img src="images/bosses/icon-clock.webp" width="22" alt=""> **Perfectionism**: After 6 minutes it runs out of patience and hits much harder. Try to finish before then! *"UNACCEPTABLE! ALL OF IT! Cover it ALL up!"*
 
 **Treasure** (one of these for each hero who helped)
 
@@ -243,9 +247,9 @@ At the far end of the Blank Expanse is the place where the Maker stopped paintin
 
 **What to watch for**
 
-- <img src="images/bosses/icon-opening.webp" width="22" alt=""> **Snack Recess**: It gets **tired** now and then and glows for 4 s. Hit it now: it wobbles (a Sprout's own hit lands extra hard). *"Recess! We are taking a short recess! Snacks!"*
+- <img src="images/bosses/icon-opening.webp" width="22" alt=""> **Snack Recess**: It gets **tired** now and then and glows for 4 seconds. Hit it now: it wobbles (a Sprout's own hit lands extra hard). *"Recess! We are taking a short recess! Snacks!"*
 - <img src="images/bosses/icon-circle.webp" width="22" alt=""> **Gavel Slam**: It drops an orange ring under whoever it is fighting. Step out before it lands. *"ORDER! ...We think. Show of hands?"*
-- <img src="images/bosses/icon-clock.webp" width="22" alt=""> **Any Other Business**: After 6 min it runs out of patience and hits much harder. Try to finish before then! *"We have voted to stop voting. FOREVER!"*
+- <img src="images/bosses/icon-clock.webp" width="22" alt=""> **Any Other Business**: After 6 minutes it runs out of patience and hits much harder. Try to finish before then! *"We have voted to stop voting. FOREVER!"*
 
 **Treasure** (one of these for each hero who helped)
 
@@ -261,10 +265,10 @@ At the far end of the Blank Expanse is the place where the Maker stopped paintin
 
 **What to watch for**
 
-- <img src="images/bosses/icon-opening.webp" width="22" alt=""> **Second Thoughts**: It gets **tired** now and then and glows for 4 s. Hit it now: it wobbles (a Sprout's own hit lands extra hard). *"Wait. Hold on. Let me think about this again."*
+- <img src="images/bosses/icon-opening.webp" width="22" alt=""> **Second Thoughts**: It gets **tired** now and then and glows for 4 seconds. Hit it now: it wobbles (a Sprout's own hit lands extra hard). *"Wait. Hold on. Let me think about this again."*
 - <img src="images/bosses/icon-cleave.webp" width="22" alt=""> **Long Shadow**: It winds up a big swing in front of itself. Step to the side (and keep it pointed away from friends). *"Look how BIG I am when the lights are low!"*
-- <img src="images/bosses/icon-circle.webp" width="22" alt=""> **Creeping Doubt**: It drops 2 orange rings under someone. Step out before it lands. *"Are you sure you are standing in the right place?"*
-- <img src="images/bosses/icon-clock.webp" width="22" alt=""> **Total Eclipse**: After 6 min it runs out of patience and hits much harder. Try to finish before then! *"Nobody can see ANYTHING now! Including me!"*
+- <img src="images/bosses/icon-circle.webp" width="22" alt=""> **Creeping Doubt**: It drops 2 orange rings under someone. Step out before they land. *"Are you sure you are standing in the right place?"*
+- <img src="images/bosses/icon-clock.webp" width="22" alt=""> **Total Eclipse**: After 6 minutes it runs out of patience and hits much harder. Try to finish before then! *"Nobody can see ANYTHING now! Including me!"*
 
 **Treasure** (one of these for each hero who helped)
 
@@ -282,11 +286,11 @@ At the far end of the Blank Expanse is the place where the Maker stopped paintin
 
 **What to watch for**
 
-- <img src="images/bosses/icon-opening.webp" width="22" alt=""> **Lost Horizon**: It gets **tired** now and then and glows for 4 s. Hit it now: it wobbles (a Sprout's own hit lands extra hard). *"Wait... which way was the horizon again?"*
-- <img src="images/bosses/icon-circle.webp" width="22" alt=""> **Perspective Shift**: It drops 4 orange rings under someone. Step out before it lands. *"Everything leads to ME."*
+- <img src="images/bosses/icon-opening.webp" width="22" alt=""> **Lost Horizon**: It gets **tired** now and then and glows for 4 seconds. Hit it now: it wobbles (a Sprout's own hit lands extra hard). *"Wait... which way was the horizon again?"*
+- <img src="images/bosses/icon-circle.webp" width="22" alt=""> **Perspective Shift**: It drops 4 orange rings under someone. Step out before they land. *"Everything leads to ME."*
 - <img src="images/bosses/icon-pulse.webp" width="22" alt=""> **Horizon Collapse**: It winds up and splashes everything close around itself. Step back while it winds up. *"What if the next stroke ruins EVERYTHING?"*
 - <img src="images/bosses/icon-summon.webp" width="22" alt=""> **Unfinished Ideas**: Once it is below 60% health, it calls 3 Unfinished Things to help. *"So many ideas... never finished..."*
-- <img src="images/bosses/icon-clock.webp" width="22" alt=""> **The Blank Page**: After 7 min it runs out of patience and hits much harder. Try to finish before then! *"If nobody paints, nobody makes mistakes!"*
+- <img src="images/bosses/icon-clock.webp" width="22" alt=""> **The Blank Page**: After 7 minutes it runs out of patience and hits much harder. Try to finish before then! *"If nobody paints, nobody makes mistakes!"*
 
 **Treasure** (one of these for each hero who helped)
 

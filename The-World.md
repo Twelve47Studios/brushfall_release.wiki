@@ -40,7 +40,7 @@ Where the two palettes meet, and occasionally argue. Both sides share the Midway
 
 ## Charcoal Crags
 
-![The grey, sketchy hills of Charcoal Crags](images/world/charcoal_crags.webp)
+![The gray, sketchy hills of Charcoal Crags](images/world/charcoal_crags.webp)
 
 Sketchy in every sense of the word: steep charcoal hills, pencil pines, goats, bandits and wyverns. This is where Gristle the Eraser is rubbing out the world, and where the [Someday Studio](Bosses-Dungeons-and-the-Raid#the-someday-studio) hides.
 
@@ -60,6 +60,6 @@ The white edge of the page west of Gessoshire. It stays folded away until your w
 
 - **Little houses.** In the towns, many houses have doors you can open. Inside, every toy does something, and a doodle mouse hides in every home for your **Sticker Book**. See [How to Play](How-to-Play#little-houses).
 - **The south coast.** Walk south from Primerton or Bleedwater and the world ends at a torn paper edge, with a half-painted ship at a little dock and a lighthouse that sweeps the sea at night.
-- **Rainbows.** Twice every in-game day a rainbow arches between two neighbouring places for half an hour. Follow it: a Lucky Coin guards each end.
+- **Rainbows.** Twice every in-game day a rainbow arches between two neighboring places for half an hour. Follow it: a Lucky Coin guards each end.
 
 Who lives where, and what they shout, is on **[Creatures](Creatures)**.

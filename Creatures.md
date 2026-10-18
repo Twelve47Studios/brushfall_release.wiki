@@ -18,7 +18,7 @@ A few things to know:
 | <img src="images/creatures/feral_crayon.webp" width="72" alt=""> | **Feral Crayon** | 1 |  | *"Hey! I was COLORING!"* |
 | <img src="images/creatures/giggle_dummy.webp" width="72" alt=""> | **Giggle Dummy** | 1 |  | *"Hee hee! That tickles!"* |
 | <img src="images/creatures/tantrum_teacup.webp" width="72" alt=""> | **Tantrum Teacup** | 2 |  | *"I am NOT a mug!"* |
-| <img src="images/creatures/paint_gobbler.webp" width="72" alt=""> | **Paint Gobbler** | 3 |  | *"*hungry slurping*"* |
+| <img src="images/creatures/paint_gobbler.webp" width="72" alt=""> | **Paint Gobbler** | 3 |  | *"\*hungry slurping\*"* |
 | <img src="images/creatures/kiln_imp.webp" width="72" alt=""> | **Kiln Imp** | 4 |  | *"Toasty!"* |
 | <img src="images/creatures/grumpy_kiln.webp" width="96" alt=""> | **The Grumpy Kiln** | 6 | Elite | *"Who left the door OPEN?!"* |
 <!-- /wiki:gen -->
@@ -63,8 +63,8 @@ A few things to know:
 |---|---|---|---|---|
 | <img src="images/creatures/charcoal_goat.webp" width="72" alt=""> | **Charcoal Goat** | 11 |  | *"BLEHHH!"* |
 | <img src="images/creatures/smudged_bandit.webp" width="72" alt=""> | **Sooty Bandit** | 12 |  | *"Your shiny things or your shiny things!"* |
-| <img src="images/creatures/graphite_golem.webp" width="72" alt=""> | **Graphite Golem** | 13 |  | *"*scritch scritch SCRITCH*"* |
-| <img src="images/creatures/sketch_wyvern.webp" width="72" alt=""> | **Sketch Wyvern** | 14 |  | *"*scribbly screech*"* |
+| <img src="images/creatures/graphite_golem.webp" width="72" alt=""> | **Graphite Golem** | 13 |  | *"\*scritch scritch SCRITCH\*"* |
+| <img src="images/creatures/sketch_wyvern.webp" width="72" alt=""> | **Sketch Wyvern** | 14 |  | *"\*scribbly screech\*"* |
 | <img src="images/creatures/gristle.webp" width="96" alt=""> | **Gristle the Eraser** | 16 | Boss | *"YOU ARE NOT ON THE APPROVED SKETCH."* |
 <!-- /wiki:gen -->
 
@@ -76,7 +76,7 @@ A few things to know:
 | <img src="images/creatures/blankling.webp" width="72" alt=""> | **Blankling** | 16 |  | *"..."* |
 | <img src="images/creatures/unfinished_thing.webp" width="72" alt=""> | **Unfinished Thing** | 17 |  | *"I was going to be a horse!"* |
 | <img src="images/creatures/correction_wisp.webp" width="72" alt=""> | **Correction Wisp** | 18 |  | *"Tsk. Tsk tsk."* |
-| <img src="images/creatures/vanishing_hound.webp" width="72" alt=""> | **Vanishing Hound** | 19 |  | *"*growls from nowhere*"* |
+| <img src="images/creatures/vanishing_hound.webp" width="72" alt=""> | **Vanishing Hound** | 19 |  | *"\*growls from nowhere\*"* |
 <!-- /wiki:gen -->
 
 ## The Margin
@@ -120,7 +120,7 @@ Once your world has hung enough paintings (see [The Atelier](The-Atelier)), the 
 <!-- wiki:gen creatures:unfinished_cathedral -->
 |  | Creature | Level |  | Heard saying |
 |---|---|---|---|---|
-| <img src="images/creatures/vanishing_hound.webp" width="72" alt=""> | **Vanishing Hound** | 19 |  | *"*growls from nowhere*"* |
+| <img src="images/creatures/vanishing_hound.webp" width="72" alt=""> | **Vanishing Hound** | 19 |  | *"\*growls from nowhere\*"* |
 | <img src="images/creatures/whiteout_acolyte.webp" width="72" alt=""> | **Whiteout Acolyte** | 20 | Elite | *"Shhh. Blank is calm."* |
 | <img src="images/creatures/rough_draft.webp" width="72" alt=""> | **Rough Draft** | 20 | Elite | *"I am not finished! Neither are you!"* |
 | <img src="images/creatures/committee_clerk.webp" width="72" alt=""> | **Committee Clerk** | 20 | Elite | *"I second that!"* |

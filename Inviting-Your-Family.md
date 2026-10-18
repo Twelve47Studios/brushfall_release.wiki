@@ -28,7 +28,7 @@ The easiest way is the Studio Desk: **Settings → Who can join**, then **Save C
 | `open` | Anyone can sign up straight away | A private home network only (refused once `PUBLIC_URL` is a public address) |
 | `closed` | Nobody new | When everyone's already in |
 
-**Approvals:** when someone asks to join, the Studio Desk's **Approvals** tab ("Who's knocking?") shows a badge, and so does the **Studio** button in the game for World Helpers and admins (its **New Players** tab). Only approve people you know. If you don't recognise a sign-up, press **Turn Away**.
+**Approvals:** when someone asks to join, the Studio Desk's **Approvals** tab ("Who's knocking?") shows a badge, and so does the **Studio** button in the game for World Helpers and admins (its **New Players** tab). Only approve people you know. If you don't recognize a sign-up, press **Turn Away**.
 
 *(Older setups: fixed codes in `INVITE_CODES` still work, but they never expire, so prefer invite links.)*
 
@@ -44,7 +44,7 @@ On an `approval` server, a new child account waits for a World Helper or admin t
 
 Then set chat, play time, Safe Paths and more for each child. See [Family and Kid Safety](Family-and-Kid-Safety).
 
-**More than one grown-up?** Mum, dad and grandparents can all look after the same child. Once the child's account is made, open their card in the Family panel, type the other grown-up's account name under **Grown-ups** and press **Ask**; they press **Say Yes** in their own Family panel. (A child who already has a grown-up can't be linked again with their password: ask their grown-up to add you.) See [Family and Kid Safety](Family-and-Kid-Safety#grown-ups-more-than-one-per-child).
+**More than one grown-up?** Mom, dad and grandparents can all look after the same child. Once the child's account is made, open their card in the Family panel, type the other grown-up's account name under **Grown-ups** and press **Ask**; they press **Say Yes** in their own Family panel. (A child who already has a grown-up can't be linked again with their password: ask their grown-up to add you.) See [Family and Kid Safety](Family-and-Kid-Safety#grown-ups-more-than-one-per-child).
 
 ![The Family panel](https://raw.githubusercontent.com/Twelve47Studios/brushfall_release/main/assets/screenshots/family-panel.png)
 

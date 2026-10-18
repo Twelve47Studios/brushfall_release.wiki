@@ -1,6 +1,6 @@
 # Professions
 
-Professions are jobs your hero can learn: brewing tonics, hammering armour, building gadgets, stitching leather or adding sparkle to gear. You gather the ingredients out in the world, then make things in the **Crafting** window (K).
+Professions are jobs your hero can learn: brewing tonics, hammering armor, building gadgets, stitching leather or adding sparkle to gear. You gather the ingredients out in the world, then make things in the **Crafting** window (K).
 
 ## Learning one
 
@@ -20,12 +20,12 @@ You can know up to **2** professions at a time, and each one grows from skill 1 
 
 ## Getting better
 
-Every recipe needs some skill to make. In the Crafting window, recipes are coloured by how much making them will teach you:
+Every recipe needs some skill to make. In the Crafting window, recipes are colored by how much making them will teach you:
 
 - **Orange**: new to you. Making it always raises your skill by one.
 - **Yellow**: usually raises it.
 - **Green**: sometimes raises it.
-- **Grey**: you've mastered it. It no longer teaches you anything (but it's still useful).
+- **Gray**: you've mastered it. It no longer teaches you anything (but it's still useful).
 - **Red**: you need more skill first.
 
 Gear you make yourself rolls better numbers the more skilled you are, and it carries your name ("Made by …") on its card.
@@ -44,18 +44,18 @@ The game can help: on any ingredient's card, **Where to get it** lists every pla
 |  | Material | Where to find it | Says |
 |---|---|---|---|
 | <img src="images/items/mat-pigment_petal.webp" width="32" alt=""> | **Pigment Petal** | Pick it in Gessoshire and Wetwash Fen. Dropped by Feral Crayon, Puddle Sprite and Drizzle Wisp | *Squeeze it and color comes out.* |
-| <img src="images/items/mat-gloomcap.webp" width="32" alt=""> | **Gloomcap** | Pick it in The Smeared Middle, Charcoal Crags and Glazebrook Ford. Dropped by Muddle Wisp | *A mushroom having a bad day. Water it, talk to it, call it your baby. It will still sulk.* |
-| <img src="images/items/mat-prismroot.webp" width="32" alt=""> | **Prismroot** | Pick it in The Blank Expanse. Dropped by Blankling, Unfinished Thing, Correction Wisp and Vanishing Hound | *A root that grew up hearing rainbows. Hum to it.* |
+| <img src="images/items/mat-gloomcap.webp" width="32" alt=""> | **Gloomcap** | Pick it in the Smeared Middle, Charcoal Crags and Glazebrook Ford. Dropped by Muddle Wisp | *A mushroom having a bad day. Water it, talk to it, call it your baby. It will still sulk.* |
+| <img src="images/items/mat-prismroot.webp" width="32" alt=""> | **Prismroot** | Pick it in the Blank Expanse. Dropped by Blankling, Unfinished Thing, Correction Wisp and Vanishing Hound | *A root that grew up hearing rainbows. Hum to it.* |
 | <img src="images/items/mat-graphite_ore.webp" width="32" alt=""> | **Graphite Ore** | Dig it up in Gessoshire and Wetwash Fen. Dropped by Tantrum Teacup and Kiln Imp | *Pencil, before it got a job.* |
-| <img src="images/items/mat-cobalt_chunk.webp" width="32" alt=""> | **Cobalt Chunk** | Dig it up in The Smeared Middle and Glazebrook Ford. Dropped by Overconfident Sponge, Mud Golem, Gallery Guard and Rogue Paint Roller | *So blue it makes the Smudge a little emotional.* |
-| <img src="images/items/mat-vermilion_ore.webp" width="32" alt=""> | **Vermilion Ore** | Dig it up in Charcoal Crags and The Blank Expanse. Dropped by Graphite Golem | *So red it makes the Accord stand up and cheer.* |
+| <img src="images/items/mat-cobalt_chunk.webp" width="32" alt=""> | **Cobalt Chunk** | Dig it up in the Smeared Middle and Glazebrook Ford. Dropped by Overconfident Sponge, Mud Golem, Gallery Guard and Rogue Paint Roller | *So blue it makes the Smudge a little emotional.* |
+| <img src="images/items/mat-vermilion_ore.webp" width="32" alt=""> | **Vermilion Ore** | Dig it up in Charcoal Crags and the Blank Expanse. Dropped by Graphite Golem | *So red it makes the Accord stand up and cheer.* |
 | <img src="images/items/mat-scrap_hide.webp" width="32" alt=""> | **Scrap Canvas** | Dropped by Soggy Bookworm, Paint Gobbler, Bogtoad and Bogtoad Supreme | *Leftover canvas from the Maker's scrap pile. Still smells of turpentine.* |
 | <img src="images/items/mat-canvas_hide.webp" width="32" alt=""> | **Thick Canvas Roll** | Dropped by Charcoal Goat and Sketch Wyvern | *Thick, sturdy canvas. The Maker meant to paint a whale on it.* |
-| <img src="images/items/mat-gear_doodad.webp" width="32" alt=""> | **Gear Doodad** | Dropped by The Grumpy Kiln, Overconfident Sponge, Mud Golem and Gallery Guard and more | *Not working? Take it out, blow on it, put it back. Does nothing. Works every time.* |
-| <img src="images/items/mat-glimmer_dust.webp" width="32" alt=""> | **Glimmer Dust** | Dropped by The Puddle Monarch, Muddle Wisp, Gallery Guard and Frame Ghost and more. Break down Sketch or better gear with Enchanting | *Pip says this is "worth a fortune". Pip also says that about beanie animals in a box.* |
-| <img src="images/items/mat-glint_shard.webp" width="32" alt=""> | **Glint Shard** | Dropped by The Docent, Curator Mildew, Mister Snooze and The Someday Pile and more. Break down Inked or better gear with Enchanting | *Shiny! (Every crow within a mile just turned around.)* |
-| <img src="images/items/mat-empty_vial.webp" width="32" alt=""> | **Empty Vial** | Dropped by Puddle Sprite, Drizzle Wisp and Muddle Wisp. Sold by Teaspoon Tilly, Mister Drizzle and Tablespoon Tess and others | *Full of potential. Fill it with real water and drink it. You, not your character. Hydrate.* |
-| <img src="images/items/mat-scribble_bloom.webp" width="32" alt=""> | **Scribble Bloom** | Pick it in The Margin. Dropped by Restless Scribble, Moody Inkblot, Dog-Ear Worm and Doodle Hound | *A flower drawn in one quick loop. Picks easily. Grows back by lunch.* |
+| <img src="images/items/mat-gear_doodad.webp" width="32" alt=""> | **Gear Doodad** | Dropped by The Grumpy Kiln, Overconfident Sponge, Mud Golem, Gallery Guard and more | *Not working? Take it out, blow on it, put it back. Does nothing. Works every time.* |
+| <img src="images/items/mat-glimmer_dust.webp" width="32" alt=""> | **Glimmer Dust** | Dropped by The Puddle Monarch, Muddle Wisp, Gallery Guard, Frame Ghost and more. Break down Sketch or better gear with Enchanting | *Pip says this is "worth a fortune". Pip also says that about beanie animals in a box.* |
+| <img src="images/items/mat-glint_shard.webp" width="32" alt=""> | **Glint Shard** | Dropped by The Docent, Curator Mildew, Mister Snooze, The Someday Pile and more. Break down Inked or better gear with Enchanting | *Shiny! (Every crow within a mile just turned around.)* |
+| <img src="images/items/mat-empty_vial.webp" width="32" alt=""> | **Empty Vial** | Dropped by Puddle Sprite, Drizzle Wisp and Muddle Wisp. Sold by Teaspoon Tilly, Mister Drizzle, Tablespoon Tess and more | *Full of potential. Fill it with real water and drink it. You, not your character. Hydrate.* |
+| <img src="images/items/mat-scribble_bloom.webp" width="32" alt=""> | **Scribble Bloom** | Pick it in the Margin. Dropped by Restless Scribble, Moody Inkblot, Dog-Ear Worm and Doodle Hound | *A flower drawn in one quick loop. Picks easily. Grows back by lunch.* |
 <!-- /wiki:gen -->
 
 ## Alchemy
@@ -80,12 +80,12 @@ Enchanters add a lasting bonus to a piece of gear you're wearing (one enchantmen
 <!-- wiki:gen recipes:enchanting -->
 | Skill | Makes | Needs |
 |---|---|---|
-| 1 | **Bold Edge** on your main hand gear: +3 Might and +3 Finesse | <img src="images/items/mat-glimmer_dust.webp" width="24" alt=""> 2 Glimmer Dust |
-| 15 | **Thick Coat** on your chest gear: +5 Grit | <img src="images/items/mat-glimmer_dust.webp" width="24" alt=""> 3 Glimmer Dust |
-| 30 | **Steady Fingers** on your hands gear: +5 Finesse and +1% Crit % | <img src="images/items/mat-glimmer_dust.webp" width="24" alt=""> 4 Glimmer Dust |
-| 45 | **Bright Idea** on your main hand gear: +9 Wit and +4 Heart | <img src="images/items/mat-glimmer_dust.webp" width="24" alt=""> 5 Glimmer Dust<br><img src="images/items/mat-glint_shard.webp" width="24" alt=""> 1 Glint Shard |
-| 60 | **Quickstep** on your feet gear: +3% Haste % | <img src="images/items/mat-glimmer_dust.webp" width="24" alt=""> 6 Glimmer Dust<br><img src="images/items/mat-glint_shard.webp" width="24" alt=""> 1 Glint Shard |
-| 75 | **Full Palette** on your chest gear: +3 Might, +3 Finesse, +3 Wit, +3 Grit and +3 Heart | <img src="images/items/mat-glint_shard.webp" width="24" alt=""> 3 Glint Shard |
+| 1 | **Bold Edge** on your weapon: +3 Might and +3 Finesse | <img src="images/items/mat-glimmer_dust.webp" width="24" alt=""> 2 Glimmer Dust |
+| 15 | **Thick Coat** on your chest piece: +5 Grit | <img src="images/items/mat-glimmer_dust.webp" width="24" alt=""> 3 Glimmer Dust |
+| 30 | **Steady Fingers** on your gloves: +5 Finesse and +1% Crit | <img src="images/items/mat-glimmer_dust.webp" width="24" alt=""> 4 Glimmer Dust |
+| 45 | **Bright Idea** on your weapon: +9 Wit and +4 Heart | <img src="images/items/mat-glimmer_dust.webp" width="24" alt=""> 5 Glimmer Dust<br><img src="images/items/mat-glint_shard.webp" width="24" alt=""> 1 Glint Shard |
+| 60 | **Quickstep** on your boots or slippers: +3% Haste | <img src="images/items/mat-glimmer_dust.webp" width="24" alt=""> 6 Glimmer Dust<br><img src="images/items/mat-glint_shard.webp" width="24" alt=""> 1 Glint Shard |
+| 75 | **Full Palette** on your chest piece: +3 Might, +3 Finesse, +3 Wit, +3 Grit and +3 Heart | <img src="images/items/mat-glint_shard.webp" width="24" alt=""> 3 Glint Shard |
 <!-- /wiki:gen -->
 
 ## Engineering
@@ -104,7 +104,7 @@ Gadgets, gizmos and things that go *splat*: paint balloons to throw at a crowd, 
 
 ## Leatherworking
 
-Leather armour for nimble heroes (Smudgeblades, Charcoal Rangers, Doodle Bards and Easel Knights can all wear it), plus sketchbows and palette knives.
+Leather armor for nimble heroes (Smudgeblades, Charcoal Rangers, Doodle Bards and Easel Knights can all wear it), plus sketchbows and palette knives.
 
 <!-- wiki:gen recipes:leatherworking -->
 | Skill | Makes | Needs |
@@ -134,7 +134,7 @@ Leather armour for nimble heroes (Smudgeblades, Charcoal Rangers, Doodle Bards a
 
 ## Blacksmithing
 
-Plate armour for Easel Knights, mallets and easel shields.
+Plate armor for Easel Knights, mallets and easel shields.
 
 <!-- wiki:gen recipes:blacksmithing -->
 | Skill | Makes | Needs |
