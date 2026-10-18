@@ -4,6 +4,8 @@ Creatures drop gear, bosses drop special named treasure, shops sell the basics, 
 
 Treasure is **personal**: when a creature drops something, it drops it for *you*. Nobody in your party can take it first, so there's never any squabbling over loot.
 
+**Skip the clicking:** turn on **Auto-loot** in **Settings → Gameplay** and everything a beaten creature drops for you goes straight into your bags. Turn on **Auto-equip upgrades** right below it and your hero puts on any piece that's clearly better than what they're wearing, the moment they get it. Sprout heroes have both on from the start; grown-up heroes start with them off.
+
 <img src="images/loops/looting.webp" width="480" alt="A crayon is beaten, the hero clicks its treasure and takes it with Take All">
 
 ## Rarity: Scribble to Masterpiece

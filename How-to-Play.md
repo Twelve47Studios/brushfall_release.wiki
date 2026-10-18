@@ -70,6 +70,7 @@ Guides:
 - Abilities use **Ink** (the blue bar). It refills by itself, faster when you're not fighting.
 - Out of a fight, your health and Ink come back quickly.
 - **Treasure:** a beaten creature leaves a sparkle if it dropped something for you. Click or tap it (or walk up and press **F**) to open it, then **Take All**.
+- **Let the game do it:** in **Settings → Gameplay**, **Auto-loot** picks up everything from creatures you beat, and **Auto-equip upgrades** puts on gear that's clearly better as soon as you get it. Both start on for Sprout heroes and off for grown-ups; turn them on or off any time.
 
   <img src="images/loops/looting.webp" width="480" alt="A crayon is beaten, the hero clicks its treasure and takes it with Take All">
 
