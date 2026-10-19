@@ -168,7 +168,15 @@ The Maker's old gallery, under the Smeared Middle. It's damp, it's dusty, and th
 
 ![The Someday Pile waiting at the end of the Someday Studio](images/bosses/someday-studio.webp)
 
-Up in Charcoal Crags is the studio where the Maker kept everything they meant to finish "someday". Someday is today.
+Up in Charcoal Crags, through the front door of the Maker's old workshop (Tidy Mabel waits on the step), is the studio where the Maker kept everything they meant to finish "someday". Someday is today. It has three rooms:
+
+- **The Dusty Hall:** furniture under dust sheets, easels with half-started pictures, and Dust Bunnies under every one.
+- **The Nap Nook:** Mister Snooze naps on a big round rug in front of his armchair. The lamps are low. Mind the lullaby.
+- **The Someday Shelves:** boxes up to the ceiling, and the Someday Pile at the very back.
+
+**Little jobs first.** A heap of boxes marked SOMEDAY blocks the door to the Someday Shelves. Three half-finished projects wait on workbenches in the first two rooms: a birdhouse with no roof, a scarf with only one end and a toy boat with no sail. Look for the sparkle over each workbench. Walk up and press **Use** (F, or tap **Finish**), and part of the heap hops off into a tidy stack. Finish all three and the way is clear for your whole group.
+
+![The heap of SOMEDAY boxes in the doorway to the Someday Shelves](images/bosses/someday-studio-heap.webp)
 
 #### Mister Snooze
 
